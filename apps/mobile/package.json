@@ -1,0 +1,9 @@
+{
+  "name": "@bharat-notice/mobile",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Placeholder: Android app (Expo). Created with create-expo-app in Phase 4.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

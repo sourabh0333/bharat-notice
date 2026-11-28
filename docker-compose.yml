@@ -1,0 +1,30 @@
+# Local development PostgreSQL for Bharat Notice (Phase 0 preparation).
+# Not used against any cloud service. No application schema is created here.
+#
+# Port 5433 is used because a native PostgreSQL 18 service already listens on 5432
+# on this machine (see docs/PHASE_0_REPORT.md).
+#
+# Usage (requires Docker, which is not installed yet):
+#   copy .env.example to .env and set BN_DEV_DB_PASSWORD to a local-only value
+#   docker compose up -d
+#   docker compose exec db pg_isready -U bharat_dev
+services:
+  db:
+    image: postgres:17
+    container_name: bharat-notice-dev-db
+    environment:
+      POSTGRES_USER: bharat_dev
+      POSTGRES_DB: bharat_dev
+      POSTGRES_PASSWORD: ${BN_DEV_DB_PASSWORD:?Set BN_DEV_DB_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - bharat_dev_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bharat_dev -d bharat_dev"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  bharat_dev_pgdata:

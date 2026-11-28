@@ -1,0 +1,4114 @@
+{
+  "environment": {
+    "postgres": {
+      "v": "PostgreSQL 19.0 (PGlite 0.6.0) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+      "enc": "UTF8",
+      "ctype": "C.UTF-8",
+      "coll": "C",
+      "prov": "c"
+    },
+    "sqlite": "3.54.1"
+  },
+  "postgres": {
+    "perPhrase": [
+      {
+        "id": 1,
+        "text": "শিক্ষক নিয়োগ বিজ্ঞপ্তি",
+        "note": "basic title words",
+        "lexemes": [
+          "নিয়োগ",
+          "বিজ্ঞপ্তি",
+          "শিক্ষক"
+        ],
+        "tokenTypes": [
+          "word:শিক্ষক",
+          "blank: ",
+          "word:নিয়োগ",
+          "blank: ",
+          "word:বিজ্ঞপ্তি"
+        ],
+        "bengaliWords": [
+          "শিক্ষক",
+          "নিয়োগ",
+          "বিজ্ঞপ্তি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 24,
+        "bengaliTrigramCount": 24,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x85c31b",
+          "0x881719",
+          "0xa68ee7",
+          "0xab56bc",
+          "0xb1f6cc",
+          "0xbe80d9"
+        ]
+      },
+      {
+        "id": 2,
+        "text": "প্রাথমিক শিক্ষক নিয়োগ পরীক্ষা",
+        "note": "",
+        "lexemes": [
+          "নিয়োগ",
+          "পরীক্ষা",
+          "প্রাথমিক",
+          "শিক্ষক"
+        ],
+        "tokenTypes": [
+          "word:প্রাথমিক",
+          "blank: ",
+          "word:শিক্ষক",
+          "blank: ",
+          "word:নিয়োগ",
+          "blank: ",
+          "word:পরীক্ষা"
+        ],
+        "bengaliWords": [
+          "প্রাথমিক",
+          "শিক্ষক",
+          "নিয়োগ",
+          "পরীক্ষা"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 28,
+        "bengaliTrigramCount": 28,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x85c31b",
+          "0x881182",
+          "0x93aac0",
+          "0xa68ee7",
+          "0xab56bc",
+          "0xb1f6cc"
+        ]
+      },
+      {
+        "id": 3,
+        "text": "পশ্চিমবঙ্গ সরকারি চাকরির বিজ্ঞপ্তি",
+        "note": "",
+        "lexemes": [
+          "চাকরির",
+          "পশ্চিমবঙ্গ",
+          "বিজ্ঞপ্তি",
+          "সরকারি"
+        ],
+        "tokenTypes": [
+          "word:পশ্চিমবঙ্গ",
+          "blank: ",
+          "word:সরকারি",
+          "blank: ",
+          "word:চাকরির",
+          "blank: ",
+          "word:বিজ্ঞপ্তি"
+        ],
+        "bengaliWords": [
+          "পশ্চিমবঙ্গ",
+          "সরকারি",
+          "চাকরির",
+          "বিজ্ঞপ্তি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 34,
+        "bengaliTrigramCount": 34,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881719",
+          "0x89568c",
+          "0x969948",
+          "0xb89e08",
+          "0xc720d7",
+          "0xc76ce3"
+        ]
+      },
+      {
+        "id": 4,
+        "text": "ছাত্রছাত্রীদের জন্য বৃত্তি প্রকল্প",
+        "note": "compound + inflection",
+        "lexemes": [
+          "ছাত্রছাত্রীদের",
+          "জন্য",
+          "প্রকল্প",
+          "বৃত্তি"
+        ],
+        "tokenTypes": [
+          "word:ছাত্রছাত্রীদের",
+          "blank: ",
+          "word:জন্য",
+          "blank: ",
+          "word:বৃত্তি",
+          "blank: ",
+          "word:প্রকল্প"
+        ],
+        "bengaliWords": [
+          "ছাত্রছাত্রীদের",
+          "জন্য",
+          "বৃত্তি",
+          "প্রকল্প"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 29,
+        "bengaliTrigramCount": 28,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x8963ec",
+          "0x901927",
+          "0xb59d1d",
+          "0xb950ed",
+          "0xce83e6",
+          "0xcf89c2"
+        ]
+      },
+      {
+        "id": 5,
+        "text": "ঐক্যশ্রী বৃত্তি আবেদন",
+        "note": "scheme-name vocabulary",
+        "lexemes": [
+          "আবেদন",
+          "ঐক্যশ্রী",
+          "বৃত্তি"
+        ],
+        "tokenTypes": [
+          "word:ঐক্যশ্রী",
+          "blank: ",
+          "word:বৃত্তি",
+          "blank: ",
+          "word:আবেদন"
+        ],
+        "bengaliWords": [
+          "ঐক্যশ্রী",
+          "বৃত্তি",
+          "আবেদন"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 22,
+        "bengaliTrigramCount": 22,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x901927",
+          "0x978647",
+          "0x9c8e39",
+          "0xa82219",
+          "0xcd3bed",
+          "0xe5f3ab"
+        ]
+      },
+      {
+        "id": 6,
+        "text": "কন্যাশ্রী প্রকল্প",
+        "note": "",
+        "lexemes": [
+          "কন্যাশ্রী",
+          "প্রকল্প"
+        ],
+        "tokenTypes": [
+          "word:কন্যাশ্রী",
+          "blank: ",
+          "word:প্রকল্প"
+        ],
+        "bengaliWords": [
+          "কন্যাশ্রী",
+          "প্রকল্প"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 15,
+        "bengaliTrigramCount": 15,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0xa09582",
+          "0xb59d1d",
+          "0xce83e6",
+          "0xd77b70",
+          "0xed9c09",
+          "0xf0168b"
+        ]
+      },
+      {
+        "id": 7,
+        "text": "লক্ষ্মীর ভান্ডার আবেদন",
+        "note": "complex conjunct ক্ষ্ম",
+        "lexemes": [
+          "আবেদন",
+          "ভান্ডার",
+          "লক্ষ্মীর"
+        ],
+        "tokenTypes": [
+          "word:লক্ষ্মীর",
+          "blank: ",
+          "word:ভান্ডার",
+          "blank: ",
+          "word:আবেদন"
+        ],
+        "bengaliWords": [
+          "লক্ষ্মীর",
+          "ভান্ডার",
+          "আবেদন"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 23,
+        "bengaliTrigramCount": 23,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x8ad443",
+          "0x90ce58",
+          "0x978647",
+          "0x9c8e39",
+          "0xa68ee7",
+          "0xa82219"
+        ]
+      },
+      {
+        "id": 8,
+        "text": "স্বাস্থ্যসাথী কার্ড",
+        "note": "",
+        "lexemes": [
+          "কার্ড",
+          "স্বাস্থ্যসাথী"
+        ],
+        "tokenTypes": [
+          "word:স্বাস্থ্যসাথী",
+          "blank: ",
+          "word:কার্ড"
+        ],
+        "bengaliWords": [
+          "স্বাস্থ্যসাথী",
+          "কার্ড"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 20,
+        "bengaliTrigramCount": 20,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x907046",
+          "0x9a0644",
+          "0xc3d547",
+          "0xde2fb1",
+          "0xe2de13",
+          "0xeeff5e"
+        ]
+      },
+      {
+        "id": 9,
+        "text": "কৃষকবন্ধু প্রকল্পের সহায়তা",
+        "note": "inflection -এর",
+        "lexemes": [
+          "কৃষকবন্ধু",
+          "প্রকল্পের",
+          "সহায়তা"
+        ],
+        "tokenTypes": [
+          "word:কৃষকবন্ধু",
+          "blank: ",
+          "word:প্রকল্পের",
+          "blank: ",
+          "word:সহায়তা"
+        ],
+        "bengaliWords": [
+          "কৃষকবন্ধু",
+          "প্রকল্পের",
+          "সহায়তা"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 27,
+        "bengaliTrigramCount": 27,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x80ae34",
+          "0x940518",
+          "0x9cd0c3",
+          "0xa5a7fe",
+          "0xacf97e",
+          "0xb59d1d"
+        ]
+      },
+      {
+        "id": 10,
+        "text": "জেলা প্রশাসনের বিজ্ঞপ্তি",
+        "note": "",
+        "lexemes": [
+          "জেলা",
+          "প্রশাসনের",
+          "বিজ্ঞপ্তি"
+        ],
+        "tokenTypes": [
+          "word:জেলা",
+          "blank: ",
+          "word:প্রশাসনের",
+          "blank: ",
+          "word:বিজ্ঞপ্তি"
+        ],
+        "bengaliWords": [
+          "জেলা",
+          "প্রশাসনের",
+          "বিজ্ঞপ্তি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 25,
+        "bengaliTrigramCount": 25,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881719",
+          "0xb37283",
+          "0xb59d1d",
+          "0xbb592c",
+          "0xc76ce3",
+          "0xca1655"
+        ]
+      },
+      {
+        "id": 11,
+        "text": "পৌরসভা কর্মী নিয়োগ",
+        "note": "",
+        "lexemes": [
+          "কর্মী",
+          "নিয়োগ",
+          "পৌরসভা"
+        ],
+        "tokenTypes": [
+          "word:পৌরসভা",
+          "blank: ",
+          "word:কর্মী",
+          "blank: ",
+          "word:নিয়োগ"
+        ],
+        "bengaliWords": [
+          "পৌরসভা",
+          "কর্মী",
+          "নিয়োগ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 20,
+        "bengaliTrigramCount": 20,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0xab56bc",
+          "0xb1f6cc",
+          "0xbe80d9",
+          "0xc74fae",
+          "0xcb367b",
+          "0xd01a46"
+        ]
+      },
+      {
+        "id": 12,
+        "text": "পুলিশ কনস্টেবল পদে নিয়োগ",
+        "note": "",
+        "lexemes": [
+          "কনস্টেবল",
+          "নিয়োগ",
+          "পদে",
+          "পুলিশ"
+        ],
+        "tokenTypes": [
+          "word:পুলিশ",
+          "blank: ",
+          "word:কনস্টেবল",
+          "blank: ",
+          "word:পদে",
+          "blank: ",
+          "word:নিয়োগ"
+        ],
+        "bengaliWords": [
+          "পুলিশ",
+          "কনস্টেবল",
+          "পদে",
+          "নিয়োগ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 25,
+        "bengaliTrigramCount": 25,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x8162b4",
+          "0x8c18d6",
+          "0x8ef444",
+          "0x9bb12b",
+          "0xa7372e",
+          "0xab56bc"
+        ]
+      },
+      {
+        "id": 13,
+        "text": "আবেদনের শেষ তারিখ বৃদ্ধি",
+        "note": "",
+        "lexemes": [
+          "আবেদনের",
+          "তারিখ",
+          "বৃদ্ধি",
+          "শেষ"
+        ],
+        "tokenTypes": [
+          "word:আবেদনের",
+          "blank: ",
+          "word:শেষ",
+          "blank: ",
+          "word:তারিখ",
+          "blank: ",
+          "word:বৃদ্ধি"
+        ],
+        "bengaliWords": [
+          "আবেদনের",
+          "শেষ",
+          "তারিখ",
+          "বৃদ্ধি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 25,
+        "bengaliTrigramCount": 25,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x89568c",
+          "0x901927",
+          "0x9056b1",
+          "0x978647",
+          "0x9c8e39",
+          "0xb4c104"
+        ]
+      },
+      {
+        "id": 14,
+        "text": "সংশোধনী বিজ্ঞপ্তি",
+        "note": "anusvara ং",
+        "lexemes": [
+          "বিজ্ঞপ্তি",
+          "সংশোধনী"
+        ],
+        "tokenTypes": [
+          "word:সংশোধনী",
+          "blank: ",
+          "word:বিজ্ঞপ্তি"
+        ],
+        "bengaliWords": [
+          "সংশোধনী",
+          "বিজ্ঞপ্তি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 18,
+        "bengaliTrigramCount": 18,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881719",
+          "0xb5dadc",
+          "0xb8bc61",
+          "0xc76ce3",
+          "0xca1655",
+          "0xed80eb"
+        ]
+      },
+      {
+        "id": 15,
+        "text": "মেধা তালিকা প্রকাশ",
+        "note": "",
+        "lexemes": [
+          "তালিকা",
+          "প্রকাশ",
+          "মেধা"
+        ],
+        "tokenTypes": [
+          "word:মেধা",
+          "blank: ",
+          "word:তালিকা",
+          "blank: ",
+          "word:প্রকাশ"
+        ],
+        "bengaliWords": [
+          "মেধা",
+          "তালিকা",
+          "প্রকাশ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 19,
+        "bengaliTrigramCount": 19,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0xa5f2e7",
+          "0xb59d1d",
+          "0xdb685e",
+          "0xe5cf50",
+          "0xebad6d",
+          "0xed9c09"
+        ]
+      },
+      {
+        "id": 16,
+        "text": "ভর্তি প্রক্রিয়া শুরু",
+        "note": "reph র্",
+        "lexemes": [
+          "প্রক্রিয়া",
+          "ভর্তি",
+          "শুরু"
+        ],
+        "tokenTypes": [
+          "word:ভর্তি",
+          "blank: ",
+          "word:প্রক্রিয়া",
+          "blank: ",
+          "word:শুরু"
+        ],
+        "bengaliWords": [
+          "ভর্তি",
+          "প্রক্রিয়া",
+          "শুরু"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 21,
+        "bengaliTrigramCount": 21,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x83e3c4",
+          "0x8cea49",
+          "0xa3b71b",
+          "0xb59d1d",
+          "0xcf19ab",
+          "0xd2b135"
+        ]
+      },
+      {
+        "id": 17,
+        "text": "উচ্চমাধ্যমিক পরীক্ষার সময়সূচি",
+        "note": "",
+        "lexemes": [
+          "উচ্চমাধ্যমিক",
+          "পরীক্ষার",
+          "সময়সূচি"
+        ],
+        "tokenTypes": [
+          "word:উচ্চমাধ্যমিক",
+          "blank: ",
+          "word:পরীক্ষার",
+          "blank: ",
+          "word:সময়সূচি"
+        ],
+        "bengaliWords": [
+          "উচ্চমাধ্যমিক",
+          "পরীক্ষার",
+          "সময়সূচি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 30,
+        "bengaliTrigramCount": 30,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881182",
+          "0x9d1315",
+          "0xa41dd8",
+          "0xa68ee7",
+          "0xabe64e",
+          "0xb1db1b"
+        ]
+      },
+      {
+        "id": 18,
+        "text": "মাধ্যমিক পরীক্ষার ফলাফল",
+        "note": "",
+        "lexemes": [
+          "পরীক্ষার",
+          "ফলাফল",
+          "মাধ্যমিক"
+        ],
+        "tokenTypes": [
+          "word:মাধ্যমিক",
+          "blank: ",
+          "word:পরীক্ষার",
+          "blank: ",
+          "word:ফলাফল"
+        ],
+        "bengaliWords": [
+          "মাধ্যমিক",
+          "পরীক্ষার",
+          "ফলাফল"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 24,
+        "bengaliTrigramCount": 24,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881182",
+          "0xa68ee7",
+          "0xabe64e",
+          "0xb36bc7",
+          "0xc5d613",
+          "0xc53aa7"
+        ]
+      },
+      {
+        "id": 19,
+        "text": "স্নাতকোত্তর ভর্তি বিজ্ঞপ্তি",
+        "note": "",
+        "lexemes": [
+          "বিজ্ঞপ্তি",
+          "ভর্তি",
+          "স্নাতকোত্তর"
+        ],
+        "tokenTypes": [
+          "word:স্নাতকোত্তর",
+          "blank: ",
+          "word:ভর্তি",
+          "blank: ",
+          "word:বিজ্ঞপ্তি"
+        ],
+        "bengaliWords": [
+          "স্নাতকোত্তর",
+          "ভর্তি",
+          "বিজ্ঞপ্তি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 24,
+        "bengaliTrigramCount": 24,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x81b546",
+          "0x881719",
+          "0xb71b0e",
+          "0xc76ce3",
+          "0xca1655",
+          "0xd2b135"
+        ]
+      },
+      {
+        "id": 20,
+        "text": "সরকারি ছাত্রাবাসে আসন",
+        "note": "",
+        "lexemes": [
+          "আসন",
+          "ছাত্রাবাসে",
+          "সরকারি"
+        ],
+        "tokenTypes": [
+          "word:সরকারি",
+          "blank: ",
+          "word:ছাত্রাবাসে",
+          "blank: ",
+          "word:আসন"
+        ],
+        "bengaliWords": [
+          "সরকারি",
+          "ছাত্রাবাসে",
+          "আসন"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 22,
+        "bengaliTrigramCount": 22,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x806177",
+          "0x89568c",
+          "0x969948",
+          "0x9c8e39",
+          "0xc720d7",
+          "0xdc5453"
+        ]
+      },
+      {
+        "id": 21,
+        "text": "বার্ধক্য ভাতা প্রকল্প",
+        "note": "",
+        "lexemes": [
+          "প্রকল্প",
+          "বার্ধক্য",
+          "ভাতা"
+        ],
+        "tokenTypes": [
+          "word:বার্ধক্য",
+          "blank: ",
+          "word:ভাতা",
+          "blank: ",
+          "word:প্রকল্প"
+        ],
+        "bengaliWords": [
+          "বার্ধক্য",
+          "ভাতা",
+          "প্রকল্প"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 20,
+        "bengaliTrigramCount": 20,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x8963ec",
+          "0xb59d1d",
+          "0xc14cfa",
+          "0xc29e50",
+          "0xce83e6",
+          "0xdc7785"
+        ]
+      },
+      {
+        "id": 22,
+        "text": "বিধবা ভাতা আবেদন",
+        "note": "",
+        "lexemes": [
+          "আবেদন",
+          "বিধবা",
+          "ভাতা"
+        ],
+        "tokenTypes": [
+          "word:বিধবা",
+          "blank: ",
+          "word:ভাতা",
+          "blank: ",
+          "word:আবেদন"
+        ],
+        "bengaliWords": [
+          "বিধবা",
+          "ভাতা",
+          "আবেদন"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 17,
+        "bengaliTrigramCount": 17,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881719",
+          "0x978647",
+          "0x9c8e39",
+          "0xa82219",
+          "0xb0dca3",
+          "0xc14cfa"
+        ]
+      },
+      {
+        "id": 23,
+        "text": "প্রতিবন্ধী ভাতা",
+        "note": "",
+        "lexemes": [
+          "প্রতিবন্ধী",
+          "ভাতা"
+        ],
+        "tokenTypes": [
+          "word:প্রতিবন্ধী",
+          "blank: ",
+          "word:ভাতা"
+        ],
+        "bengaliWords": [
+          "প্রতিবন্ধী",
+          "ভাতা"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 16,
+        "bengaliTrigramCount": 16,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x95ced3",
+          "0xb3cbfd",
+          "0xb59d1d",
+          "0xb8bc99",
+          "0xc14cfa",
+          "0xc29e50"
+        ]
+      },
+      {
+        "id": 24,
+        "text": "তফসিলি জাতি ও উপজাতি বৃত্তি",
+        "note": "single-letter word ও",
+        "lexemes": [
+          "উপজাতি",
+          "ও",
+          "জাতি",
+          "তফসিলি",
+          "বৃত্তি"
+        ],
+        "tokenTypes": [
+          "word:তফসিলি",
+          "blank: ",
+          "word:জাতি",
+          "blank: ",
+          "word:ও",
+          "blank: ",
+          "word:উপজাতি",
+          "blank: ",
+          "word:বৃত্তি"
+        ],
+        "bengaliWords": [
+          "তফসিলি",
+          "জাতি",
+          "ও",
+          "উপজাতি",
+          "বৃত্তি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 23,
+        "bengaliTrigramCount": 23,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x824a12",
+          "0x8641e1",
+          "0x901927",
+          "0xcc2fcd",
+          "0xd0d941",
+          "0xe5efa2"
+        ]
+      },
+      {
+        "id": 25,
+        "text": "সংখ্যালঘু বৃত্তি প্রকল্প",
+        "note": "",
+        "lexemes": [
+          "প্রকল্প",
+          "বৃত্তি",
+          "সংখ্যালঘু"
+        ],
+        "tokenTypes": [
+          "word:সংখ্যালঘু",
+          "blank: ",
+          "word:বৃত্তি",
+          "blank: ",
+          "word:প্রকল্প"
+        ],
+        "bengaliWords": [
+          "সংখ্যালঘু",
+          "বৃত্তি",
+          "প্রকল্প"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 23,
+        "bengaliTrigramCount": 23,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x901927",
+          "0x9d048f",
+          "0xb59d1d",
+          "0xce83e6",
+          "0xd77b70",
+          "0xeb019e"
+        ]
+      },
+      {
+        "id": 26,
+        "text": "গ্রুপ ডি পদে নিয়োগ",
+        "note": "",
+        "lexemes": [
+          "গ্রুপ",
+          "ডি",
+          "নিয়োগ",
+          "পদে"
+        ],
+        "tokenTypes": [
+          "word:গ্রুপ",
+          "blank: ",
+          "word:ডি",
+          "blank: ",
+          "word:পদে",
+          "blank: ",
+          "word:নিয়োগ"
+        ],
+        "bengaliWords": [
+          "গ্রুপ",
+          "ডি",
+          "পদে",
+          "নিয়োগ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 20,
+        "bengaliTrigramCount": 20,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x8ef444",
+          "0x97d82b",
+          "0xa7372e",
+          "0xab56bc",
+          "0xb1f6cc",
+          "0xbe80d9"
+        ]
+      },
+      {
+        "id": 27,
+        "text": "করণিক পদের পরীক্ষা",
+        "note": "",
+        "lexemes": [
+          "করণিক",
+          "পদের",
+          "পরীক্ষা"
+        ],
+        "tokenTypes": [
+          "word:করণিক",
+          "blank: ",
+          "word:পদের",
+          "blank: ",
+          "word:পরীক্ষা"
+        ],
+        "bengaliWords": [
+          "করণিক",
+          "পদের",
+          "পরীক্ষা"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 18,
+        "bengaliTrigramCount": 17,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881182",
+          "0x898f6d",
+          "0x8ef444",
+          "0xa68ee7",
+          "0xa7372e",
+          "0xa8b772"
+        ]
+      },
+      {
+        "id": 28,
+        "text": "স্বাস্থ্য দপ্তরে নার্স নিয়োগ",
+        "note": "",
+        "lexemes": [
+          "দপ্তরে",
+          "নার্স",
+          "নিয়োগ",
+          "স্বাস্থ্য"
+        ],
+        "tokenTypes": [
+          "word:স্বাস্থ্য",
+          "blank: ",
+          "word:দপ্তরে",
+          "blank: ",
+          "word:নার্স",
+          "blank: ",
+          "word:নিয়োগ"
+        ],
+        "bengaliWords": [
+          "স্বাস্থ্য",
+          "দপ্তরে",
+          "নার্স",
+          "নিয়োগ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 27,
+        "bengaliTrigramCount": 27,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x8963ec",
+          "0xab56bc",
+          "0xb1f6cc",
+          "0xb101bb",
+          "0xbe80d9",
+          "0xd7c1ca"
+        ]
+      },
+      {
+        "id": 29,
+        "text": "অঙ্গনওয়াড়ি কর্মী নিয়োগ",
+        "note": "precomposed ড়",
+        "lexemes": [
+          "অঙ্গনওয়াড়ি",
+          "কর্মী",
+          "নিয়োগ"
+        ],
+        "tokenTypes": [
+          "word:অঙ্গনওয়াড়ি",
+          "blank: ",
+          "word:কর্মী",
+          "blank: ",
+          "word:নিয়োগ"
+        ],
+        "bengaliWords": [
+          "অঙ্গনওয়াড়ি",
+          "কর্মী",
+          "নিয়োগ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 26,
+        "bengaliTrigramCount": 26,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x8586f0",
+          "0x94063c",
+          "0xa7e769",
+          "0xab56bc",
+          "0xb1f6cc",
+          "0xbe80d9"
+        ]
+      },
+      {
+        "id": 30,
+        "text": "পঞ্চায়েত সচিব পদ",
+        "note": "",
+        "lexemes": [
+          "পঞ্চায়েত",
+          "পদ",
+          "সচিব"
+        ],
+        "tokenTypes": [
+          "word:পঞ্চায়েত",
+          "blank: ",
+          "word:সচিব",
+          "blank: ",
+          "word:পদ"
+        ],
+        "bengaliWords": [
+          "পঞ্চায়েত",
+          "সচিব",
+          "পদ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 17,
+        "bengaliTrigramCount": 17,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x8ef444",
+          "0x95cc6f",
+          "0xa4300f",
+          "0xacf97e",
+          "0xd095ed",
+          "0xd3d238"
+        ]
+      },
+      {
+        "id": 31,
+        "text": "কলকাতা পৌরনিগম বিজ্ঞপ্তি",
+        "note": "",
+        "lexemes": [
+          "কলকাতা",
+          "পৌরনিগম",
+          "বিজ্ঞপ্তি"
+        ],
+        "tokenTypes": [
+          "word:কলকাতা",
+          "blank: ",
+          "word:পৌরনিগম",
+          "blank: ",
+          "word:বিজ্ঞপ্তি"
+        ],
+        "bengaliWords": [
+          "কলকাতা",
+          "পৌরনিগম",
+          "বিজ্ঞপ্তি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 25,
+        "bengaliTrigramCount": 25,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881719",
+          "0xa8c37c",
+          "0xc14cfa",
+          "0xc74fae",
+          "0xc76ce3",
+          "0xca1655"
+        ]
+      },
+      {
+        "id": 32,
+        "text": "শিক্ষকের শূন্য পদ",
+        "note": "inflection of শিক্ষক",
+        "lexemes": [
+          "পদ",
+          "শিক্ষকের",
+          "শূন্য"
+        ],
+        "tokenTypes": [
+          "word:শিক্ষকের",
+          "blank: ",
+          "word:শূন্য",
+          "blank: ",
+          "word:পদ"
+        ],
+        "bengaliWords": [
+          "শিক্ষকের",
+          "শূন্য",
+          "পদ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 17,
+        "bengaliTrigramCount": 17,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x85c31b",
+          "0x8963ec",
+          "0x8ef444",
+          "0xa68ee7",
+          "0xebc214",
+          "0xf0168b"
+        ]
+      },
+      {
+        "id": 33,
+        "text": "শিক্ষকদের বদলি",
+        "note": "inflection of শিক্ষক",
+        "lexemes": [
+          "বদলি",
+          "শিক্ষকদের"
+        ],
+        "tokenTypes": [
+          "word:শিক্ষকদের",
+          "blank: ",
+          "word:বদলি"
+        ],
+        "bengaliWords": [
+          "শিক্ষকদের",
+          "বদলি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 15,
+        "bengaliTrigramCount": 15,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x85c31b",
+          "0x8aeccd",
+          "0xa68ee7",
+          "0xc7a1b2",
+          "0xcf89c2",
+          "0xd16c20"
+        ]
+      },
+      {
+        "id": 34,
+        "text": "সরকারী চাকরি",
+        "note": "spelling variant of সরকারি",
+        "lexemes": [
+          "চাকরি",
+          "সরকারী"
+        ],
+        "tokenTypes": [
+          "word:সরকারী",
+          "blank: ",
+          "word:চাকরি"
+        ],
+        "bengaliWords": [
+          "সরকারী",
+          "চাকরি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 13,
+        "bengaliTrigramCount": 13,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x969948",
+          "0xc720d7",
+          "0xd3d238",
+          "0xe5cf50",
+          "0xe7eb73",
+          "0xf21c99"
+        ]
+      },
+      {
+        "id": 35,
+        "text": "স্কলারশিপ আবেদন",
+        "note": "",
+        "lexemes": [
+          "আবেদন",
+          "স্কলারশিপ"
+        ],
+        "tokenTypes": [
+          "word:স্কলারশিপ",
+          "blank: ",
+          "word:আবেদন"
+        ],
+        "bengaliWords": [
+          "স্কলারশিপ",
+          "আবেদন"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 16,
+        "bengaliTrigramCount": 16,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x82315a",
+          "0x8e7197",
+          "0x978647",
+          "0x9c8e39",
+          "0xa82219",
+          "0xabaaba"
+        ]
+      },
+      {
+        "id": 36,
+        "text": "স্কলারশীপ পোর্টাল",
+        "note": "spelling variant",
+        "lexemes": [
+          "পোর্টাল",
+          "স্কলারশীপ"
+        ],
+        "tokenTypes": [
+          "word:স্কলারশীপ",
+          "blank: ",
+          "word:পোর্টাল"
+        ],
+        "bengaliWords": [
+          "স্কলারশীপ",
+          "পোর্টাল"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 18,
+        "bengaliTrigramCount": 17,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x82315a",
+          "0x8e7197",
+          "0xaa5948",
+          "0xcfec2b",
+          "0x00d571",
+          "0x09ebd4"
+        ]
+      },
+      {
+        "id": 37,
+        "text": "কোলকাতা জেলা",
+        "note": "spelling variant of কলকাতা",
+        "lexemes": [
+          "কোলকাতা",
+          "জেলা"
+        ],
+        "tokenTypes": [
+          "word:কোলকাতা",
+          "blank: ",
+          "word:জেলা"
+        ],
+        "bengaliWords": [
+          "কোলকাতা",
+          "জেলা"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 13,
+        "bengaliTrigramCount": 13,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x972f25",
+          "0xa8c37c",
+          "0xb37283",
+          "0xc14cfa",
+          "0xde97d2",
+          "0xe6aeda"
+        ]
+      },
+      {
+        "id": 38,
+        "text": "ডব্লিউবিসিএস পরীক্ষা",
+        "note": "abbreviation in Bengali script",
+        "lexemes": [
+          "ডব্লিউবিসিএস",
+          "পরীক্ষা"
+        ],
+        "tokenTypes": [
+          "word:ডব্লিউবিসিএস",
+          "blank: ",
+          "word:পরীক্ষা"
+        ],
+        "bengaliWords": [
+          "ডব্লিউবিসিএস",
+          "পরীক্ষা"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 21,
+        "bengaliTrigramCount": 21,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881182",
+          "0x8c6171",
+          "0x921465",
+          "0xa68ee7",
+          "0xaccb8c",
+          "0xbc4fd2"
+        ]
+      },
+      {
+        "id": 39,
+        "text": "এসএসসি নিয়োগ",
+        "note": "abbreviation in Bengali script",
+        "lexemes": [
+          "এসএসসি",
+          "নিয়োগ"
+        ],
+        "tokenTypes": [
+          "word:এসএসসি",
+          "blank: ",
+          "word:নিয়োগ"
+        ],
+        "bengaliWords": [
+          "এসএসসি",
+          "নিয়োগ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 14,
+        "bengaliTrigramCount": 14,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0xab56bc",
+          "0xb1f6cc",
+          "0xb5da80",
+          "0xbe80d9",
+          "0xdad45c",
+          "0xe526b6"
+        ]
+      },
+      {
+        "id": 40,
+        "text": "বিদ্যুৎ দপ্তরে নিয়োগ",
+        "note": "khanda ta ৎ",
+        "lexemes": [
+          "দপ্তরে",
+          "নিয়োগ",
+          "বিদ্যুৎ"
+        ],
+        "tokenTypes": [
+          "word:বিদ্যুৎ",
+          "blank: ",
+          "word:দপ্তরে",
+          "blank: ",
+          "word:নিয়োগ"
+        ],
+        "bengaliWords": [
+          "বিদ্যুৎ",
+          "দপ্তরে",
+          "নিয়োগ"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 22,
+        "bengaliTrigramCount": 22,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881719",
+          "0x8be433",
+          "0xab56bc",
+          "0xb1f6cc",
+          "0xb101bb",
+          "0xbe80d9"
+        ]
+      },
+      {
+        "id": 41,
+        "text": "উৎসশ্রী পোর্টাল",
+        "note": "khanda ta ৎ mid-word",
+        "lexemes": [
+          "উৎসশ্রী",
+          "পোর্টাল"
+        ],
+        "tokenTypes": [
+          "word:উৎসশ্রী",
+          "blank: ",
+          "word:পোর্টাল"
+        ],
+        "bengaliWords": [
+          "উৎসশ্রী",
+          "পোর্টাল"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 16,
+        "bengaliTrigramCount": 15,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0xaa5948",
+          "0xd4ca4b",
+          "0xf21c99",
+          "0xfdbd58",
+          "0x01e82c",
+          "0x051b83"
+        ]
+      },
+      {
+        "id": 42,
+        "text": "বিজ্ঞপ্তি নং ১২/২০২৬",
+        "note": "Bengali digits",
+        "lexemes": [
+          "নং",
+          "বিজ্ঞপ্তি",
+          "১২",
+          "২০২৬"
+        ],
+        "tokenTypes": [
+          "word:বিজ্ঞপ্তি",
+          "blank: ",
+          "word:নং",
+          "blank: ",
+          "word:১২",
+          "blank:/",
+          "word:২০২৬"
+        ],
+        "bengaliWords": [
+          "বিজ্ঞপ্তি",
+          "নং"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 21,
+        "bengaliTrigramCount": 21,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881719",
+          "0x946e98",
+          "0x9801d4",
+          "0x9a1ba4",
+          "0xa0baa4",
+          "0xb33e46"
+        ]
+      },
+      {
+        "id": 43,
+        "text": "আবেদন ফি ৫০০ টাকা",
+        "note": "Bengali digits",
+        "lexemes": [
+          "আবেদন",
+          "টাকা",
+          "ফি",
+          "৫০০"
+        ],
+        "tokenTypes": [
+          "word:আবেদন",
+          "blank: ",
+          "word:ফি",
+          "blank: ",
+          "word:৫০০",
+          "blank: ",
+          "word:টাকা"
+        ],
+        "bengaliWords": [
+          "আবেদন",
+          "ফি",
+          "টাকা"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 18,
+        "bengaliTrigramCount": 18,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x978647",
+          "0x9c8e39",
+          "0xa5f2e7",
+          "0xa82219",
+          "0xe1e1b1",
+          "0xe9d2e6"
+        ]
+      },
+      {
+        "id": 44,
+        "text": "বয়সসীমা ১৮ থেকে ৩৫ বছর",
+        "note": "Bengali digits",
+        "lexemes": [
+          "থেকে",
+          "বছর",
+          "বয়সসীমা",
+          "১৮",
+          "৩৫"
+        ],
+        "tokenTypes": [
+          "word:বয়সসীমা",
+          "blank: ",
+          "word:১৮",
+          "blank: ",
+          "word:থেকে",
+          "blank: ",
+          "word:৩৫",
+          "blank: ",
+          "word:বছর"
+        ],
+        "bengaliWords": [
+          "বয়সসীমা",
+          "থেকে",
+          "বছর"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 23,
+        "bengaliTrigramCount": 23,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x860e46",
+          "0x90d3a3",
+          "0xafbec7",
+          "0xd45371",
+          "0xec07ae",
+          "0xeeff5e"
+        ]
+      },
+      {
+        "id": 45,
+        "text": "যোগ্যতা স্নাতক ডিগ্রি",
+        "note": "",
+        "lexemes": [
+          "ডিগ্রি",
+          "যোগ্যতা",
+          "স্নাতক"
+        ],
+        "tokenTypes": [
+          "word:যোগ্যতা",
+          "blank: ",
+          "word:স্নাতক",
+          "blank: ",
+          "word:ডিগ্রি"
+        ],
+        "bengaliWords": [
+          "যোগ্যতা",
+          "স্নাতক",
+          "ডিগ্রি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 21,
+        "bengaliTrigramCount": 21,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x81b546",
+          "0xa3b71b",
+          "0xad8212",
+          "0xb55b9f",
+          "0xbbd044",
+          "0xde97d2"
+        ]
+      },
+      {
+        "id": 46,
+        "text": "ক্ষুদ্র ও মাঝারি শিল্প প্রকল্প",
+        "note": "",
+        "lexemes": [
+          "ও",
+          "ক্ষুদ্র",
+          "প্রকল্প",
+          "মাঝারি",
+          "শিল্প"
+        ],
+        "tokenTypes": [
+          "word:ক্ষুদ্র",
+          "blank: ",
+          "word:ও",
+          "blank: ",
+          "word:মাঝারি",
+          "blank: ",
+          "word:শিল্প",
+          "blank: ",
+          "word:প্রকল্প"
+        ],
+        "bengaliWords": [
+          "ক্ষুদ্র",
+          "ও",
+          "মাঝারি",
+          "শিল্প",
+          "প্রকল্প"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 26,
+        "bengaliTrigramCount": 26,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x89568c",
+          "0xa68ee7",
+          "0xb59d1d",
+          "0xce83e6",
+          "0xd0d941",
+          "0xd4f799"
+        ]
+      },
+      {
+        "id": 47,
+        "text": "গ্রামীণ কর্মসংস্থান প্রকল্প",
+        "note": "",
+        "lexemes": [
+          "কর্মসংস্থান",
+          "গ্রামীণ",
+          "প্রকল্প"
+        ],
+        "tokenTypes": [
+          "word:গ্রামীণ",
+          "blank: ",
+          "word:কর্মসংস্থান",
+          "blank: ",
+          "word:প্রকল্প"
+        ],
+        "bengaliWords": [
+          "গ্রামীণ",
+          "কর্মসংস্থান",
+          "প্রকল্প"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 25,
+        "bengaliTrigramCount": 25,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0xa957cc",
+          "0xac0079",
+          "0xb59d1d",
+          "0xccc4b8",
+          "0xce83e6",
+          "0xd4289e"
+        ]
+      },
+      {
+        "id": 48,
+        "text": "WBJEE ভর্তি পরীক্ষা",
+        "note": "mixed Latin and Bengali",
+        "lexemes": [
+          "wbjee",
+          "পরীক্ষা",
+          "ভর্তি"
+        ],
+        "tokenTypes": [
+          "asciiword:WBJEE",
+          "blank: ",
+          "word:ভর্তি",
+          "blank: ",
+          "word:পরীক্ষা"
+        ],
+        "bengaliWords": [
+          "ভর্তি",
+          "পরীক্ষা"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 20,
+        "bengaliTrigramCount": 14,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881182",
+          "0xa68ee7",
+          "0xc53aa7",
+          "0xd2b135",
+          "0xdc7785",
+          "0xdf4190"
+        ]
+      },
+      {
+        "id": 49,
+        "text": "নিয়োগ বিজ্ঞপ্তি",
+        "note": "SYNTHETIC: য় written as য + nukta (decomposed)",
+        "lexemes": [
+          "নিয়োগ",
+          "বিজ্ঞপ্তি"
+        ],
+        "tokenTypes": [
+          "word:নিয়োগ",
+          "blank: ",
+          "word:বিজ্ঞপ্তি"
+        ],
+        "bengaliWords": [
+          "নিয়োগ",
+          "বিজ্ঞপ্তি"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 17,
+        "bengaliTrigramCount": 17,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x881719",
+          "0xab56bc",
+          "0xb1f6cc",
+          "0xbe80d9",
+          "0xc76ce3",
+          "0xca1655"
+        ]
+      },
+      {
+        "id": 50,
+        "text": "অঙ্গনওয়াড়ি কর্মী",
+        "note": "SYNTHETIC: ড় written as ড + nukta (decomposed)",
+        "lexemes": [
+          "অঙ্গনওয়াড়ি",
+          "কর্মী"
+        ],
+        "tokenTypes": [
+          "word:অঙ্গনওয়াড়ি",
+          "blank: ",
+          "word:কর্মী"
+        ],
+        "bengaliWords": [
+          "অঙ্গনওয়াড়ি",
+          "কর্মী"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 19,
+        "bengaliTrigramCount": 19,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0x8586f0",
+          "0x94063c",
+          "0xa7e769",
+          "0xd5e2cd",
+          "0xf34b51",
+          "0x02363b"
+        ]
+      },
+      {
+        "id": 51,
+        "text": "র‍্যালি প্রতিযোগিতা",
+        "note": "SYNTHETIC: zero-width joiner (ZWJ) inside a word",
+        "lexemes": [
+          "প্রতিযোগিতা",
+          "র‍্যালি"
+        ],
+        "tokenTypes": [
+          "word:র‍্যালি",
+          "blank: ",
+          "word:প্রতিযোগিতা"
+        ],
+        "bengaliWords": [
+          "র‍্যালি",
+          "প্রতিযোগিতা"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 18,
+        "bengaliTrigramCount": 18,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0xb1918b",
+          "0xb3cbfd",
+          "0xb59d1d",
+          "0xb55b9f",
+          "0xd77b70",
+          "0xde97d2"
+        ]
+      },
+      {
+        "id": 52,
+        "text": "ব্‌যাংক অ্যাকাউন্ট",
+        "note": "SYNTHETIC: zero-width non-joiner (ZWNJ) inside a word",
+        "lexemes": [
+          "অ্যাকাউন্ট",
+          "ব্‌যাংক"
+        ],
+        "tokenTypes": [
+          "word:ব্‌যাংক",
+          "blank: ",
+          "word:অ্যাকাউন্ট"
+        ],
+        "bengaliWords": [
+          "ব্‌যাংক",
+          "অ্যাকাউন্ট"
+        ],
+        "wordsNotKeptIntact": [],
+        "bengaliCharsTreatedAsBlank": [],
+        "trigramCount": 16,
+        "bengaliTrigramCount": 16,
+        "bengaliWordsWithoutTrigrams": [],
+        "sampleTrigrams": [
+          "0xd1471f",
+          "0xd5be24",
+          "0xd77b70",
+          "0xf0168b",
+          "0x017850",
+          "0x16c2cc"
+        ]
+      }
+    ],
+    "similarity": [
+      {
+        "a": "শিক্ষক",
+        "b": "শিক্ষকের",
+        "similarity": 0.6,
+        "wordSimilarity": 0.857,
+        "sameFullTextLexeme": false
+      },
+      {
+        "a": "শিক্ষক",
+        "b": "শিক্ষকদের",
+        "similarity": 0.545,
+        "wordSimilarity": 0.857,
+        "sameFullTextLexeme": false
+      },
+      {
+        "a": "সরকারি",
+        "b": "সরকারী",
+        "similarity": 0.556,
+        "wordSimilarity": 0.714,
+        "sameFullTextLexeme": false
+      },
+      {
+        "a": "স্কলারশিপ",
+        "b": "স্কলারশীপ",
+        "similarity": 0.538,
+        "wordSimilarity": 0.7,
+        "sameFullTextLexeme": false
+      },
+      {
+        "a": "কলকাতা",
+        "b": "কোলকাতা",
+        "similarity": 0.5,
+        "wordSimilarity": 0.571,
+        "sameFullTextLexeme": false
+      },
+      {
+        "a": "নিয়োগ",
+        "b": "নিয়োগ",
+        "similarity": 1,
+        "wordSimilarity": 1,
+        "sameFullTextLexeme": true
+      },
+      {
+        "a": "প্রকল্প",
+        "b": "প্রকল্পের",
+        "similarity": 0.667,
+        "wordSimilarity": 1,
+        "sameFullTextLexeme": false
+      },
+      {
+        "a": "বিজ্ঞপ্তি",
+        "b": "বিজ্ঞপ্তির",
+        "similarity": 0.75,
+        "wordSimilarity": 0.9,
+        "sameFullTextLexeme": false
+      }
+    ],
+    "normalisation": [
+      {
+        "a": "নিয়োগ (U+09A8 U+09BF U+09DF U+09CB U+0997)",
+        "b": "নিয়োগ (U+09A8 U+09BF U+09AF U+09BC U+09CB U+0997)",
+        "rawEqual": false,
+        "sameLexemeWithoutNormalisation": false,
+        "nfcEqual": true,
+        "nfcForm": "U+09A8 U+09BF U+09AF U+09BC U+09CB U+0997",
+        "trigramSimilarityWithoutNormalisation": 0.3
+      },
+      {
+        "a": "অঙ্গনওয়াড়ি (U+0985 U+0999 U+09CD U+0997 U+09A8 U+0993 U+09DF U+09BE U+09DC U+09BF)",
+        "b": "অঙ্গনওয়াড়ি (U+0985 U+0999 U+09CD U+0997 U+09A8 U+0993 U+09AF U+09BC U+09BE U+09A1 U+09BC U+09BF)",
+        "rawEqual": false,
+        "sameLexemeWithoutNormalisation": false,
+        "nfcEqual": true,
+        "nfcForm": "U+0985 U+0999 U+09CD U+0997 U+09A8 U+0993 U+09AF U+09BC U+09BE U+09A1 U+09BC U+09BF",
+        "trigramSimilarityWithoutNormalisation": 0.333
+      }
+    ],
+    "summary": {
+      "phrases": 52,
+      "phrasesWithBengaliWords": 52,
+      "phrasesAllBengaliWordsIntact": 52,
+      "phrasesWithBengaliTrigrams": 52
+    }
+  },
+  "sqlite": {
+    "unicode61_default": {
+      "tokenizer": "unicode61",
+      "phrasesWithBengaliWords": 52,
+      "phrasesAllBengaliWordsIntact": 0,
+      "prefixMatchRowsFor_শিক্ষক": [
+        1,
+        2,
+        32,
+        33
+      ],
+      "perPhrase": [
+        {
+          "id": 1,
+          "terms": [
+            "শ",
+            "ক",
+            "ষক",
+            "ন",
+            "য",
+            "গ",
+            "ব",
+            "জ",
+            "ঞপ",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "শিক্ষক",
+            "নিয়োগ",
+            "বিজ্ঞপ্তি"
+          ]
+        },
+        {
+          "id": 2,
+          "terms": [
+            "প",
+            "র",
+            "থম",
+            "ক",
+            "শ",
+            "ক",
+            "ষক",
+            "ন",
+            "য",
+            "গ",
+            "পর",
+            "ক",
+            "ষ"
+          ],
+          "wordsNotKeptIntact": [
+            "প্রাথমিক",
+            "শিক্ষক",
+            "নিয়োগ",
+            "পরীক্ষা"
+          ]
+        },
+        {
+          "id": 3,
+          "terms": [
+            "পশ",
+            "চ",
+            "মবঙ",
+            "গ",
+            "সরক",
+            "র",
+            "চ",
+            "কর",
+            "র",
+            "ব",
+            "জ",
+            "ঞপ",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "পশ্চিমবঙ্গ",
+            "সরকারি",
+            "চাকরির",
+            "বিজ্ঞপ্তি"
+          ]
+        },
+        {
+          "id": 4,
+          "terms": [
+            "ছ",
+            "ত",
+            "রছ",
+            "ত",
+            "র",
+            "দ",
+            "র",
+            "জন",
+            "য",
+            "ব",
+            "ত",
+            "ত",
+            "প",
+            "রকল",
+            "প"
+          ],
+          "wordsNotKeptIntact": [
+            "ছাত্রছাত্রীদের",
+            "জন্য",
+            "বৃত্তি",
+            "প্রকল্প"
+          ]
+        },
+        {
+          "id": 5,
+          "terms": [
+            "ঐক",
+            "যশ",
+            "র",
+            "ব",
+            "ত",
+            "ত",
+            "আব",
+            "দন"
+          ],
+          "wordsNotKeptIntact": [
+            "ঐক্যশ্রী",
+            "বৃত্তি",
+            "আবেদন"
+          ]
+        },
+        {
+          "id": 6,
+          "terms": [
+            "কন",
+            "য",
+            "শ",
+            "র",
+            "প",
+            "রকল",
+            "প"
+          ],
+          "wordsNotKeptIntact": [
+            "কন্যাশ্রী",
+            "প্রকল্প"
+          ]
+        },
+        {
+          "id": 7,
+          "terms": [
+            "লক",
+            "ষ",
+            "ম",
+            "র",
+            "ভ",
+            "ন",
+            "ড",
+            "র",
+            "আব",
+            "দন"
+          ],
+          "wordsNotKeptIntact": [
+            "লক্ষ্মীর",
+            "ভান্ডার",
+            "আবেদন"
+          ]
+        },
+        {
+          "id": 8,
+          "terms": [
+            "স",
+            "ব",
+            "স",
+            "থ",
+            "যস",
+            "থ",
+            "ক",
+            "র",
+            "ড"
+          ],
+          "wordsNotKeptIntact": [
+            "স্বাস্থ্যসাথী",
+            "কার্ড"
+          ]
+        },
+        {
+          "id": 9,
+          "terms": [
+            "ক",
+            "ষকবন",
+            "ধ",
+            "প",
+            "রকল",
+            "প",
+            "র",
+            "সহ",
+            "য",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "কৃষকবন্ধু",
+            "প্রকল্পের",
+            "সহায়তা"
+          ]
+        },
+        {
+          "id": 10,
+          "terms": [
+            "জ",
+            "ল",
+            "প",
+            "রশ",
+            "সন",
+            "র",
+            "ব",
+            "জ",
+            "ঞপ",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "জেলা",
+            "প্রশাসনের",
+            "বিজ্ঞপ্তি"
+          ]
+        },
+        {
+          "id": 11,
+          "terms": [
+            "প",
+            "রসভ",
+            "কর",
+            "ম",
+            "ন",
+            "য",
+            "গ"
+          ],
+          "wordsNotKeptIntact": [
+            "পৌরসভা",
+            "কর্মী",
+            "নিয়োগ"
+          ]
+        },
+        {
+          "id": 12,
+          "terms": [
+            "প",
+            "ল",
+            "শ",
+            "কনস",
+            "ট",
+            "বল",
+            "পদ",
+            "ন",
+            "য",
+            "গ"
+          ],
+          "wordsNotKeptIntact": [
+            "পুলিশ",
+            "কনস্টেবল",
+            "পদে",
+            "নিয়োগ"
+          ]
+        },
+        {
+          "id": 13,
+          "terms": [
+            "আব",
+            "দন",
+            "র",
+            "শ",
+            "ষ",
+            "ত",
+            "র",
+            "খ",
+            "ব",
+            "দ",
+            "ধ"
+          ],
+          "wordsNotKeptIntact": [
+            "আবেদনের",
+            "শেষ",
+            "তারিখ",
+            "বৃদ্ধি"
+          ]
+        },
+        {
+          "id": 14,
+          "terms": [
+            "স",
+            "শ",
+            "ধন",
+            "ব",
+            "জ",
+            "ঞপ",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "সংশোধনী",
+            "বিজ্ঞপ্তি"
+          ]
+        },
+        {
+          "id": 15,
+          "terms": [
+            "ম",
+            "ধ",
+            "ত",
+            "ল",
+            "ক",
+            "প",
+            "রক",
+            "শ"
+          ],
+          "wordsNotKeptIntact": [
+            "মেধা",
+            "তালিকা",
+            "প্রকাশ"
+          ]
+        },
+        {
+          "id": 16,
+          "terms": [
+            "ভর",
+            "ত",
+            "প",
+            "রক",
+            "র",
+            "য",
+            "শ",
+            "র"
+          ],
+          "wordsNotKeptIntact": [
+            "ভর্তি",
+            "প্রক্রিয়া",
+            "শুরু"
+          ]
+        },
+        {
+          "id": 17,
+          "terms": [
+            "উচ",
+            "চম",
+            "ধ",
+            "যম",
+            "ক",
+            "পর",
+            "ক",
+            "ষ",
+            "র",
+            "সময",
+            "স",
+            "চ"
+          ],
+          "wordsNotKeptIntact": [
+            "উচ্চমাধ্যমিক",
+            "পরীক্ষার",
+            "সময়সূচি"
+          ]
+        },
+        {
+          "id": 18,
+          "terms": [
+            "ম",
+            "ধ",
+            "যম",
+            "ক",
+            "পর",
+            "ক",
+            "ষ",
+            "র",
+            "ফল",
+            "ফল"
+          ],
+          "wordsNotKeptIntact": [
+            "মাধ্যমিক",
+            "পরীক্ষার",
+            "ফলাফল"
+          ]
+        },
+        {
+          "id": 19,
+          "terms": [
+            "স",
+            "ন",
+            "তক",
+            "ত",
+            "তর",
+            "ভর",
+            "ত",
+            "ব",
+            "জ",
+            "ঞপ",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "স্নাতকোত্তর",
+            "ভর্তি",
+            "বিজ্ঞপ্তি"
+          ]
+        },
+        {
+          "id": 20,
+          "terms": [
+            "সরক",
+            "র",
+            "ছ",
+            "ত",
+            "র",
+            "ব",
+            "স",
+            "আসন"
+          ],
+          "wordsNotKeptIntact": [
+            "সরকারি",
+            "ছাত্রাবাসে"
+          ]
+        },
+        {
+          "id": 21,
+          "terms": [
+            "ব",
+            "র",
+            "ধক",
+            "য",
+            "ভ",
+            "ত",
+            "প",
+            "রকল",
+            "প"
+          ],
+          "wordsNotKeptIntact": [
+            "বার্ধক্য",
+            "ভাতা",
+            "প্রকল্প"
+          ]
+        },
+        {
+          "id": 22,
+          "terms": [
+            "ব",
+            "ধব",
+            "ভ",
+            "ত",
+            "আব",
+            "দন"
+          ],
+          "wordsNotKeptIntact": [
+            "বিধবা",
+            "ভাতা",
+            "আবেদন"
+          ]
+        },
+        {
+          "id": 23,
+          "terms": [
+            "প",
+            "রত",
+            "বন",
+            "ধ",
+            "ভ",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "প্রতিবন্ধী",
+            "ভাতা"
+          ]
+        },
+        {
+          "id": 24,
+          "terms": [
+            "তফস",
+            "ল",
+            "জ",
+            "ত",
+            "ও",
+            "উপজ",
+            "ত",
+            "ব",
+            "ত",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "তফসিলি",
+            "জাতি",
+            "উপজাতি",
+            "বৃত্তি"
+          ]
+        },
+        {
+          "id": 25,
+          "terms": [
+            "স",
+            "খ",
+            "য",
+            "লঘ",
+            "ব",
+            "ত",
+            "ত",
+            "প",
+            "রকল",
+            "প"
+          ],
+          "wordsNotKeptIntact": [
+            "সংখ্যালঘু",
+            "বৃত্তি",
+            "প্রকল্প"
+          ]
+        },
+        {
+          "id": 26,
+          "terms": [
+            "গ",
+            "র",
+            "প",
+            "ড",
+            "পদ",
+            "ন",
+            "য",
+            "গ"
+          ],
+          "wordsNotKeptIntact": [
+            "গ্রুপ",
+            "ডি",
+            "পদে",
+            "নিয়োগ"
+          ]
+        },
+        {
+          "id": 27,
+          "terms": [
+            "করণ",
+            "ক",
+            "পদ",
+            "র",
+            "পর",
+            "ক",
+            "ষ"
+          ],
+          "wordsNotKeptIntact": [
+            "করণিক",
+            "পদের",
+            "পরীক্ষা"
+          ]
+        },
+        {
+          "id": 28,
+          "terms": [
+            "স",
+            "ব",
+            "স",
+            "থ",
+            "য",
+            "দপ",
+            "তর",
+            "ন",
+            "র",
+            "স",
+            "ন",
+            "য",
+            "গ"
+          ],
+          "wordsNotKeptIntact": [
+            "স্বাস্থ্য",
+            "দপ্তরে",
+            "নার্স",
+            "নিয়োগ"
+          ]
+        },
+        {
+          "id": 29,
+          "terms": [
+            "অঙ",
+            "গনওয",
+            "ড",
+            "কর",
+            "ম",
+            "ন",
+            "য",
+            "গ"
+          ],
+          "wordsNotKeptIntact": [
+            "অঙ্গনওয়াড়ি",
+            "কর্মী",
+            "নিয়োগ"
+          ]
+        },
+        {
+          "id": 30,
+          "terms": [
+            "পঞ",
+            "চ",
+            "য",
+            "ত",
+            "সচ",
+            "ব",
+            "পদ"
+          ],
+          "wordsNotKeptIntact": [
+            "পঞ্চায়েত",
+            "সচিব"
+          ]
+        },
+        {
+          "id": 31,
+          "terms": [
+            "কলক",
+            "ত",
+            "প",
+            "রন",
+            "গম",
+            "ব",
+            "জ",
+            "ঞপ",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "কলকাতা",
+            "পৌরনিগম",
+            "বিজ্ঞপ্তি"
+          ]
+        },
+        {
+          "id": 32,
+          "terms": [
+            "শ",
+            "ক",
+            "ষক",
+            "র",
+            "শ",
+            "ন",
+            "য",
+            "পদ"
+          ],
+          "wordsNotKeptIntact": [
+            "শিক্ষকের",
+            "শূন্য"
+          ]
+        },
+        {
+          "id": 33,
+          "terms": [
+            "শ",
+            "ক",
+            "ষকদ",
+            "র",
+            "বদল"
+          ],
+          "wordsNotKeptIntact": [
+            "শিক্ষকদের",
+            "বদলি"
+          ]
+        },
+        {
+          "id": 34,
+          "terms": [
+            "সরক",
+            "র",
+            "চ",
+            "কর"
+          ],
+          "wordsNotKeptIntact": [
+            "সরকারী",
+            "চাকরি"
+          ]
+        },
+        {
+          "id": 35,
+          "terms": [
+            "স",
+            "কল",
+            "রশ",
+            "প",
+            "আব",
+            "দন"
+          ],
+          "wordsNotKeptIntact": [
+            "স্কলারশিপ",
+            "আবেদন"
+          ]
+        },
+        {
+          "id": 36,
+          "terms": [
+            "স",
+            "কল",
+            "রশ",
+            "প",
+            "প",
+            "র",
+            "ট",
+            "ল"
+          ],
+          "wordsNotKeptIntact": [
+            "স্কলারশীপ",
+            "পোর্টাল"
+          ]
+        },
+        {
+          "id": 37,
+          "terms": [
+            "ক",
+            "লক",
+            "ত",
+            "জ",
+            "ল"
+          ],
+          "wordsNotKeptIntact": [
+            "কোলকাতা",
+            "জেলা"
+          ]
+        },
+        {
+          "id": 38,
+          "terms": [
+            "ডব",
+            "ল",
+            "উব",
+            "স",
+            "এস",
+            "পর",
+            "ক",
+            "ষ"
+          ],
+          "wordsNotKeptIntact": [
+            "ডব্লিউবিসিএস",
+            "পরীক্ষা"
+          ]
+        },
+        {
+          "id": 39,
+          "terms": [
+            "এসএসস",
+            "ন",
+            "য",
+            "গ"
+          ],
+          "wordsNotKeptIntact": [
+            "এসএসসি",
+            "নিয়োগ"
+          ]
+        },
+        {
+          "id": 40,
+          "terms": [
+            "ব",
+            "দ",
+            "য",
+            "ৎ",
+            "দপ",
+            "তর",
+            "ন",
+            "য",
+            "গ"
+          ],
+          "wordsNotKeptIntact": [
+            "বিদ্যুৎ",
+            "দপ্তরে",
+            "নিয়োগ"
+          ]
+        },
+        {
+          "id": 41,
+          "terms": [
+            "উৎসশ",
+            "র",
+            "প",
+            "র",
+            "ট",
+            "ল"
+          ],
+          "wordsNotKeptIntact": [
+            "উৎসশ্রী",
+            "পোর্টাল"
+          ]
+        },
+        {
+          "id": 42,
+          "terms": [
+            "ব",
+            "জ",
+            "ঞপ",
+            "ত",
+            "ন",
+            "১২",
+            "২০২৬"
+          ],
+          "wordsNotKeptIntact": [
+            "বিজ্ঞপ্তি",
+            "নং"
+          ]
+        },
+        {
+          "id": 43,
+          "terms": [
+            "আব",
+            "দন",
+            "ফ",
+            "৫০০",
+            "ট",
+            "ক"
+          ],
+          "wordsNotKeptIntact": [
+            "আবেদন",
+            "ফি",
+            "টাকা"
+          ]
+        },
+        {
+          "id": 44,
+          "terms": [
+            "বয",
+            "সস",
+            "ম",
+            "১৮",
+            "থ",
+            "ক",
+            "৩৫",
+            "বছর"
+          ],
+          "wordsNotKeptIntact": [
+            "বয়সসীমা",
+            "থেকে"
+          ]
+        },
+        {
+          "id": 45,
+          "terms": [
+            "য",
+            "গ",
+            "যত",
+            "স",
+            "ন",
+            "তক",
+            "ড",
+            "গ",
+            "র"
+          ],
+          "wordsNotKeptIntact": [
+            "যোগ্যতা",
+            "স্নাতক",
+            "ডিগ্রি"
+          ]
+        },
+        {
+          "id": 46,
+          "terms": [
+            "ক",
+            "ষ",
+            "দ",
+            "র",
+            "ও",
+            "ম",
+            "ঝ",
+            "র",
+            "শ",
+            "ল",
+            "প",
+            "প",
+            "রকল",
+            "প"
+          ],
+          "wordsNotKeptIntact": [
+            "ক্ষুদ্র",
+            "মাঝারি",
+            "শিল্প",
+            "প্রকল্প"
+          ]
+        },
+        {
+          "id": 47,
+          "terms": [
+            "গ",
+            "র",
+            "ম",
+            "ণ",
+            "কর",
+            "মস",
+            "স",
+            "থ",
+            "ন",
+            "প",
+            "রকল",
+            "প"
+          ],
+          "wordsNotKeptIntact": [
+            "গ্রামীণ",
+            "কর্মসংস্থান",
+            "প্রকল্প"
+          ]
+        },
+        {
+          "id": 48,
+          "terms": [
+            "wbjee",
+            "ভর",
+            "ত",
+            "পর",
+            "ক",
+            "ষ"
+          ],
+          "wordsNotKeptIntact": [
+            "ভর্তি",
+            "পরীক্ষা"
+          ]
+        },
+        {
+          "id": 49,
+          "terms": [
+            "ন",
+            "য",
+            "গ",
+            "ব",
+            "জ",
+            "ঞপ",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "নিয়োগ",
+            "বিজ্ঞপ্তি"
+          ]
+        },
+        {
+          "id": 50,
+          "terms": [
+            "অঙ",
+            "গনওয",
+            "ড",
+            "কর",
+            "ম"
+          ],
+          "wordsNotKeptIntact": [
+            "অঙ্গনওয়াড়ি",
+            "কর্মী"
+          ]
+        },
+        {
+          "id": 51,
+          "terms": [
+            "র",
+            "য",
+            "ল",
+            "প",
+            "রত",
+            "য",
+            "গ",
+            "ত"
+          ],
+          "wordsNotKeptIntact": [
+            "র‍্যালি",
+            "প্রতিযোগিতা"
+          ]
+        },
+        {
+          "id": 52,
+          "terms": [
+            "ব",
+            "য",
+            "ক",
+            "অ",
+            "য",
+            "ক",
+            "উন",
+            "ট"
+          ],
+          "wordsNotKeptIntact": [
+            "ব্‌যাংক",
+            "অ্যাকাউন্ট"
+          ]
+        }
+      ]
+    },
+    "unicode61_with_marks": {
+      "tokenizer": "unicode61 categories 'L* N* Co M*'",
+      "phrasesWithBengaliWords": 52,
+      "phrasesAllBengaliWordsIntact": 50,
+      "prefixMatchRowsFor_শিক্ষক": [
+        1,
+        2,
+        32,
+        33
+      ],
+      "perPhrase": [
+        {
+          "id": 1,
+          "terms": [
+            "শিক্ষক",
+            "নিয়োগ",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 2,
+          "terms": [
+            "প্রাথমিক",
+            "শিক্ষক",
+            "নিয়োগ",
+            "পরীক্ষা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 3,
+          "terms": [
+            "পশ্চিমবঙ্গ",
+            "সরকারি",
+            "চাকরির",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 4,
+          "terms": [
+            "ছাত্রছাত্রীদের",
+            "জন্য",
+            "বৃত্তি",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 5,
+          "terms": [
+            "ঐক্যশ্রী",
+            "বৃত্তি",
+            "আবেদন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 6,
+          "terms": [
+            "কন্যাশ্রী",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 7,
+          "terms": [
+            "লক্ষ্মীর",
+            "ভান্ডার",
+            "আবেদন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 8,
+          "terms": [
+            "স্বাস্থ্যসাথী",
+            "কার্ড"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 9,
+          "terms": [
+            "কৃষকবন্ধু",
+            "প্রকল্পের",
+            "সহায়তা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 10,
+          "terms": [
+            "জেলা",
+            "প্রশাসনের",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 11,
+          "terms": [
+            "পৌরসভা",
+            "কর্মী",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 12,
+          "terms": [
+            "পুলিশ",
+            "কনস্টেবল",
+            "পদে",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 13,
+          "terms": [
+            "আবেদনের",
+            "শেষ",
+            "তারিখ",
+            "বৃদ্ধি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 14,
+          "terms": [
+            "সংশোধনী",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 15,
+          "terms": [
+            "মেধা",
+            "তালিকা",
+            "প্রকাশ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 16,
+          "terms": [
+            "ভর্তি",
+            "প্রক্রিয়া",
+            "শুরু"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 17,
+          "terms": [
+            "উচ্চমাধ্যমিক",
+            "পরীক্ষার",
+            "সময়সূচি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 18,
+          "terms": [
+            "মাধ্যমিক",
+            "পরীক্ষার",
+            "ফলাফল"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 19,
+          "terms": [
+            "স্নাতকোত্তর",
+            "ভর্তি",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 20,
+          "terms": [
+            "সরকারি",
+            "ছাত্রাবাসে",
+            "আসন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 21,
+          "terms": [
+            "বার্ধক্য",
+            "ভাতা",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 22,
+          "terms": [
+            "বিধবা",
+            "ভাতা",
+            "আবেদন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 23,
+          "terms": [
+            "প্রতিবন্ধী",
+            "ভাতা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 24,
+          "terms": [
+            "তফসিলি",
+            "জাতি",
+            "ও",
+            "উপজাতি",
+            "বৃত্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 25,
+          "terms": [
+            "সংখ্যালঘু",
+            "বৃত্তি",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 26,
+          "terms": [
+            "গ্রুপ",
+            "ডি",
+            "পদে",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 27,
+          "terms": [
+            "করণিক",
+            "পদের",
+            "পরীক্ষা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 28,
+          "terms": [
+            "স্বাস্থ্য",
+            "দপ্তরে",
+            "নার্স",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 29,
+          "terms": [
+            "অঙ্গনওয়াড়ি",
+            "কর্মী",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 30,
+          "terms": [
+            "পঞ্চায়েত",
+            "সচিব",
+            "পদ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 31,
+          "terms": [
+            "কলকাতা",
+            "পৌরনিগম",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 32,
+          "terms": [
+            "শিক্ষকের",
+            "শূন্য",
+            "পদ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 33,
+          "terms": [
+            "শিক্ষকদের",
+            "বদলি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 34,
+          "terms": [
+            "সরকারী",
+            "চাকরি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 35,
+          "terms": [
+            "স্কলারশিপ",
+            "আবেদন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 36,
+          "terms": [
+            "স্কলারশীপ",
+            "পোর্টাল"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 37,
+          "terms": [
+            "কোলকাতা",
+            "জেলা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 38,
+          "terms": [
+            "ডব্লিউবিসিএস",
+            "পরীক্ষা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 39,
+          "terms": [
+            "এসএসসি",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 40,
+          "terms": [
+            "বিদ্যুৎ",
+            "দপ্তরে",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 41,
+          "terms": [
+            "উৎসশ্রী",
+            "পোর্টাল"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 42,
+          "terms": [
+            "বিজ্ঞপ্তি",
+            "নং",
+            "১২",
+            "২০২৬"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 43,
+          "terms": [
+            "আবেদন",
+            "ফি",
+            "৫০০",
+            "টাকা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 44,
+          "terms": [
+            "বয়সসীমা",
+            "১৮",
+            "থেকে",
+            "৩৫",
+            "বছর"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 45,
+          "terms": [
+            "যোগ্যতা",
+            "স্নাতক",
+            "ডিগ্রি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 46,
+          "terms": [
+            "ক্ষুদ্র",
+            "ও",
+            "মাঝারি",
+            "শিল্প",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 47,
+          "terms": [
+            "গ্রামীণ",
+            "কর্মসংস্থান",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 48,
+          "terms": [
+            "wbjee",
+            "ভর্তি",
+            "পরীক্ষা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 49,
+          "terms": [
+            "নিয়োগ",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 50,
+          "terms": [
+            "অঙ্গনওয়াড়ি",
+            "কর্মী"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 51,
+          "terms": [
+            "র",
+            "্যালি",
+            "প্রতিযোগিতা"
+          ],
+          "wordsNotKeptIntact": [
+            "র‍্যালি"
+          ]
+        },
+        {
+          "id": 52,
+          "terms": [
+            "ব্",
+            "যাংক",
+            "অ্যাকাউন্ট"
+          ],
+          "wordsNotKeptIntact": [
+            "ব্‌যাংক"
+          ]
+        }
+      ]
+    },
+    "unicode61_with_marks_and_cf": {
+      "tokenizer": "unicode61 categories 'L* N* Co M* Cf'",
+      "phrasesWithBengaliWords": 52,
+      "phrasesAllBengaliWordsIntact": 52,
+      "prefixMatchRowsFor_শিক্ষক": [
+        1,
+        2,
+        32,
+        33
+      ],
+      "perPhrase": [
+        {
+          "id": 1,
+          "terms": [
+            "শিক্ষক",
+            "নিয়োগ",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 2,
+          "terms": [
+            "প্রাথমিক",
+            "শিক্ষক",
+            "নিয়োগ",
+            "পরীক্ষা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 3,
+          "terms": [
+            "পশ্চিমবঙ্গ",
+            "সরকারি",
+            "চাকরির",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 4,
+          "terms": [
+            "ছাত্রছাত্রীদের",
+            "জন্য",
+            "বৃত্তি",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 5,
+          "terms": [
+            "ঐক্যশ্রী",
+            "বৃত্তি",
+            "আবেদন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 6,
+          "terms": [
+            "কন্যাশ্রী",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 7,
+          "terms": [
+            "লক্ষ্মীর",
+            "ভান্ডার",
+            "আবেদন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 8,
+          "terms": [
+            "স্বাস্থ্যসাথী",
+            "কার্ড"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 9,
+          "terms": [
+            "কৃষকবন্ধু",
+            "প্রকল্পের",
+            "সহায়তা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 10,
+          "terms": [
+            "জেলা",
+            "প্রশাসনের",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 11,
+          "terms": [
+            "পৌরসভা",
+            "কর্মী",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 12,
+          "terms": [
+            "পুলিশ",
+            "কনস্টেবল",
+            "পদে",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 13,
+          "terms": [
+            "আবেদনের",
+            "শেষ",
+            "তারিখ",
+            "বৃদ্ধি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 14,
+          "terms": [
+            "সংশোধনী",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 15,
+          "terms": [
+            "মেধা",
+            "তালিকা",
+            "প্রকাশ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 16,
+          "terms": [
+            "ভর্তি",
+            "প্রক্রিয়া",
+            "শুরু"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 17,
+          "terms": [
+            "উচ্চমাধ্যমিক",
+            "পরীক্ষার",
+            "সময়সূচি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 18,
+          "terms": [
+            "মাধ্যমিক",
+            "পরীক্ষার",
+            "ফলাফল"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 19,
+          "terms": [
+            "স্নাতকোত্তর",
+            "ভর্তি",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 20,
+          "terms": [
+            "সরকারি",
+            "ছাত্রাবাসে",
+            "আসন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 21,
+          "terms": [
+            "বার্ধক্য",
+            "ভাতা",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 22,
+          "terms": [
+            "বিধবা",
+            "ভাতা",
+            "আবেদন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 23,
+          "terms": [
+            "প্রতিবন্ধী",
+            "ভাতা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 24,
+          "terms": [
+            "তফসিলি",
+            "জাতি",
+            "ও",
+            "উপজাতি",
+            "বৃত্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 25,
+          "terms": [
+            "সংখ্যালঘু",
+            "বৃত্তি",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 26,
+          "terms": [
+            "গ্রুপ",
+            "ডি",
+            "পদে",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 27,
+          "terms": [
+            "করণিক",
+            "পদের",
+            "পরীক্ষা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 28,
+          "terms": [
+            "স্বাস্থ্য",
+            "দপ্তরে",
+            "নার্স",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 29,
+          "terms": [
+            "অঙ্গনওয়াড়ি",
+            "কর্মী",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 30,
+          "terms": [
+            "পঞ্চায়েত",
+            "সচিব",
+            "পদ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 31,
+          "terms": [
+            "কলকাতা",
+            "পৌরনিগম",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 32,
+          "terms": [
+            "শিক্ষকের",
+            "শূন্য",
+            "পদ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 33,
+          "terms": [
+            "শিক্ষকদের",
+            "বদলি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 34,
+          "terms": [
+            "সরকারী",
+            "চাকরি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 35,
+          "terms": [
+            "স্কলারশিপ",
+            "আবেদন"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 36,
+          "terms": [
+            "স্কলারশীপ",
+            "পোর্টাল"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 37,
+          "terms": [
+            "কোলকাতা",
+            "জেলা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 38,
+          "terms": [
+            "ডব্লিউবিসিএস",
+            "পরীক্ষা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 39,
+          "terms": [
+            "এসএসসি",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 40,
+          "terms": [
+            "বিদ্যুৎ",
+            "দপ্তরে",
+            "নিয়োগ"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 41,
+          "terms": [
+            "উৎসশ্রী",
+            "পোর্টাল"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 42,
+          "terms": [
+            "বিজ্ঞপ্তি",
+            "নং",
+            "১২",
+            "২০২৬"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 43,
+          "terms": [
+            "আবেদন",
+            "ফি",
+            "৫০০",
+            "টাকা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 44,
+          "terms": [
+            "বয়সসীমা",
+            "১৮",
+            "থেকে",
+            "৩৫",
+            "বছর"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 45,
+          "terms": [
+            "যোগ্যতা",
+            "স্নাতক",
+            "ডিগ্রি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 46,
+          "terms": [
+            "ক্ষুদ্র",
+            "ও",
+            "মাঝারি",
+            "শিল্প",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 47,
+          "terms": [
+            "গ্রামীণ",
+            "কর্মসংস্থান",
+            "প্রকল্প"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 48,
+          "terms": [
+            "wbjee",
+            "ভর্তি",
+            "পরীক্ষা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 49,
+          "terms": [
+            "নিয়োগ",
+            "বিজ্ঞপ্তি"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 50,
+          "terms": [
+            "অঙ্গনওয়াড়ি",
+            "কর্মী"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 51,
+          "terms": [
+            "র‍্যালি",
+            "প্রতিযোগিতা"
+          ],
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 52,
+          "terms": [
+            "ব্‌যাংক",
+            "অ্যাকাউন্ট"
+          ],
+          "wordsNotKeptIntact": []
+        }
+      ]
+    },
+    "trigram": {
+      "tokenizer": "trigram",
+      "phrasesWithBengaliWords": 52,
+      "phrasesAllBengaliWordsIntact": "n/a (trigram tokenizer)",
+      "prefixMatchRowsFor_শিক্ষক": [
+        1,
+        2,
+        32,
+        33
+      ],
+      "perPhrase": [
+        {
+          "id": 1,
+          "terms": "21 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 2,
+          "terms": "28 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 3,
+          "terms": "32 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 4,
+          "terms": "32 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 5,
+          "terms": "19 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 6,
+          "terms": "15 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 7,
+          "terms": "20 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 8,
+          "terms": "17 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 9,
+          "terms": "25 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 10,
+          "terms": "22 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 11,
+          "terms": "17 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 12,
+          "terms": "23 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 13,
+          "terms": "22 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 14,
+          "terms": "15 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 15,
+          "terms": "16 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 16,
+          "terms": "19 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 17,
+          "terms": "28 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 18,
+          "terms": "21 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 19,
+          "terms": "25 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 20,
+          "terms": "19 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 21,
+          "terms": "19 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 22,
+          "terms": "14 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 23,
+          "terms": "13 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 24,
+          "terms": "25 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 25,
+          "terms": "22 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 26,
+          "terms": "17 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 27,
+          "terms": "16 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 28,
+          "terms": "27 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 29,
+          "terms": "23 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 30,
+          "terms": "15 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 31,
+          "terms": "22 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 32,
+          "terms": "15 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 33,
+          "terms": "12 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 34,
+          "terms": "10 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 35,
+          "terms": "13 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 36,
+          "terms": "15 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 37,
+          "terms": "10 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 38,
+          "terms": "18 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 39,
+          "terms": "11 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 40,
+          "terms": "19 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 41,
+          "terms": "13 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 42,
+          "terms": "18 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 43,
+          "terms": "15 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 44,
+          "terms": "21 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 45,
+          "terms": "19 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 46,
+          "terms": "28 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 47,
+          "terms": "25 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 48,
+          "terms": "17 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 49,
+          "terms": "14 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 50,
+          "terms": "16 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 51,
+          "terms": "17 trigrams",
+          "wordsNotKeptIntact": []
+        },
+        {
+          "id": 52,
+          "terms": "16 trigrams",
+          "wordsNotKeptIntact": []
+        }
+      ]
+    }
+  }
+}

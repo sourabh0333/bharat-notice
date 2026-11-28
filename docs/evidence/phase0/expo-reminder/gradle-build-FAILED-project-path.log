@@ -1,0 +1,1060 @@
+Downloading https://services.gradle.org/distributions/gradle-9.4.1-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%..............70%.............80%.............90%.............100%
+
+Welcome to Gradle 9.4.1!
+
+Here are the highlights of this release:
+ - Java 26 support
+ - Non-class-based JVM tests
+ - Enhanced console progress bar
+
+For more details see https://docs.gradle.org/9.4.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:settings-plugin:pluginDescriptors
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors
+> Task :gradle-plugin:settings-plugin:processResources
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:processResources
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:compileKotlin
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:jar
+> Task :gradle-plugin:settings-plugin:compileKotlin
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:classes
+> Task :gradle-plugin:settings-plugin:jar
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:classes
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:jar
+> Task :expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:pluginDescriptors
+> Task :expo-module-gradle-plugin:processResources
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:pluginDescriptors
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:processResources
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:compileKotlin
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:classes
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:jar
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors
+> Task :gradle-plugin:react-native-gradle-plugin:processResources
+> Task :expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors
+> Task :expo-gradle-plugin:expo-autolinking-plugin:processResources
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileKotlin
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:classes
+> Task :expo-gradle-plugin:expo-autolinking-plugin:jar
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:classes
+> Task :gradle-plugin:react-native-gradle-plugin:jar
+> Task :expo-module-gradle-plugin:compileKotlin
+> Task :expo-module-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-module-gradle-plugin:classes
+> Task :expo-module-gradle-plugin:jar
+
+> Configure project :
+[32m[ExpoRootProject][0m The Kotlin Gradle plugin used by this build is [32m2.2.10[0m, but the version catalog declares [33m2.2.0[0m. Using the plugin version.
+[32m[ExpoRootProject][0m Using the following versions:
+  - buildTools:  [32m37.0.0[0m
+  - minSdk:      [32m24[0m
+  - compileSdk:  [32m37[0m
+  - targetSdk:   [32m36[0m
+  - ndk:         [32m27.1.12297006[0m
+  - kotlin:      [32m2.2.10[0m
+  - ksp:         [32m2.2.10-2.0.2[0m
+
+> Configure project :app
+WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.newDsl=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+ ??  [33mApplying gradle plugin[0m '[32mexpo-max-sdk-override-plugin[0m'
+  [expo-max-sdk-override-plugin] This plugin will find all permissions declared with `android:maxSdkVersion`. If there exists a declaration with the `android:maxSdkVersion` annotation and another one without, the plugin will remove the annotation from the final merged manifest. In order to see a log with the changes run a clean build of the app.
+WARNING: API 'applicationVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling applicationVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+WARNING: API 'testVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling testVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+WARNING: API 'unitTestVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling unitTestVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+
+> Configure project :expo
+WARNING: API 'libraryVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling libraryVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+
+Using expo modules
+  - [32mexpo-dom-webview[0m (58.0.2)
+  - [32mexpo-log-box[0m (58.0.15)
+  - [32mexpo-constants[0m (58.0.16)
+  - [32mexpo-modules-core[0m (58.1.0)
+  - [33m[?][0m [32mexpo-application[0m (58.1.2)
+  - [33m[?][0m [32mexpo-asset[0m (58.0.21)
+  - [33m[?][0m [32mexpo-file-system[0m (58.0.14)
+  - [33m[?][0m [32mexpo-font[0m (58.0.12)
+  - [33m[?][0m [32mexpo-keep-awake[0m (58.0.4)
+  - [33m[?][0m [32mexpo-notifications[0m (58.1.9)
+  - [33m[?][0m [32mexpo-status-bar[0m (58.0.5)
+
+Checking the license for package Android SDK Build-Tools 37 in C:\Users\green\AppData\Local\Android\Sdk\licenses
+License for package Android SDK Build-Tools 37 accepted.
+Preparing "Install Android SDK Build-Tools 37 v.37.0.0".
+"Install Android SDK Build-Tools 37 v.37.0.0" ready.
+Installing Android SDK Build-Tools 37 in C:\Users\green\AppData\Local\Android\Sdk\build-tools\37.0.0
+"Install Android SDK Build-Tools 37 v.37.0.0" complete.
+"Install Android SDK Build-Tools 37 v.37.0.0" finished.
+[=========                              ] 25%                                   
+> Task :expo-constants:preBuild UP-TO-DATE
+> Task :expo-dom-webview:preBuild UP-TO-DATE
+> Task :expo-log-box:preBuild UP-TO-DATE
+> Task :expo-dom-webview:preReleaseBuild UP-TO-DATE
+> Task :expo-log-box:preReleaseBuild UP-TO-DATE
+> Task :app:generateAutolinkingNewArchitectureFiles
+> Task :app:generateAutolinkingPackageList
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generateReactNativeEntryPoint
+> Task :expo-dom-webview:mergeReleaseJniLibFolders
+> Task :expo-log-box:mergeReleaseJniLibFolders
+> Task :expo-dom-webview:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-log-box:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-dom-webview:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-log-box:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-log-box:copyReleaseJniLibsProjectOnly
+> Task :expo-dom-webview:copyReleaseJniLibsProjectOnly
+> Task :expo-dom-webview:generateReleaseResources
+> Task :app:buildKotlinToolingMetadata
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-log-box:generateReleaseBuildConfig
+> Task :expo-log-box:generateReleaseResources
+> Task :expo-dom-webview:packageReleaseResources
+> Task :expo-dom-webview:processReleaseNavigationResources
+> Task :expo-log-box:packageReleaseResources
+> Task :expo-log-box:processReleaseNavigationResources
+> Task :expo:generateInlineModules
+> Task :expo:generatePackagesList
+> Task :expo:preBuild
+> Task :expo:preReleaseBuild
+> Task :expo:mergeReleaseJniLibFolders
+> Task :expo:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo:copyReleaseJniLibsProjectOnly
+> Task :expo:generateReleaseResources
+> Task :expo-constants:createReleaseExpoConfig
+> Task :expo-constants:preReleaseBuild
+> Task :expo:packageReleaseResources
+> Task :expo-constants:mergeReleaseJniLibFolders
+> Task :expo:processReleaseNavigationResources
+> Task :expo-constants:mergeReleaseNativeLibs NO-SOURCE
+> Task :expo-constants:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-constants:copyReleaseJniLibsProjectOnly
+> Task :expo-constants:generateReleaseResources
+> Task :expo-constants:packageReleaseResources
+> Task :expo-constants:processReleaseNavigationResources
+> Task :expo-modules-core:decompressPrebuiltNativeLibs
+> Task :expo-modules-core:preBuild
+> Task :expo-modules-core:preReleaseBuild
+> Task :expo-modules-core:unpackExpoModulesV2Cpp
+> Task :expo-log-box:parseReleaseLocalResources
+> Task :expo-dom-webview:javaPreCompileRelease
+> Task :expo-log-box:generateReleaseRFile
+> Task :expo:parseReleaseLocalResources
+> Task :expo-constants:javaPreCompileRelease
+> Task :expo-log-box:javaPreCompileRelease
+> Task :expo:prepareReleaseArtProfile
+> Task :expo-constants:prepareReleaseArtProfile
+> Task :expo-dom-webview:prepareReleaseArtProfile
+> Task :expo-log-box:prepareReleaseArtProfile
+> Task :expo:generateReleaseRFile
+> Task :expo-dom-webview:parseReleaseLocalResources
+> Task :expo:writeReleaseAarMetadata
+> Task :expo-dom-webview:generateReleaseRFile
+> Task :expo-constants:parseReleaseLocalResources
+> Task :expo-constants:writeReleaseAarMetadata
+> Task :expo-log-box:writeReleaseAarMetadata
+> Task :expo-dom-webview:extractDeepLinksRelease
+> Task :expo:extractDeepLinksRelease
+> Task :expo-constants:extractDeepLinksRelease
+> Task :expo:javaPreCompileRelease
+> Task :expo-log-box:extractDeepLinksRelease
+> Task :expo-constants:processReleaseManifest
+> Task :expo:processReleaseManifest
+> Task :expo-constants:generateReleaseRFile
+> Task :expo-constants:mapReleaseSourceSetPaths
+> Task :expo:mapReleaseSourceSetPaths
+> Task :expo-dom-webview:mapReleaseSourceSetPaths
+> Task :expo-dom-webview:processReleaseManifest
+> Task :expo-log-box:mapReleaseSourceSetPaths
+> Task :expo-dom-webview:writeReleaseAarMetadata
+> Task :expo-log-box:processReleaseManifest
+> Task :expo-dom-webview:generateReleaseAssets UP-TO-DATE
+> Task :expo-dom-webview:mergeReleaseAssets
+> Task :expo-dom-webview:compileReleaseLibraryResources
+> Task :expo:generateReleaseAssets UP-TO-DATE
+> Task :expo-constants:generateReleaseAssets UP-TO-DATE
+> Task :expo:mergeReleaseAssets
+> Task :expo-dom-webview:extractProguardFiles
+> Task :expo:extractProguardFiles
+> Task :expo:compileReleaseLibraryResources
+> Task :expo-log-box:generateReleaseAssets UP-TO-DATE
+> Task :expo:prepareLintJarForPublish
+> Task :expo:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo-constants:mergeReleaseAssets
+> Task :expo-constants:compileReleaseLibraryResources
+> Task :expo-constants:extractProguardFiles
+> Task :expo:extractDeepLinksForAarRelease
+> Task :expo-log-box:compileReleaseLibraryResources
+> Task :expo-constants:prepareLintJarForPublish
+> Task :expo-dom-webview:prepareLintJarForPublish
+> Task :expo:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo:writeReleaseLintModelMetadata
+> Task :expo-dom-webview:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo-log-box:mergeReleaseAssets
+> Task :expo-constants:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo-constants:checkReleaseAarMetadata
+> Task :expo-dom-webview:checkReleaseAarMetadata
+> Task :expo-constants:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo-dom-webview:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo-log-box:extractProguardFiles
+> Task :expo-constants:extractDeepLinksForAarRelease
+> Task :expo-dom-webview:extractDeepLinksForAarRelease
+> Task :expo-log-box:prepareLintJarForPublish
+> Task :expo-constants:writeReleaseLintModelMetadata
+> Task :expo-dom-webview:writeReleaseLintModelMetadata
+> Task :expo-dom-webview:mergeReleaseResources
+> Task :expo-constants:mergeReleaseResources
+> Task :expo-constants:verifyReleaseResources
+> Task :expo-dom-webview:verifyReleaseResources
+
+> Task :app:createBundleReleaseJsAndAssets
+Starting Metro Bundler
+
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+
+> Task :expo-modules-core:configureCMakeRelWithDebInfo[arm64-v8a]
+> Task :expo-log-box:checkReleaseAarMetadata
+
+> Task :app:createBundleReleaseJsAndAssets
+Android Bundled 19592ms index.ts (657 modules)
+Writing bundle output to: android\app\build\generated\assets\react\release\index.android.bundle
+Writing sourcemap output to: android\app\build\intermediates\sourcemaps\react\release\index.android.bundle.packager.map
+Done writing sourcemap output
+Done writing bundle output
+
+> Task :app:preBuild
+> Task :app:preReleaseBuild
+> Task :expo-log-box:stripReleaseDebugSymbols NO-SOURCE
+> Task :expo-log-box:copyReleaseJniLibsProjectAndLocalJars
+> Task :expo-log-box:extractDeepLinksForAarRelease
+> Task :expo-log-box:writeReleaseLintModelMetadata
+> Task :expo-log-box:mergeReleaseResources
+> Task :expo-log-box:verifyReleaseResources
+> Task :app:configureCMakeRelWithDebInfo[arm64-v8a]
+
+> Task :app:buildCMakeRelWithDebInfo[arm64-v8a] FAILED
+C/C++: ninja: error: mkdir(CMakeFiles/appmodules.dir/C_/Users/green/Sourabh/My_All_Projects/Bharat_Noticed/checks/expo-reminder/android/app/build/generated/autolinking): No such file or directory
+
+> Task :expo-modules-core:buildCMakeRelWithDebInfo[arm64-v8a]
+C/C++: ninja: error: manifest 'build.ninja' still dirty after 100 tries
+
+> Task :expo-modules-core:buildCMakeRelWithDebInfo[arm64-v8a] FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/green/Sourabh/My%20All%20Projects/Bharat_Noticed/checks/expo-reminder/android/build/reports/problems/problems-report.html
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:buildCMakeRelWithDebInfo[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `C:\Users\green\Sourabh\My All Projects\Bharat_Noticed\checks\expo-reminder\android\app\.cxx\RelWithDebInfo\2y4y6h6c\arm64-v8a'
+  [0/2] Re-checking globbed directories...
+  ninja: build stopped: .
+  
+  C++ build system [build] failed while executing:
+      @echo off
+      "C:\\Users\\green\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "C:\\Users\\green\\Sourabh\\My All Projects\\Bharat_Noticed\\checks\\expo-reminder\\android\\app\\.cxx\\RelWithDebInfo\\2y4y6h6c\\arm64-v8a" ^
+        appmodules
+    from C:\Users\green\Sourabh\My All Projects\Bharat_Noticed\checks\expo-reminder\android\app
+  ninja: error: mkdir(CMakeFiles/appmodules.dir/C_/Users/green/Sourabh/My_All_Projects/Bharat_Noticed/checks/expo-reminder/android/app/build/generated/autolinking): No such file or directory
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':expo-modules-core:buildCMakeRelWithDebInfo[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `C:\Users\green\Sourabh\My All Projects\Bharat_Noticed\checks\expo-reminder\node_modules\expo-modules-core\android\.cxx\RelWithDebInfo\i1fu6x45\arm64-v8a'
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- [expo-modules-core] Using prebuilt libexpo-modules-jsi.so (release/arm64-v8a)
+  -- [expo-modules-core] Using prebuilt libexpo-modules-core.so (release/arm64-v8a)
+  -- Configuring done
+  -- Generating done
+  -- Build files have been written to: C:/Users/green/Sourabh/My All Projects/Bharat_Noticed/checks/expo-reminder/node_modules/expo-modules-core/android/.cxx/RelWithDebInfo/i1fu6x45/arm64-v8a
+  
+  C++ build system [build] failed while executing:
+      @echo off
+      "C:\\Users\\green\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "C:\\Users\\green\\Sourabh\\My All Projects\\Bharat_Noticed\\checks\\expo-reminder\\node_modules\\expo-modules-core\\android\\.cxx\\RelWithDebInfo\\i1fu6x45\\arm64-v8a" ^
+        expo-modules-v2
+    from C:\Users\green\Sourabh\My All Projects\Bharat_Noticed\checks\expo-reminder\node_modules\expo-modules-core\android
+  ninja: error: manifest 'build.ninja' still dirty after 100 tries
+  
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 6m 41s
+132 actionable tasks: 132 executed
+gradle exit=1 duration_s=403

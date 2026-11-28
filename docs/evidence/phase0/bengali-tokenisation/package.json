@@ -1,0 +1,10 @@
+{
+  "name": "phase0-bengali-tokenisation-check",
+  "version": "0.0.0",
+  "private": true,
+  "description": "THROWAWAY Phase 0 check. Not application code. Do not reuse.",
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.0"
+  }
+}

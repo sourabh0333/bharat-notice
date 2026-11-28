@@ -1,0 +1,9 @@
+{
+  "name": "@bharat-notice/api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Placeholder: Hono Worker, schema and migrations. Built from Phase 1.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}
