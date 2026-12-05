@@ -2,49 +2,57 @@
 -- Bharat Notice: database roles script (spec S1)
 -- =============================================================================
 --
--- STATUS: Phase 1 preparation-only (FD-3). WRITTEN, NOT EXECUTED.
--- This file has never been run against any database. Running it requires
--- FD-6 and FD-7 (and FD-7b or FD-8 as applicable) to be approved first.
+-- STATUS: Phase 1 (re-granted 2 December 2026, docs/FOUNDER_DECISIONS.md §4.1).
+-- First run against the local development server (PostgreSQL 18, localhost,
+-- port 5433) on 2 December 2026; evidence in docs/evidence/phase1/.
 --
 -- What it does
---   Creates the three Stage 1 service roles named in spec S1:
+--   Creates the three Stage 1 service roles named in spec S1, all NOLOGIN:
 --     migrator  owns every table and function; applies reviewed migrations by hand
 --     api       used by the API Worker
 --     backup    used by the founder's pg_dump run
 --   Sources: spec section 9.1 S1; TECHNICAL_ARCHITECTURE.md sections 14.3
 --   (L2061), 16.1 (L2629) and 17.8 (L3354-3361).
 --
+-- Founder decisions applied (2 December 2026, docs/FOUNDER_DECISIONS.md §4.1)
+--   * Roles start with login OFF (Technical Decision Proposal R2). LOGIN is
+--     enabled for a role only after its password has been set (see "Passwords
+--     and login" below). This satisfies FD-7b check 6: no role can log in
+--     without a SCRAM-SHA-256 verifier.
+--   * No `processor` role now; it is added when Stage 2 needs it (R1).
+--   * backup: connection limit 2. migrator and api: default (no limit).
+--
 -- What it deliberately does NOT do
---   * No passwords. Passwords are set by hand afterwards, with
---     password_encryption = 'scram-sha-256' in effect, and are never stored in
---     the repository (V1.0 17.8: "without passwords").
---   * No privileges on the database, schemas, tables, sequences or functions.
---     Those are part of the reviewed migrations (V1.0 L3293), because they
---     depend on objects the migrations create.
+--   * No passwords. Passwords never appear in the repository.
+--   * No privileges on the database, schemas, tables, sequences or functions:
+--     database-level steps are in setup-database.sql; object privileges are in
+--     the reviewed migrations (V1.0 L3293).
 --   * No role memberships. Each role is a member of no other role
 --     (V1.0 17.8 for backup; 16.1 for the others).
---   * No `processor` role. V1.0 (L2061, L2639) defines it from the start with
---     no grants; spec S1 lists only migrator, api and backup, and spec 6.5
---     excludes Stage 2. Left out pending a founder decision (see the Phase 1
---     preparation report).
 --
--- How it is meant to be run (later, not now)
+-- How it is run
 --   Once per database cluster or Neon project, by hand, as the administrative
 --   role. Never through the Neon console, API or CLI: roles created there
 --   become members of neon_superuser (V1.0 L2061).
 --   The script is not idempotent on purpose: CREATE ROLE fails if a role of
 --   the same name already exists, so a pre-existing role with unknown
 --   attributes is never silently reused.
+--
+-- Passwords and login (after this script; not stored in the repository)
+--   For each role: generate a random password, keep it only outside the
+--   repository (locally: C:\Projects\bharat-notice-local-db\secrets\), then as
+--   the administrative role, with password_encryption = 'scram-sha-256':
+--     ALTER ROLE <role> PASSWORD '<password>';   -- sent over stdin, never on a command line
+--     ALTER ROLE <role> LOGIN;
 -- =============================================================================
 
 BEGIN;
 
 -- Migration role: owns every table and function, including the publish
 -- function. Credential kept offline; never used by a running service
--- (V1.0 L2629). Attributes beyond LOGIN are PostgreSQL defaults, stated
--- explicitly so that the intent is visible.
+-- (V1.0 L2629).
 CREATE ROLE migrator
-  LOGIN
+  NOLOGIN
   NOSUPERUSER
   NOCREATEDB
   NOCREATEROLE
@@ -55,23 +63,18 @@ CREATE ROLE migrator
 -- publication state; no schema changes (V1.0 L2630). Its table and column
 -- privileges are granted by migrations.
 CREATE ROLE api
-  LOGIN
+  NOLOGIN
   NOSUPERUSER
   NOCREATEDB
   NOCREATEROLE
   NOREPLICATION
   NOBYPASSRLS;
 
--- Backup role (V1.0 17.8 L3356): can log in; cannot create databases or
--- roles; cannot replicate; does not bypass row-level security; member of no
--- other role; a low connection limit.
---
--- ASSUMPTION [A]: the connection limit of 2. V1.0 says only "a low connection
--- limit". Two covers one pg_dump connection plus one connection for the
--- read-only verification queries, and the two-connection snapshot
--- cross-check of V1.0 L3455-3457. Founder to confirm.
+-- Backup role (V1.0 17.8 L3356): cannot create databases or roles; cannot
+-- replicate; does not bypass row-level security; member of no other role;
+-- a low connection limit (2: founder decision, 2 December 2026).
 CREATE ROLE backup
-  LOGIN
+  NOLOGIN
   NOSUPERUSER
   NOCREATEDB
   NOCREATEROLE
@@ -85,18 +88,3 @@ CREATE ROLE backup
 ALTER ROLE backup SET default_transaction_read_only = on;
 
 COMMIT;
-
--- -----------------------------------------------------------------------------
--- Open points recorded, not resolved, by this script
---   1. Database and schema names are not defined in the sources. CONNECT on
---      the database and USAGE/CREATE on the application schema(s) for
---      migrator, api and backup must be granted by the administrative role
---      or by the first migration once those names are decided.
---   2. FD-7b verification check 6 requires every LOGIN role to have a
---      SCRAM-SHA-256 verifier. Between this script and the manual password
---      step, these three LOGIN roles have no password and would fail that
---      check. Whether to create them NOLOGIN and enable LOGIN when the
---      password is set is a founder decision.
---   3. Connection limits for migrator and api are not specified in the
---      sources and are left at the default (no limit).
--- -----------------------------------------------------------------------------

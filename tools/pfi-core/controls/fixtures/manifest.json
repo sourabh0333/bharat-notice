@@ -1,0 +1,292 @@
+{
+  "manifestVersion": 1,
+  "task": "D6-A real-SQLite controls (invented data only)",
+  "generatedAt": "2026-11-28T12:25:22.463Z",
+  "generator": {
+    "file": "controls/generate.ts",
+    "sha256": "e59cb487a69676555e21fd6b47a22c1e9f20151ea887bb514596c85dc3dfc918"
+  },
+  "environment": {
+    "node": "v22.23.5",
+    "sqliteFromProcessVersions": "3.54.1",
+    "sqliteFromSql": "3.54.1",
+    "platform": "win32",
+    "arch": "x64",
+    "endianness": "LE"
+  },
+  "notes": [
+    "Every file listed here is unchanged SQLite output captured by controls/generate.ts (provenance: sqlite-generated).",
+    "*.main.bin and *.wal.bin were read with fs while the SQLite connection was open, before any checkpoint run for the oracle.",
+    "*.checkpointed.bin is the main file after SQLite's own PRAGMA wal_checkpoint(TRUNCATE): SQLite's reconstruction of every page.",
+    "sqliteCommittedFrames is the 'log' column of PRAGMA wal_checkpoint(PASSIVE), run after capture.",
+    "Derived fixtures (bytes changed or cut in memory) exist only inside controls/controls.test.ts and are never stored."
+  ],
+  "controls": [
+    {
+      "name": "wal-committed-4096",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 4096-byte pages: CREATE TABLE then three committed insert transactions; captured with no checkpoint",
+      "pageSize": 4096,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "wal-committed-4096.main.bin",
+          "bytes": 4096,
+          "sha256": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362"
+        },
+        "wal": {
+          "file": "wal-committed-4096.wal.bin",
+          "bytes": 65952,
+          "sha256": "59f1a90ed495724451fc7ee88d8c4eed6543e9fcb95e16cea9dcaf77dfa43b34"
+        },
+        "checkpointed": {
+          "file": "wal-committed-4096.checkpointed.bin",
+          "bytes": 32768,
+          "sha256": "6cde0ebd413553c7d2a987dc3073f4e6b8480654795c2020f12ba6dbb6627e7e"
+        }
+      },
+      "oracle": {
+        "sqlitePageCount": 8,
+        "sqliteCommittedFrames": 16,
+        "passiveCheckpointedFrames": 16
+      }
+    },
+    {
+      "name": "wal-committed-1024",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 1024-byte pages: CREATE TABLE then three committed insert transactions; captured with no checkpoint",
+      "pageSize": 1024,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "wal-committed-1024.main.bin",
+          "bytes": 1024,
+          "sha256": "bde89bb84138f920cf69e5422b017d45aacce8fa50699017c36738f5bed5a862"
+        },
+        "wal": {
+          "file": "wal-committed-1024.wal.bin",
+          "bytes": 39856,
+          "sha256": "ebdd80cb378f9c4824ce485812f8b712fda8058dfb1712c7e081bbf6d0c58cfe"
+        },
+        "checkpointed": {
+          "file": "wal-committed-1024.checkpointed.bin",
+          "bytes": 32768,
+          "sha256": "7a542a69bce5cbdcab44a932fc2e81bd870608e1dc8e0c853c12d89382dbb97c"
+        }
+      },
+      "oracle": {
+        "sqlitePageCount": 32,
+        "sqliteCommittedFrames": 38,
+        "passiveCheckpointedFrames": 38
+      }
+    },
+    {
+      "name": "wal-repeated-versions",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 4096-byte pages: one row inserted, then its blob updated in three separate committed transactions",
+      "pageSize": 4096,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "wal-repeated-versions.main.bin",
+          "bytes": 4096,
+          "sha256": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362"
+        },
+        "wal": {
+          "file": "wal-repeated-versions.wal.bin",
+          "bytes": 24752,
+          "sha256": "777d9cff07647a46023b80bc75b5c36497533453b0853de1638c7b5b2d6b0fd5"
+        },
+        "checkpointed": {
+          "file": "wal-repeated-versions.checkpointed.bin",
+          "bytes": 8192,
+          "sha256": "ebea0b07fb7defe3129d4765a855fdf069536435f522307aef2b95d1ce9714a4"
+        }
+      },
+      "oracle": {
+        "sqlitePageCount": 2,
+        "sqliteCommittedFrames": 6,
+        "passiveCheckpointedFrames": 6
+      }
+    },
+    {
+      "name": "wal-after-passive-checkpoint",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 4096-byte pages: two committed transactions, then a completed PASSIVE checkpoint (frames stay in the WAL); captured before any further write",
+      "pageSize": 4096,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "wal-after-passive-checkpoint.main.bin",
+          "bytes": 24576,
+          "sha256": "7b5e6f63d784d2245d91a26ee69875289e4101898bee17716cf6774e891237c2"
+        },
+        "wal": {
+          "file": "wal-after-passive-checkpoint.wal.bin",
+          "bytes": 41232,
+          "sha256": "b0c9a086c122a57ed3ba9c5edac0e649364148926ef736dc0c6b87c58e12bb46"
+        },
+        "checkpointed": {
+          "file": "wal-after-passive-checkpoint.checkpointed.bin",
+          "bytes": 24576,
+          "sha256": "7b5e6f63d784d2245d91a26ee69875289e4101898bee17716cf6774e891237c2"
+        }
+      },
+      "oracle": {
+        "sqlitePageCount": 6,
+        "checkpointBeforeCaptureLog": 10,
+        "checkpointBeforeCaptureCheckpointed": 10,
+        "sqliteCommittedFrames": 10,
+        "passiveCheckpointedFrames": 10
+      }
+    },
+    {
+      "name": "wal-after-reset",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 4096-byte pages: a 30-row transaction, a RESTART checkpoint, then a 1-row transaction that restarts the WAL from frame 1; older frames remain in the file after it",
+      "pageSize": 4096,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "wal-after-reset.main.bin",
+          "bytes": 32768,
+          "sha256": "6cde0ebd413553c7d2a987dc3073f4e6b8480654795c2020f12ba6dbb6627e7e"
+        },
+        "wal": {
+          "file": "wal-after-reset.wal.bin",
+          "bytes": 41232,
+          "sha256": "584c279ff24af456d1077ffbce29f6450fba24d4edef29b7d5311648e51fede3"
+        },
+        "checkpointed": {
+          "file": "wal-after-reset.checkpointed.bin",
+          "bytes": 32768,
+          "sha256": "aa6d7c135b461835b4a00b0f62f26b46436fba90dd93b08d06fd34037cd1a43e"
+        }
+      },
+      "oracle": {
+        "sqlitePageCount": 8,
+        "walLengthBeforeReset": 41232,
+        "restartLog": 10,
+        "restartCheckpointed": 10,
+        "sqliteCommittedFrames": 1,
+        "passiveCheckpointedFrames": 1
+      }
+    },
+    {
+      "name": "wal-empty-after-truncate",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 4096-byte pages: one committed transaction, then a TRUNCATE checkpoint; captured while open, so the WAL file exists with 0 bytes",
+      "pageSize": 4096,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "wal-empty-after-truncate.main.bin",
+          "bytes": 16384,
+          "sha256": "b2b2a22bc8778da8b392a06d9d544cb8b90783acf4a9c9ea49a770204c4be35a"
+        },
+        "wal": {
+          "file": "wal-empty-after-truncate.wal.bin",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "checkpointed": null
+      },
+      "oracle": {
+        "sqlitePageCount": 4
+      }
+    },
+    {
+      "name": "wal-uncommitted-tail",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 4096-byte pages: one committed transaction, then a large open transaction with cache_size = 16 (to make SQLite spill uncommitted frames); captured before ROLLBACK",
+      "pageSize": 4096,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "wal-uncommitted-tail.main.bin",
+          "bytes": 4096,
+          "sha256": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362"
+        },
+        "wal": {
+          "file": "wal-uncommitted-tail.wal.bin",
+          "bytes": 251352,
+          "sha256": "106fa95d3709695427022dd32efb69f6a96d8778dbee6b867d297586ac1a6e58"
+        },
+        "checkpointed": {
+          "file": "wal-uncommitted-tail.checkpointed.bin",
+          "bytes": 16384,
+          "sha256": "b2b2a22bc8778da8b392a06d9d544cb8b90783acf4a9c9ea49a770204c4be35a"
+        }
+      },
+      "oracle": {
+        "sqlitePageCount": 4,
+        "committedWalLength": 24752,
+        "capturedWalLength": 251352,
+        "spillObserved": true,
+        "sqliteCommittedFrames": 6,
+        "passiveCheckpointedFrames": 6
+      }
+    },
+    {
+      "name": "wal-65536-d1",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 65,536-byte pages: CREATE TABLE and one committed transaction (D1: expected Not established)",
+      "pageSize": 65536,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "wal-65536-d1.main.bin",
+          "bytes": 65536,
+          "sha256": "a0ca41e39fedc07fc5330587ffcb207b0752a8f592fef8ec8c49e8f5870aaeb4"
+        },
+        "wal": {
+          "file": "wal-65536-d1.wal.bin",
+          "bytes": 196712,
+          "sha256": "3d3303a3404240e72d65e1137613372499492b219129c6f3d25ac58b4ed9c43a"
+        },
+        "checkpointed": null
+      },
+      "oracle": {
+        "sqlitePageCount": 2
+      }
+    },
+    {
+      "name": "no-wal-4096",
+      "provenance": "sqlite-generated",
+      "description": "Rollback-journal (DELETE) mode, 4096-byte pages: CREATE TABLE and two committed transactions; no WAL",
+      "pageSize": 4096,
+      "journalMode": "delete",
+      "files": {
+        "main": {
+          "file": "no-wal-4096.main.bin",
+          "bytes": 24576,
+          "sha256": "d5043437f9ed602008c01d4b310847182951c582ea04d60b16380524e926baa4"
+        },
+        "wal": null,
+        "checkpointed": null
+      },
+      "oracle": {
+        "sqlitePageCount": 6
+      }
+    },
+    {
+      "name": "no-wal-65536",
+      "provenance": "sqlite-generated",
+      "description": "Rollback-journal (DELETE) mode, 65536-byte pages: CREATE TABLE and two committed transactions; no WAL",
+      "pageSize": 65536,
+      "journalMode": "delete",
+      "files": {
+        "main": {
+          "file": "no-wal-65536.main.bin",
+          "bytes": 131072,
+          "sha256": "2f2b4dc8b30514f7ea1b1ae92781665a284d5fd96d2866392e4e4784cbb88313"
+        },
+        "wal": null,
+        "checkpointed": null
+      },
+      "oracle": {
+        "sqlitePageCount": 2
+      }
+    }
+  ]
+}

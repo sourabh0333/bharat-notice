@@ -11,7 +11,8 @@
  *     PUB-2 proposes that it covers "the facts, the template version and any
  *     prose"; the template version is excluded until FD-10 (MVP-D3). This
  *     module only compares hashes supplied by the caller.
- *   * Who may verify a language (D36 / MVP-D7, OPEN).
+ *   * Who may verify a language (D36 / MVP-D7: decided 2 December 2026, the
+ *     founder verifies all three; not a rule this module checks).
  *
  * This is the database-independent counterpart of check 5. It is not the
  * enforcement itself, which belongs to the publish function.
@@ -20,18 +21,15 @@
 import { REQUIRED_PUBLICATION_LANGUAGES, type Language } from "./languages.ts";
 
 /**
- * Per-language statuses as listed in TECHNICAL_ARCHITECTURE.md section 14.4.
- * Note: spec section 6.2 lists only "draft, verified, withheld" for
- * `notice_translation`. The difference is recorded as an open point in the
- * Phase 1 preparation report; only "verified" matters to this rule.
+ * Stored per-language statuses (founder decision, 2 December 2026,
+ * docs/FOUNDER_DECISIONS.md section 4): the three statuses that both the MVP
+ * specification (section 6.2) and the architecture (section 14.4) share.
+ *   * "Missing" is not a status: a language with no text has no state at all
+ *     (an absent entry here).
+ *   * "Awaiting review" is not stored: the dashboard shows it for a submitted
+ *     draft.
  */
-export const LANGUAGE_STATUSES = [
-  "missing",
-  "draft",
-  "awaiting_review",
-  "verified",
-  "withheld",
-] as const;
+export const LANGUAGE_STATUSES = ["draft", "verified", "withheld"] as const;
 
 export type LanguageStatus = (typeof LANGUAGE_STATUSES)[number];
 
@@ -72,7 +70,7 @@ export function evaluateLanguageReadiness(
 
   for (const language of required) {
     const state = input[language];
-    if (state === undefined || state.status === "missing") {
+    if (state === undefined) {
       problems.push({ language, reason: "not_present" });
     } else if (state.status !== "verified") {
       problems.push({ language, reason: "not_verified" });

@@ -1,0 +1,2 @@
+ui database ready: 0001_core_schema.sql, 0002_guards.sql, 0003_functions.sql, 0004_privileges.sql, 0005_launch_categories.sql, 0006_reference_lists.sql, 0007_corrections.sql, 0008_issuing_offices.sql, 0009_idempotency.sql
+setup exit=0

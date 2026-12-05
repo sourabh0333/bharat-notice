@@ -1,0 +1,211 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-jobs-01",
+  "kind": "notice",
+  "category": "jobs_recruitment",
+  "title": "Advertisement No. 05/2026: Principal in the District Institute of Education and Training",
+  "issuing_body": {
+    "as_printed": "Public Service Commission, West Bengal",
+    "list_match": "West Bengal Public Service Commission",
+    "jurisdiction": "west_bengal"
+  },
+  "source": {
+    "page_url": "https://psc.wb.gov.in/whats_new.jsp",
+    "file_url": "https://psc.wb.gov.in/Download?param1=Ad_20260513181624_05_2026_ADVT.pdf&param2=advertisement",
+    "retrieved_at": "2026-12-02",
+    "sha256": "5cd1afa0a2c09a5432729a94ec7fd08a99dd81f9838075709daee8a47367caf7",
+    "size_bytes": 608378,
+    "page_count": 5,
+    "media_type": "application/pdf",
+    "text_layer": "mixed",
+    "languages": [
+      "en"
+    ],
+    "note": "Pages 1-4 have a text layer; page 5 (Appendix-I form) is a scan"
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "West Bengal Public Service Commission",
+      "as_printed": "Public Service Commission, West Bengal",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://psc.wb.gov.in/Download?param1=Ad_20260513181624_05_2026_ADVT.pdf&param2=advertisement"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "verified",
+      "value": "05/2026",
+      "as_printed": "Advertisement No. 05/2026",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-04-29",
+      "as_printed": "Date: 29.04.2026",
+      "page": 4
+    },
+    "application_start_date": {
+      "status": "verified",
+      "value": "2026-04-30",
+      "as_printed": "Commencement of submission of online applications: The 30th April, 2026.",
+      "page": 1,
+      "note": "Superseded by gs-jobs-02: the portal did not open on this date"
+    },
+    "application_end_date": {
+      "status": "verified",
+      "value": "2026-05-21",
+      "as_printed": "Closing date for submission of online application: The 21st May, 2026. (upto 3 pm)",
+      "page": 1,
+      "note": "Extended to 2026-06-03 by gs-jobs-02"
+    },
+    "eligibility": {
+      "status": "verified",
+      "value": "Indian citizens and others declared eligible by the Government of India",
+      "as_printed": "Online applications are hereby invited from Indian Citizens and others declared eligible by Government of India",
+      "page": 1
+    },
+    "age_criteria": {
+      "status": "verified",
+      "value": {
+        "max_years": 42,
+        "as_on": "2026-01-01",
+        "relaxation": "SC/ST of West Bengal up to 5 years; OBC up to 3 years; PwBD up to age 45"
+      },
+      "as_printed": "Not more than 42 years on 01.01.2026.",
+      "page": 1
+    },
+    "qualification": {
+      "status": "verified",
+      "value": [
+        "Two-year regular Master's degree with Honours at graduation, at least 55% marks, in a school teaching subject",
+        "M.Ed. / M.Ed. (Elementary) with 55%, or M.A. in Education with 55% plus Diploma/Degree in Primary/Elementary Education with 55%",
+        "Five years' teaching experience in a Primary or Elementary Teachers' Training Institute",
+        "Knowledge of Bengali, spoken and written",
+        "Computer literacy"
+      ],
+      "as_printed": "ESSENTIAL QUALIFICATIONS i)-v)",
+      "page": 1
+    },
+    "fees": {
+      "status": "verified",
+      "value": {
+        "general_rupees": 210,
+        "plus": "service charges",
+        "exempt": "SC/ST of West Bengal and PwBD (40% and above)"
+      },
+      "as_printed": "FEE : Rs. 210/- (Rupees two hundred ten) only plus service charges",
+      "page": 1
+    },
+    "benefits": {
+      "status": "verified",
+      "value": {
+        "vacancies": 12,
+        "reserved": {
+          "OBC-A": 1,
+          "OBC-B": 1,
+          "SC": 4,
+          "ST": 1
+        },
+        "pay": "Pay Level-17 (Rs. 67,300 - Rs. 1,73,200), WBS (ROPA) Rules, 2019"
+      },
+      "as_printed": "VACANCIES 12 (TWELVE)",
+      "page": 1
+    },
+    "how_to_apply": {
+      "status": "verified",
+      "value": {
+        "mode": "online",
+        "url": "https://psc.wb.gov.in"
+      },
+      "as_printed": "Online applications are to be submitted at https://psc.wb.gov.in",
+      "page": 1
+    },
+    "later_key_dates": {
+      "status": "verified",
+      "value": [
+        {
+          "what": "Edit window",
+          "from": "2026-05-25",
+          "to": "2026-05-29"
+        },
+        {
+          "what": "Examination/interview",
+          "date": null,
+          "as_printed": "will be notified later"
+        }
+      ],
+      "as_printed": "Edit Window: From 25th May to 29th May, 2026 (upto 3 pm)",
+      "page": 1,
+      "note": "Edit window rescheduled to 2026-06-07 to 2026-06-12 by gs-jobs-02"
+    },
+    "where_applies": {
+      "status": "verified",
+      "value": "state_wide",
+      "as_printed": "SCHOOL EDUCATION DEPARTMENT, GOVERNMENT OF WEST BENGAL",
+      "page": 1,
+      "note": "State-level posts; DIETs across West Bengal"
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "extension found",
+      "note": "Extension notice No. 151-PSC (Selection)/1S-25/2025 of 14 May 2026 (gs-jobs-02)"
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Read in full; no list of private individuals, no Aadhaar or bank numbers of anyone"
+    }
+  },
+  "expected": {
+    "publishable": true,
+    "blocking_fields": [],
+    "reason": "Every R field has a verified value and every D field is resolved"
+  },
+  "edge_cases": [
+    "full state recruitment advertisement",
+    "fee exemption for some categories",
+    "online application link",
+    "mixed text-layer and scanned pages",
+    "has a later extension (gs-jobs-02)"
+  ],
+  "related": [
+    {
+      "id": "gs-jobs-02",
+      "relation": "extended_by"
+    }
+  ],
+  "language_notes": "Render pay level, vacancies and reservation counts from the structured values; 'Non-Creamy Layer' and 'PwBD' need agreed Bengali and Hindi terms",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "All key facts agree with at least one independent source: advertisement number and date, 12 vacancies and reservation split, pay level, age and relaxations, fee and exemptions, opening and closing dates, edit window. Exactly one extension is listed on the PSC site. No exam, interview or result notice found yet.",
+    "sources": [
+      {
+        "url": "https://psc.wb.gov.in/whats_new.jsp",
+        "kind": "official"
+      },
+      {
+        "url": "https://indiajobalerts.com/wbpsc-diet-recruitment-2026/",
+        "kind": "secondary"
+      },
+      {
+        "url": "https://indgovtjobs.in/2026/05/wbpsc-principal-recruitment-2026-apply.html",
+        "kind": "secondary"
+      },
+      {
+        "url": "https://freejobalert.com/articles/wbpsc-principal-recruitment-2026-apply-online-for-12-posts-3049097",
+        "kind": "secondary"
+      }
+    ]
+  }
+}

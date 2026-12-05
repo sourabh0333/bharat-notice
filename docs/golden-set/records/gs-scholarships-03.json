@@ -1,0 +1,138 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-scholarships-03",
+  "kind": "extension",
+  "category": "scholarships_education",
+  "title": "Extension of last date for UGC-NET December 2026 online application",
+  "issuing_body": {
+    "as_printed": "National Testing Agency",
+    "list_match": "National Testing Agency",
+    "jurisdiction": "central"
+  },
+  "source": {
+    "page_url": "https://nta.ac.in/",
+    "file_url": "https://nta.ac.in/Download/Notice/Notice_20261027235155.pdf",
+    "retrieved_at": "2026-12-02",
+    "sha256": "abf6b8a9cebd6653bb26cb70f5ffc742c76fe915d98ef3d83462727308abcbad",
+    "size_bytes": 398322,
+    "page_count": 1,
+    "media_type": "application/pdf",
+    "text_layer": "text",
+    "languages": [
+      "en",
+      "hi"
+    ]
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "National Testing Agency",
+      "as_printed": "Director (Exams), National Testing Agency",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://nta.ac.in/Download/Notice/Notice_20261027235155.pdf"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "not_stated",
+      "note": "No number printed",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-10-27",
+      "as_printed": "Public Notice 27.10.2026",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "not_stated",
+      "note": "Refers to the earlier public notice"
+    },
+    "application_end_date": {
+      "status": "verified",
+      "value": "2026-10-31",
+      "as_printed": "up to 31 October 2026 (11:50 PM) without any late fee",
+      "page": 1,
+      "note": "The extension removes the late fee for 29-31 October"
+    },
+    "eligibility": {
+      "status": "not_stated",
+      "note": "Refers to the earlier notice"
+    },
+    "age_criteria": {
+      "status": "not_stated",
+      "note": "Refers to the earlier notice"
+    },
+    "qualification": {
+      "status": "not_stated",
+      "note": "Refers to the earlier notice"
+    },
+    "fees": {
+      "status": "not_stated",
+      "note": "Unchanged except that no late fee applies up to 31 October"
+    },
+    "benefits": {
+      "status": "not_stated",
+      "note": "Refers to the earlier notice"
+    },
+    "how_to_apply": {
+      "status": "not_stated",
+      "note": "Refers to the earlier notice"
+    },
+    "later_key_dates": {
+      "status": "not_stated",
+      "note": "Unchanged"
+    },
+    "where_applies": {
+      "status": "not_stated",
+      "note": "Refers to the earlier notice"
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "this notice is itself the extension of gs-scholarships-02",
+      "note": "A further notice on 01 Nov 2026 extended fee payment for already-registered candidates to 1 November."
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Read in full; no list of private individuals, no Aadhaar or bank numbers of anyone"
+    }
+  },
+  "expected": {
+    "publishable": false,
+    "blocking_fields": [],
+    "reason": "A new version of gs-scholarships-02 (closing date and late fee change): refused while V6/V7 are held"
+  },
+  "edge_cases": [
+    "date extension",
+    "late fee removed by the extension",
+    "new version of an earlier notice (V6 held)"
+  ],
+  "related": [
+    {
+      "id": "gs-scholarships-02",
+      "relation": "extends"
+    }
+  ],
+  "language_notes": "",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Date, new last date and removal of the late fee agree with the official archive and secondary sources.",
+    "sources": [
+      {
+        "url": "https://nta.ac.in/NoticeBoardArchive",
+        "kind": "official"
+      }
+    ]
+  }
+}

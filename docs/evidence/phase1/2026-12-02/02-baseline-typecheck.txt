@@ -1,0 +1,21 @@
+
+> bharat-notice@0.0.0 typecheck
+> npm run typecheck --workspaces --if-present
+
+
+> @bharat-notice/admin@0.0.0 typecheck
+> tsc -p tsconfig.json
+
+
+> @bharat-notice/api@0.0.0 typecheck
+> tsc -p tsconfig.json
+
+
+> @bharat-notice/mobile@0.0.0 typecheck
+> tsc -p tsconfig.json
+
+
+> @bharat-notice/shared@0.0.0 typecheck
+> tsc -p tsconfig.json
+
+typecheck exit=0

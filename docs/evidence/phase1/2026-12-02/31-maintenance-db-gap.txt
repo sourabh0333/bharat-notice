@@ -1,0 +1,19 @@
+== 1. apply (as postgres)
+REVOKE
+REVOKE
+apply exit=0
+== 2. database privileges now
+bharat_notice|t|{migrator=CTc/migrator,api=c/migrator,backup=c/migrator}
+postgres|t|{postgres=CTc/postgres}
+template0|f|{=c/postgres,postgres=CTc/postgres}
+template1|t|{postgres=CTc/postgres}
+== 3. each service role: postgres and template1 must be refused; bharat_notice must work
+migrator -> postgres: psql: error: connection to server at "localhost" (::1), port 5433 failed: FATAL:  permission denied for database "postgres"
+migrator -> template1: psql: error: connection to server at "localhost" (::1), port 5433 failed: FATAL:  permission denied for database "template1"
+migrator -> bharat_notice: connected
+api -> postgres: psql: error: connection to server at "localhost" (::1), port 5433 failed: FATAL:  permission denied for database "postgres"
+api -> template1: psql: error: connection to server at "localhost" (::1), port 5433 failed: FATAL:  permission denied for database "template1"
+api -> bharat_notice: connected
+backup -> postgres: psql: error: connection to server at "localhost" (::1), port 5433 failed: FATAL:  permission denied for database "postgres"
+backup -> template1: psql: error: connection to server at "localhost" (::1), port 5433 failed: FATAL:  permission denied for database "template1"
+backup -> bharat_notice: connected

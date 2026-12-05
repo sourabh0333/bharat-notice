@@ -1,0 +1,158 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-scholarships-01",
+  "kind": "notice",
+  "category": "scholarships_education",
+  "title": "Swami Vivekananda Merit Scholarship Scheme (SVMS): Application for Academic Year 2026-27",
+  "issuing_body": {
+    "as_printed": "Department of Higher Education, Government of West Bengal",
+    "list_match": "Higher Education Department",
+    "jurisdiction": "west_bengal"
+  },
+  "source": {
+    "page_url": "https://banglaruchchashiksha.wb.gov.in/svms/",
+    "file_url": "https://banglaruchchashiksha.wb.gov.in/svms/SVMS_Application_Notice_AY2026-27.pdf",
+    "retrieved_at": "2026-12-02",
+    "sha256": "55bc9358cf1e203844a0f8f3fe40c34df095900c527053c4d127e0746d608bb7",
+    "size_bytes": 94649,
+    "page_count": 1,
+    "media_type": "application/pdf",
+    "text_layer": "text",
+    "languages": [
+      "en"
+    ]
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "Higher Education Department",
+      "as_printed": "DEPARTMENT OF HIGHER EDUCATION",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://banglaruchchashiksha.wb.gov.in/svms/SVMS_Application_Notice_AY2026-27.pdf"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "verified",
+      "value": "336-(T)10M-15/2026",
+      "as_printed": "This application is under Notification No. 336-(T)10M-15/2026 dated 9 September 2026.",
+      "page": 1,
+      "note": "The number is of the scheme notification the notice refers to; the notice itself has no number"
+    },
+    "publication_date": {
+      "status": "not_stated",
+      "note": "The notice itself is undated (the scheme notification is dated 9 September 2026)",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "not_stated",
+      "note": "No opening date",
+      "page": 1
+    },
+    "application_end_date": {
+      "status": "not_stated",
+      "note": "No closing date No closing date found on any official or secondary source by 5 Dec 2026.",
+      "page": 1
+    },
+    "eligibility": {
+      "status": "verified",
+      "value": [
+        "Passed Class X or XII in regular mode from a recognised school in West Bengal",
+        "Ordinary residence in West Bengal",
+        "Parent or guardian (or the student, if an orphan) is an elector in West Bengal",
+        "Full-time UG or Master's programme begun on or after 1 April 2026 in a listed institution (QS 2027 top 100 abroad; INI, public IoE, or government/aided NIRF 2025 top 50 in India)"
+      ],
+      "as_printed": "Who may apply",
+      "page": 1
+    },
+    "age_criteria": {
+      "status": "not_stated",
+      "note": "No age limit stated",
+      "page": 1
+    },
+    "qualification": {
+      "status": "verified",
+      "value": "Passed Class X or Class XII in regular mode from a recognised school in West Bengal",
+      "as_printed": "A student who has passed Class X or Class XII in regular mode",
+      "page": 1
+    },
+    "fees": {
+      "status": "not_stated",
+      "note": "No fee is mentioned",
+      "page": 1
+    },
+    "benefits": {
+      "status": "not_stated",
+      "note": "The scholarship amount is not stated in this notice; it is in the scheme guidelines (Final_SVMS_GO_Guidelines.pdf) A secondary source quoting the guidelines gives 100% of approved tuition fees for INI, IoE and NIRF top 10, 90% for NIRF 11-25, 75% for 26-50, and 100% plus health insurance abroad (QS top 100); not confirmed on an official HTML page.",
+      "page": 1
+    },
+    "how_to_apply": {
+      "status": "verified",
+      "value": {
+        "mode": "e-mail",
+        "to": "svms@wb.gov.in",
+        "attach": "the official SVMS data-capture workbook (Template 1.3) and documents as separate PDFs",
+        "subject_format": "SVMS|<TXN>|<COMP>|<LVL>|<DIST>|<NAME>|<INST>|<APPID>|<YYYYMMDD>"
+      },
+      "as_printed": "send it with the required documents to svms@wb.gov.in",
+      "page": 1
+    },
+    "later_key_dates": {
+      "status": "not_stated",
+      "note": "None stated",
+      "page": 1
+    },
+    "where_applies": {
+      "status": "verified",
+      "value": "state_wide",
+      "as_printed": "whose ordinary residence is in West Bengal",
+      "page": 1
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "none found on the official source at verification"
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "The subject-line example contains an illustrative student name (BANERJEE-ARITRA); it is a format example, not a person's record. The verifier should confirm this reading"
+    }
+  },
+  "expected": {
+    "publishable": false,
+    "blocking_fields": [
+      "application_end_date",
+      "benefits"
+    ],
+    "reason": "Scholarships require a verified closing date and benefit (R); this notice gives neither. Linking the scheme guidelines as a second evidence document may resolve the benefit but not the closing date"
+  },
+  "edge_cases": [
+    "no closing date (blocks a scholarship)",
+    "benefit only in a separate guidelines document",
+    "application by e-mail, not a portal",
+    "new 2026 scheme replacing SVMCM",
+    "illustrative name in a format example"
+  ],
+  "related": [],
+  "language_notes": "The e-mail subject format must be shown exactly, never translated",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Notification number and date, e-mail application route and eligibility agree with the official SVMS page; amount and closing date are on no official HTML page.",
+    "sources": [
+      {
+        "url": "https://banglaruchchashiksha.wb.gov.in/svms/",
+        "kind": "official"
+      }
+    ]
+  }
+}

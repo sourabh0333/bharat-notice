@@ -1,0 +1,173 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-schemes-01",
+  "kind": "notice",
+  "category": "schemes_benefits",
+  "title": "Notification introducing the Annapurna Yojana",
+  "issuing_body": {
+    "as_printed": "Department of Women & Child Development and Social Welfare, Government of West Bengal",
+    "list_match": "Women and Child Development and Social Welfare Department",
+    "jurisdiction": "west_bengal"
+  },
+  "source": {
+    "page_url": "https://wcdsw.wb.gov.in/",
+    "file_url": "https://wcdsw.wb.gov.in/notice_pdf/view/TVRVdw==",
+    "retrieved_at": "2026-12-02",
+    "sha256": "5d853e70a0c8d8fc0bacfe9d0f5a3b109580df500d46a015cf0c16d4f4eb04d7",
+    "size_bytes": 1246292,
+    "page_count": 1,
+    "media_type": "application/pdf",
+    "text_layer": "scanned",
+    "languages": [
+      "en"
+    ],
+    "note": "The link serves an HTML page with the PDF embedded; the fingerprint is of the embedded PDF. The department's listing page shows a human-verification wall, so the listing entry itself was not seen; the link was first found on a third-party site and then fetched from wcdsw.wb.gov.in"
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "Women and Child Development and Social Welfare Department",
+      "as_printed": "Department of Women & Child Development and Social Welfare",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://wcdsw.wb.gov.in/notice_pdf/view/TVRVdw=="
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "verified",
+      "value": "2411-WCD/O/AB-4/2026",
+      "as_printed": "No. 2411-WCD/O/AB-4/2026",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-05-19",
+      "as_printed": "Date. 19.5.2026",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "verified",
+      "value": "2026-06-01",
+      "as_printed": "online application facility shall be launched in the Annapurna Yojana Portal with effect from 1st June, 2026",
+      "page": 1
+    },
+    "application_end_date": {
+      "status": "not_applicable",
+      "note": "Ongoing scheme; no closing date (shown as 'No closing date stated; ongoing')"
+    },
+    "eligibility": {
+      "status": "verified",
+      "value": [
+        "Women residing in West Bengal",
+        "Not in permanent government employment or drawing a government pension (as listed)",
+        "Not paying income tax"
+      ],
+      "as_printed": "conditions (i)-(iii)",
+      "page": 1,
+      "note": "The wb.gov.in scheme page also excludes illegal immigrants; that condition is not in the notification."
+    },
+    "age_criteria": {
+      "status": "verified",
+      "value": {
+        "min_years": 25,
+        "max_years": 60
+      },
+      "as_printed": "She is aged between 25 to 60 years",
+      "page": 1
+    },
+    "qualification": {
+      "status": "not_applicable",
+      "note": "No qualification applies to this scheme"
+    },
+    "fees": {
+      "status": "not_stated",
+      "note": "No fee is mentioned"
+    },
+    "benefits": {
+      "status": "verified",
+      "value": {
+        "rupees_per_month": 3000,
+        "from": "2026-06-01",
+        "mode": "Direct Benefit Transfer to an Aadhaar-linked bank account"
+      },
+      "as_printed": "assured monthly financial assistance of Rs.3,000/- per month",
+      "page": 1
+    },
+    "how_to_apply": {
+      "status": "verified",
+      "value": {
+        "mode": "online",
+        "where": "Annapurna Yojana Portal (address not given in the notice)"
+      },
+      "as_printed": "online application facility shall be launched in the Annapurna Yojana Portal",
+      "page": 1,
+      "note": "Existing Lakshmir Bhandar beneficiaries are migrated without applying, with the exceptions listed in paragraph 3 The state portal page (wb.gov.in, updated 26 Jun 2026) gives the portal as https://socialregistry.wb.gov.in/ and also accepts forms in person at BDO, SDO and KMC ward offices; neither is in the notification itself."
+    },
+    "later_key_dates": {
+      "status": "verified",
+      "value": [
+        {
+          "what": "Assistance credited from",
+          "date": "2026-06-01"
+        }
+      ],
+      "as_printed": "with effect from 1st June, 2026",
+      "page": 1
+    },
+    "where_applies": {
+      "status": "verified",
+      "value": "state_wide",
+      "as_printed": "all women residing in this state",
+      "page": 1
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "none found on the official source at verification",
+      "note": "The notification itself replaces the Lakshmir Bhandar Scheme"
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Describes payment to Aadhaar-linked accounts as a process; contains no one's data"
+    }
+  },
+  "expected": {
+    "publishable": true,
+    "blocking_fields": [],
+    "reason": "Every R field verified; the closing date is 'not applicable: ongoing', which the schemes rules accept"
+  },
+  "edge_cases": [
+    "ongoing scheme with no closing date",
+    "benefit in rupees per month",
+    "replaces an earlier scheme (Lakshmir Bhandar)",
+    "scanned document",
+    "PDF embedded in an HTML page",
+    "listing page behind a human-verification wall"
+  ],
+  "related": [],
+  "language_notes": "'Direct Benefit Transfer' and 'Aadhaar-linked bank account' need agreed renderings; the scheme name stays 'Annapurna Yojana' in all three languages",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Number, date, amount, age range, exclusions, start date and the Lakshmir Bhandar migration agree with independent sources; no amendment found.",
+    "sources": [
+      {
+        "url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+        "kind": "official"
+      },
+      {
+        "url": "https://wbxpress.com/annapurna-yojana-west-bengal/",
+        "kind": "secondary"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+
+> bharat-notice@0.0.0 lint
+> eslint .
+
+
+C:\Projects\bharat-notice\tools\pfi-core\controls\generate-d6c.ts
+  948:7  error  The value assigned to 'sqliteVersion' is not used in subsequent statements  no-useless-assignment
+
+C:\Projects\bharat-notice\tools\pfi-core\controls\generate.ts
+  474:7  error  The value assigned to 'sqliteVersionFromSql' is not used in subsequent statements  no-useless-assignment
+
+C:\Projects\bharat-notice\tools\pfi-core\controls\oracle-btree.ts
+  341:7  error  The value assigned to 'sqliteFromSql' is not used in subsequent statements   no-useless-assignment
+  342:7  error  The value assigned to 'compileOptions' is not used in subsequent statements  no-useless-assignment
+  343:7  error  The value assigned to 'dbstatCompiled' is not used in subsequent statements  no-useless-assignment
+  345:7  error  The value assigned to 'dbstatProbe' is not used in subsequent statements     no-useless-assignment
+
+C:\Projects\bharat-notice\tools\pfi-core\controls\oracle-d6c.ts
+  817:7  error  The value assigned to 'd6c1AfterClose' is not used in subsequent statements  no-useless-assignment
+  818:7  error  The value assigned to 'd6abAfterClose' is not used in subsequent statements  no-useless-assignment
+
+C:\Projects\bharat-notice\tools\pfi-core\src\reference-search.ts
+  1:1  error  Do not use a triple slash reference for ./node-crypto.d.ts, use `import` style instead  @typescript-eslint/triple-slash-reference
+
+C:\Projects\bharat-notice\tools\pfi-core\test\schema.test.ts
+  378:18  error  Unexpected constant truthiness on the left-hand side of a `&&` expression  no-constant-binary-expression
+
+✖ 10 problems (10 errors, 0 warnings)
+
+lint exit=1

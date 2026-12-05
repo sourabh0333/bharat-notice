@@ -1,0 +1,12 @@
+== apps/api/db/migrations/0009_idempotency.sql
+exit=0
+== applied
+0001_core_schema
+0002_guards
+0003_functions
+0004_privileges
+0005_launch_categories
+0006_reference_lists
+0007_corrections
+0008_issuing_offices
+0009_idempotency

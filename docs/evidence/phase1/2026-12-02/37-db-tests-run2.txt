@@ -1,0 +1,268 @@
+TAP version 13
+# Subtest: roles and memberships
+    # Subtest: no service role is a superuser or a member of any role
+    ok 1 - no service role is a superuser or a member of any role
+      ---
+      duration_ms: 9.5671
+      type: 'test'
+      ...
+    # Subtest: api and backup cannot create objects in app or public
+    not ok 2 - api and backup cannot create objects in app or public
+      ---
+      duration_ms: 7.6641
+      type: 'test'
+      location: 'C:\\Projects\\bharat-notice\\apps\\api\\test\\publishing-core.test.mts:144:3'
+      failureType: 'testCodeFailure'
+      error: |-
+        Expected values to be strictly equal:
+        
+        '25006' !== '42501'
+        
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected: '42501'
+      actual: '25006'
+      operator: 'strictEqual'
+      stack: |-
+        TestContext.<anonymous> (file:///C:/Projects/bharat-notice/apps/api/test/publishing-core.test.mts:146:14)
+        process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        async Test.run (node:internal/test_runner/test:1054:7)
+        async Suite.processPendingSubtests (node:internal/test_runner/test:744:7)
+      ...
+    # Subtest: no function is executable by PUBLIC
+    ok 3 - no function is executable by PUBLIC
+      ---
+      duration_ms: 17.1943
+      type: 'test'
+      ...
+    1..3
+not ok 1 - roles and memberships
+  ---
+  duration_ms: 1283.7999
+  type: 'suite'
+  location: 'C:\\Projects\\bharat-notice\\apps\\api\\test\\publishing-core.test.mts:132:1'
+  failureType: 'subtestsFailed'
+  error: '1 subtest failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: the permitted path: publishing a verified first version
+    # Subtest: a fully verified draft is published, the pointer moves and an audit row is written
+    ok 1 - a fully verified draft is published, the pointer moves and an audit row is written
+      ---
+      duration_ms: 106.2902
+      type: 'test'
+      ...
+    1..1
+ok 2 - the permitted path: publishing a verified first version
+  ---
+  duration_ms: 106.6516
+  type: 'suite'
+  ...
+# Subtest: publication state cannot be written directly (layer 1)
+    # Subtest: api cannot update a version's status or publication fields
+    ok 1 - api cannot update a version's status or publication fields
+      ---
+      duration_ms: 9.8268
+      type: 'test'
+      ...
+    # Subtest: api cannot move the current-version pointer, the lifecycle or public access
+    ok 2 - api cannot move the current-version pointer, the lifecycle or public access
+      ---
+      duration_ms: 9.1568
+      type: 'test'
+      ...
+    # Subtest: api cannot insert a version with a status (PUB-1, privileges)
+    ok 3 - api cannot insert a version with a status (PUB-1, privileges)
+      ---
+      duration_ms: 5.9451
+      type: 'test'
+      ...
+    # Subtest: even migrator cannot insert a non-draft version (PUB-1 insert trigger)
+    ok 4 - even migrator cannot insert a non-draft version (PUB-1 insert trigger)
+      ---
+      duration_ms: 9.6034
+      type: 'test'
+      ...
+    # Subtest: api cannot set verification times (server time only)
+    ok 5 - api cannot set verification times (server time only)
+      ---
+      duration_ms: 5.8791
+      type: 'test'
+      ...
+    # Subtest: api cannot change language statuses directly
+    ok 6 - api cannot change language statuses directly
+      ---
+      duration_ms: 9.2423
+      type: 'test'
+      ...
+    1..6
+ok 3 - publication state cannot be written directly (layer 1)
+  ---
+  duration_ms: 50.5129
+  type: 'suite'
+  ...
+# Subtest: published content cannot be changed (layer 3)
+    # Subtest: a published version cannot be updated, even by migrator
+    ok 1 - a published version cannot be updated, even by migrator
+      ---
+      duration_ms: 1.8334
+      type: 'test'
+      ...
+    # Subtest: no child row of a published version can be added, changed or removed (PUB-1)
+    ok 2 - no child row of a published version can be added, changed or removed (PUB-1)
+      ---
+      duration_ms: 9.1021
+      type: 'test'
+      ...
+    # Subtest: a second version cannot be published while V6 is held
+    ok 3 - a second version cannot be published while V6 is held
+      ---
+      duration_ms: 1.9449
+      type: 'test'
+      ...
+    # Subtest: verification records, evidence links, documents and audit rows never change
+    ok 4 - verification records, evidence links, documents and audit rows never change
+      ---
+      duration_ms: 11.7113
+      type: 'test'
+      ...
+    # Subtest: TRUNCATE is refused for api and, by trigger, even for migrator
+    ok 5 - TRUNCATE is refused for api and, by trigger, even for migrator
+      ---
+      duration_ms: 3.5581
+      type: 'test'
+      ...
+    # Subtest: versions and notices cannot be deleted
+    ok 6 - versions and notices cannot be deleted
+      ---
+      duration_ms: 6.4254
+      type: 'test'
+      ...
+    1..6
+ok 4 - published content cannot be changed (layer 3)
+  ---
+  duration_ms: 54.3673
+  type: 'suite'
+  ...
+# Subtest: the publish function refuses incomplete versions (layer 2)
+    # Subtest: refused for an Editor and for an inactive Verifier
+    ok 1 - refused for an Editor and for an inactive Verifier
+      ---
+      duration_ms: 32.4427
+      type: 'test'
+      ...
+    # Subtest: refused with a field group not yet read
+    ok 2 - refused with a field group not yet read
+      ---
+      duration_ms: 10.9683
+      type: 'test'
+      ...
+    # Subtest: refused without the next-day re-check (MVP-D4)
+    ok 3 - refused without the next-day re-check (MVP-D4)
+      ---
+      duration_ms: 15.3773
+      type: 'test'
+      ...
+    # Subtest: refused when a required (R) field is not verified
+    ok 4 - refused when a required (R) field is not verified
+      ---
+      duration_ms: 15.4545
+      type: 'test'
+      ...
+    # Subtest: refused when a verification record refers to a document not linked to the version
+    ok 5 - refused when a verification record refers to a document not linked to the version
+      ---
+      duration_ms: 20.3921
+      type: 'test'
+      ...
+    # Subtest: refused when a language text changed after it was verified; the edit returns it to draft
+    ok 6 - refused when a language text changed after it was verified; the edit returns it to draft
+      ---
+      duration_ms: 38.342
+      type: 'test'
+      ...
+    # Subtest: refused when a list item's text changed after verification (the hash covers items)
+    ok 7 - refused when a list item's text changed after verification (the hash covers items)
+      ---
+      duration_ms: 18.5251
+      type: 'test'
+      ...
+    # Subtest: a language cannot be verified before the facts have been read
+    ok 8 - a language cannot be verified before the facts have been read
+      ---
+      duration_ms: 8.3852
+      type: 'test'
+      ...
+    1..8
+ok 5 - the publish function refuses incomplete versions (layer 2)
+  ---
+  duration_ms: 160.4269
+  type: 'suite'
+  ...
+# Subtest: lifecycle transitions
+    # Subtest: only allowed transitions, only by the Owner; withdrawal needs a reason
+    ok 1 - only allowed transitions, only by the Owner; withdrawal needs a reason
+      ---
+      duration_ms: 21.9483
+      type: 'test'
+      ...
+    1..1
+ok 6 - lifecycle transitions
+  ---
+  duration_ms: 22.0744
+  type: 'suite'
+  ...
+# Subtest: admin users
+    # Subtest: api cannot write admin_user directly; only an active Owner can create or change admins
+    ok 1 - api cannot write admin_user directly; only an active Owner can create or change admins
+      ---
+      duration_ms: 2.8378
+      type: 'test'
+      ...
+    # Subtest: the last active Owner cannot be demoted or deactivated
+    ok 2 - the last active Owner cannot be demoted or deactivated
+      ---
+      duration_ms: 2.5312
+      type: 'test'
+      ...
+    # Subtest: api cannot call internal helper functions
+    ok 3 - api cannot call internal helper functions
+      ---
+      duration_ms: 2.5025
+      type: 'test'
+      ...
+    1..3
+ok 7 - admin users
+  ---
+  duration_ms: 8.1431
+  type: 'suite'
+  ...
+# Subtest: the backup role is read-only
+    # Subtest: backup can read every table
+    ok 1 - backup can read every table
+      ---
+      duration_ms: 53.1883
+      type: 'test'
+      ...
+    # Subtest: backup sessions are read-only and backup holds no write or EXECUTE privilege
+    ok 2 - backup sessions are read-only and backup holds no write or EXECUTE privilege
+      ---
+      duration_ms: 4.1113
+      type: 'test'
+      ...
+    1..2
+ok 8 - the backup role is read-only
+  ---
+  duration_ms: 57.4985
+  type: 'suite'
+  ...
+1..8
+# tests 30
+# suites 8
+# pass 29
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2121.0379
+db tests exit=1

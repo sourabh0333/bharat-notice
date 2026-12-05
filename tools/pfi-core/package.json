@@ -1,0 +1,11 @@
+{
+  "name": "@bharat-notice/pfi-core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "P-FI generic read-only SQLite and WAL inspection core. Isolated external tool; not an npm workspace.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"test/**/*.test.ts\""
+  }
+}

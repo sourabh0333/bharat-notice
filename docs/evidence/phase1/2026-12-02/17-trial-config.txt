@@ -1,0 +1,11 @@
+# Bharat Notice local development server (FD-7 option B, 2 Dec 2026)
+listen_addresses = 'localhost'
+port = 5433
+password_encryption = 'scram-sha-256'
+--- pg_hba.conf active rules:
+local   all             all                                     scram-sha-256
+host    all             all             127.0.0.1/32            scram-sha-256
+host    all             all             ::1/128                 scram-sha-256
+local   replication     all                                     scram-sha-256
+host    replication     all             127.0.0.1/32            scram-sha-256
+host    replication     all             ::1/128                 scram-sha-256

@@ -1,0 +1,554 @@
+TAP version 13
+# (node:14676) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Projects/bharat-notice/apps/api/src/admin/app.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Projects\\bharat-notice\\apps\\api\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: admin API: surface, sign-in and logging (S7, S10)
+    # Subtest: the admin API does not answer on any other hostname (S7)
+    ok 1 - the admin API does not answer on any other hostname (S7)
+      ---
+      duration_ms: 65.8973
+      type: 'test'
+      ...
+    # Subtest: only an active admin is let in
+    ok 2 - only an active admin is let in
+      ---
+      duration_ms: 63.5805
+      type: 'test'
+      ...
+    # Subtest: log lines carry no query string, e-mail address or body (S10)
+    ok 3 - log lines carry no query string, e-mail address or body (S10)
+      ---
+      duration_ms: 17.4037
+      type: 'test'
+      ...
+    1..3
+ok 1 - admin API: surface, sign-in and logging (S7, S10)
+  ---
+  duration_ms: 1492.8532
+  type: 'suite'
+  ...
+# Subtest: admin API: idempotency and roles (S12, layer 5)
+    # Subtest: a mutation without an Idempotency-Key is refused; a retry changes nothing and returns the same answer
+    ok 1 - a mutation without an Idempotency-Key is refused; a retry changes nothing and returns the same answer
+      ---
+      duration_ms: 48.3866
+      type: 'test'
+      ...
+    # Subtest: each role can do only its own work, before the database is asked
+    ok 2 - each role can do only its own work, before the database is asked
+      ---
+      duration_ms: 44.0073
+      type: 'test'
+      ...
+    1..2
+ok 2 - admin API: idempotency and roles (S12, layer 5)
+  ---
+  duration_ms: 92.8598
+  type: 'suite'
+  ...
+# Subtest: admin API: links, uploads and personal data (S8, S9, S11)
+    # Subtest: source and application links must be on the official-domain list; only the Owner may override, and it is logged (S8)
+    ok 1 - source and application links must be on the official-domain list; only the Owner may override, and it is logged (S8)
+      ---
+      duration_ms: 58.8766
+      type: 'test'
+      ...
+    # Subtest: uploads must be PDFs within the size limit; the stored copy is served back unchanged, with safe headers (S9)
+    ok 2 - uploads must be PDFs within the size limit; the stored copy is served back unchanged, with safe headers (S9)
+      ---
+      duration_ms: 75.8254
+      type: 'test'
+      ...
+    # Subtest: JSON facts cannot carry personal-data field names (S11)
+    ok 3 - JSON facts cannot carry personal-data field names (S11)
+      ---
+      duration_ms: 9.7945
+      type: 'test'
+      ...
+    1..3
+ok 3 - admin API: links, uploads and personal data (S8, S9, S11)
+  ---
+  duration_ms: 145.5988
+  type: 'suite'
+  ...
+# Subtest: admin API: a golden notice entered, verified and published end to end
+    # Subtest: Annapurna Yojana (gs-schemes-01) is published through the API, idempotently, with its audit trail
+    ok 1 - Annapurna Yojana (gs-schemes-01) is published through the API, idempotently, with its audit trail
+      ---
+      duration_ms: 605.7639
+      type: 'test'
+      ...
+    1..1
+ok 4 - admin API: a golden notice entered, verified and published end to end
+  ---
+  duration_ms: 606.054
+  type: 'suite'
+  ...
+# (node:14168) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Projects/bharat-notice/apps/api/src/db/schema.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Projects\\bharat-notice\\apps\\api\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: roles and memberships
+    # Subtest: no service role is a superuser or a member of any role
+    ok 1 - no service role is a superuser or a member of any role
+      ---
+      duration_ms: 15.3329
+      type: 'test'
+      ...
+    # Subtest: api and backup cannot create objects in app or public
+    ok 2 - api and backup cannot create objects in app or public
+      ---
+      duration_ms: 9.829
+      type: 'test'
+      ...
+    # Subtest: no function is executable by PUBLIC
+    ok 3 - no function is executable by PUBLIC
+      ---
+      duration_ms: 23.1442
+      type: 'test'
+      ...
+    1..3
+ok 5 - roles and memberships
+  ---
+  duration_ms: 1639.3536
+  type: 'suite'
+  ...
+# Subtest: the permitted path: publishing a verified first version
+    # Subtest: a fully verified draft is published, the pointer moves and an audit row is written
+    ok 1 - a fully verified draft is published, the pointer moves and an audit row is written
+      ---
+      duration_ms: 126.1507
+      type: 'test'
+      ...
+    1..1
+ok 6 - the permitted path: publishing a verified first version
+  ---
+  duration_ms: 127.0034
+  type: 'suite'
+  ...
+# Subtest: publication state cannot be written directly (layer 1)
+    # Subtest: api cannot update a version's status or publication fields
+    ok 1 - api cannot update a version's status or publication fields
+      ---
+      duration_ms: 12.339
+      type: 'test'
+      ...
+    # Subtest: api cannot move the current-version pointer, the lifecycle or public access
+    ok 2 - api cannot move the current-version pointer, the lifecycle or public access
+      ---
+      duration_ms: 10.3233
+      type: 'test'
+      ...
+    # Subtest: api cannot insert a version with a status (PUB-1, privileges)
+    ok 3 - api cannot insert a version with a status (PUB-1, privileges)
+      ---
+      duration_ms: 9.028
+      type: 'test'
+      ...
+    # Subtest: even migrator cannot insert a non-draft version (PUB-1 insert trigger)
+    ok 4 - even migrator cannot insert a non-draft version (PUB-1 insert trigger)
+      ---
+      duration_ms: 11.1194
+      type: 'test'
+      ...
+    # Subtest: api cannot set verification times (server time only)
+    ok 5 - api cannot set verification times (server time only)
+      ---
+      duration_ms: 10.3652
+      type: 'test'
+      ...
+    # Subtest: api cannot change language statuses directly
+    ok 6 - api cannot change language statuses directly
+      ---
+      duration_ms: 7.036
+      type: 'test'
+      ...
+    1..6
+ok 7 - publication state cannot be written directly (layer 1)
+  ---
+  duration_ms: 61.2665
+  type: 'suite'
+  ...
+# Subtest: published content cannot be changed (layer 3)
+    # Subtest: a published version cannot be updated, even by migrator
+    ok 1 - a published version cannot be updated, even by migrator
+      ---
+      duration_ms: 3.3489
+      type: 'test'
+      ...
+    # Subtest: no child row of a published version can be added, changed or removed (PUB-1)
+    ok 2 - no child row of a published version can be added, changed or removed (PUB-1)
+      ---
+      duration_ms: 12.4018
+      type: 'test'
+      ...
+    # Subtest: a later version cannot be inserted directly; only start_correction begins one (V7)
+    ok 3 - a later version cannot be inserted directly; only start_correction begins one (V7)
+      ---
+      duration_ms: 1.9939
+      type: 'test'
+      ...
+    # Subtest: verification records, evidence links, documents and audit rows never change
+    ok 4 - verification records, evidence links, documents and audit rows never change
+      ---
+      duration_ms: 24.4928
+      type: 'test'
+      ...
+    # Subtest: TRUNCATE is refused for api and, by trigger, even for migrator
+    ok 5 - TRUNCATE is refused for api and, by trigger, even for migrator
+      ---
+      duration_ms: 3.5223
+      type: 'test'
+      ...
+    # Subtest: versions and notices cannot be deleted
+    ok 6 - versions and notices cannot be deleted
+      ---
+      duration_ms: 4.9211
+      type: 'test'
+      ...
+    1..6
+ok 8 - published content cannot be changed (layer 3)
+  ---
+  duration_ms: 77.2418
+  type: 'suite'
+  ...
+# Subtest: the publish function refuses incomplete versions (layer 2)
+    # Subtest: refused for an Editor and for an inactive Verifier
+    ok 1 - refused for an Editor and for an inactive Verifier
+      ---
+      duration_ms: 27.1715
+      type: 'test'
+      ...
+    # Subtest: refused with a field group not yet read
+    ok 2 - refused with a field group not yet read
+      ---
+      duration_ms: 18.8809
+      type: 'test'
+      ...
+    # Subtest: refused without the next-day re-check (MVP-D4)
+    ok 3 - refused without the next-day re-check (MVP-D4)
+      ---
+      duration_ms: 32.9906
+      type: 'test'
+      ...
+    # Subtest: refused when a required (R) field is not verified
+    ok 4 - refused when a required (R) field is not verified
+      ---
+      duration_ms: 38.4169
+      type: 'test'
+      ...
+    # Subtest: refused when a verification record refers to a document not linked to the version
+    ok 5 - refused when a verification record refers to a document not linked to the version
+      ---
+      duration_ms: 35.8302
+      type: 'test'
+      ...
+    # Subtest: refused when a language text changed after it was verified; the edit returns it to draft
+    ok 6 - refused when a language text changed after it was verified; the edit returns it to draft
+      ---
+      duration_ms: 31.378
+      type: 'test'
+      ...
+    # Subtest: refused when a list item's text changed after verification (the hash covers items)
+    ok 7 - refused when a list item's text changed after verification (the hash covers items)
+      ---
+      duration_ms: 36.6166
+      type: 'test'
+      ...
+    # Subtest: a language cannot be verified before the facts have been read
+    ok 8 - a language cannot be verified before the facts have been read
+      ---
+      duration_ms: 10.884
+      type: 'test'
+      ...
+    1..8
+ok 9 - the publish function refuses incomplete versions (layer 2)
+  ---
+  duration_ms: 233.1754
+  type: 'suite'
+  ...
+# Subtest: lifecycle transitions
+    # Subtest: only allowed transitions, only by the Owner; withdrawal needs a reason
+    ok 1 - only allowed transitions, only by the Owner; withdrawal needs a reason
+      ---
+      duration_ms: 35.5391
+      type: 'test'
+      ...
+    1..1
+ok 10 - lifecycle transitions
+  ---
+  duration_ms: 35.9615
+  type: 'suite'
+  ...
+# Subtest: admin users
+    # Subtest: api cannot write admin_user directly; only an active Owner can create or change admins
+    ok 1 - api cannot write admin_user directly; only an active Owner can create or change admins
+      ---
+      duration_ms: 6.084
+      type: 'test'
+      ...
+    # Subtest: the last active Owner cannot be demoted or deactivated
+    ok 2 - the last active Owner cannot be demoted or deactivated
+      ---
+      duration_ms: 3.5768
+      type: 'test'
+      ...
+    # Subtest: api cannot call internal helper functions
+    ok 3 - api cannot call internal helper functions
+      ---
+      duration_ms: 2.6258
+      type: 'test'
+      ...
+    1..3
+ok 11 - admin users
+  ---
+  duration_ms: 12.9204
+  type: 'suite'
+  ...
+# Subtest: the backup role is read-only
+    # Subtest: backup can read every table
+    ok 1 - backup can read every table
+      ---
+      duration_ms: 90.5086
+      type: 'test'
+      ...
+    # Subtest: backup sessions are read-only and backup holds no write or EXECUTE privilege
+    ok 2 - backup sessions are read-only and backup holds no write or EXECUTE privilege
+      ---
+      duration_ms: 4.156
+      type: 'test'
+      ...
+    1..2
+ok 12 - the backup role is read-only
+  ---
+  duration_ms: 95.0278
+  type: 'suite'
+  ...
+# Subtest: launch categories and their field rules (migration 0005)
+    # Subtest: the three launch categories exist with the approved labels
+    ok 1 - the three launch categories exist with the approved labels
+      ---
+      duration_ms: 2.1348
+      type: 'test'
+      ...
+    # Subtest: each category's field rules match the approved matrix exactly
+    ok 2 - each category's field rules match the approved matrix exactly
+      ---
+      duration_ms: 17.3213
+      type: 'test'
+      ...
+    # Subtest: api cannot add, change or remove categories or field rules
+    ok 3 - api cannot add, change or remove categories or field rules
+      ---
+      duration_ms: 3.0316
+      type: 'test'
+      ...
+    # Subtest: a closing date recorded as 'not applicable' blocks jobs and scholarships but is accepted for schemes
+    ok 4 - a closing date recorded as 'not applicable' blocks jobs and scholarships but is accepted for schemes
+      ---
+      duration_ms: 84.1727
+      type: 'test'
+      ...
+    # Subtest: a launch-category draft with a required field missing is refused
+    ok 5 - a launch-category draft with a required field missing is refused
+      ---
+      duration_ms: 32.3776
+      type: 'test'
+      ...
+    1..5
+ok 13 - launch categories and their field rules (migration 0005)
+  ---
+  duration_ms: 139.6034
+  type: 'suite'
+  ...
+# Subtest: the Drizzle schema mirrors the migrations
+    # Subtest: every table and column matches in name, type, nullability and default
+    ok 1 - every table and column matches in name, type, nullability and default
+      ---
+      duration_ms: 9.5757
+      type: 'test'
+      ...
+    # Subtest: every enum type has the same values in the same order
+    ok 2 - every enum type has the same values in the same order
+      ---
+      duration_ms: 7.5722
+      type: 'test'
+      ...
+    1..2
+ok 14 - the Drizzle schema mirrors the migrations
+  ---
+  duration_ms: 17.5977
+  type: 'suite'
+  ...
+# Subtest: no forbidden personal-data fields in the schema (S11, APP-P1-10)
+    # Subtest: the shared guard catches the forbidden names it is meant to catch
+    ok 1 - the shared guard catches the forbidden names it is meant to catch
+      ---
+      duration_ms: 0.7475
+      type: 'test'
+      ...
+    # Subtest: no table, column, type, enum value, function or argument name in the database is forbidden
+    ok 2 - no table, column, type, enum value, function or argument name in the database is forbidden
+      ---
+      duration_ms: 10.8517
+      type: 'test'
+      ...
+    # Subtest: no field name in the category rules or in the Drizzle schema is forbidden
+    ok 3 - no field name in the category rules or in the Drizzle schema is forbidden
+      ---
+      duration_ms: 3.051
+      type: 'test'
+      ...
+    # Subtest: the public schema holds no objects at all
+    ok 4 - the public schema holds no objects at all
+      ---
+      duration_ms: 8.5809
+      type: 'test'
+      ...
+    1..4
+ok 15 - no forbidden personal-data fields in the schema (S11, APP-P1-10)
+  ---
+  duration_ms: 23.7063
+  type: 'suite'
+  ...
+# Subtest: districts and issuing bodies (migration 0006)
+    # Subtest: the 23 districts in force are present with the approved names
+    ok 1 - the 23 districts in force are present with the approved names
+      ---
+      duration_ms: 2.8968
+      type: 'test'
+      ...
+    # Subtest: 31 issuing bodies from 0006, plus two departments and two district offices from 0008
+    ok 2 - 31 issuing bodies from 0006, plus two departments and two district offices from 0008
+      ---
+      duration_ms: 5.3
+      type: 'test'
+      ...
+    # Subtest: no official domain is loaded by migration (each is added after its terms are read)
+    ok 3 - no official domain is loaded by migration (each is added after its terms are read)
+      ---
+      duration_ms: 2.6917
+      type: 'test'
+      ...
+    # Subtest: api cannot add, change or remove districts or issuing bodies
+    ok 4 - api cannot add, change or remove districts or issuing bodies
+      ---
+      duration_ms: 3.5298
+      type: 'test'
+      ...
+    1..4
+ok 16 - districts and issuing bodies (migration 0006)
+  ---
+  duration_ms: 15.0202
+  type: 'suite'
+  ...
+# Subtest: fixed phrases match the reference data (APP-P1D-06)
+    # Subtest: district and category phrases match the database exactly, with the same English names
+    ok 1 - district and category phrases match the database exactly, with the same English names
+      ---
+      duration_ms: 3.9084
+      type: 'test'
+      ...
+    1..1
+ok 17 - fixed phrases match the reference data (APP-P1D-06)
+  ---
+  duration_ms: 4.2106
+  type: 'suite'
+  ...
+# Subtest: golden test set (APP-GS-01, docs/golden-set)
+    # Subtest: has 10 to 20 records, at least one per launch category, with unique ids and fingerprints
+    ok 1 - has 10 to 20 records, at least one per launch category, with unique ids and fingerprints
+      ---
+      duration_ms: 0.4267
+      type: 'test'
+      ...
+    # Subtest: every record is well formed and matches the reference data
+    ok 2 - every record is well formed and matches the reference data
+      ---
+      duration_ms: 16.2586
+      type: 'test'
+      ...
+    # Subtest: each expected result agrees with the approved field rules
+    ok 3 - each expected result agrees with the approved field rules
+      ---
+      duration_ms: 8.1191
+      type: 'test'
+      ...
+    # Subtest: entered as drafts, the publish function gives exactly the expected result
+    ok 4 - entered as drafts, the publish function gives exactly the expected result
+      ---
+      duration_ms: 194.1779
+      type: 'test'
+      ...
+    # Subtest: the real extension gs-jobs-02 is published as version 2 of gs-jobs-01 through a correction
+    ok 5 - the real extension gs-jobs-02 is published as version 2 of gs-jobs-01 through a correction
+      ---
+      duration_ms: 35.7335
+      type: 'test'
+      ...
+    1..5
+ok 18 - golden test set (APP-GS-01, docs/golden-set)
+  ---
+  duration_ms: 255.2833
+  type: 'suite'
+  ...
+# Subtest: corrections and later versions (V6/V7, migration 0007)
+    # Subtest: only start_correction can begin a later version of a published notice
+    ok 1 - only start_correction can begin a later version of a published notice
+      ---
+      duration_ms: 21.483
+      type: 'test'
+      ...
+    # Subtest: starting a correction copies the facts and texts, resets every field, shows the banner and blocks a second one
+    ok 2 - starting a correction copies the facts and texts, resets every field, shows the banner and blocks a second one
+      ---
+      duration_ms: 22.4143
+      type: 'test'
+      ...
+    # Subtest: a correction is published only after the full verification, including the next-day re-check
+    ok 3 - a correction is published only after the full verification, including the next-day re-check
+      ---
+      duration_ms: 20.1652
+      type: 'test'
+      ...
+    # Subtest: a key-fact change re-checks all three languages; publishing supersedes the old version and clears the banner
+    ok 4 - a key-fact change re-checks all three languages; publishing supersedes the old version and clears the banner
+      ---
+      duration_ms: 28.103
+      type: 'test'
+      ...
+    # Subtest: a wording-only change re-checks just that language; unchanged languages carry forward
+    ok 5 - a wording-only change re-checks just that language; unchanged languages carry forward
+      ---
+      duration_ms: 23.061
+      type: 'test'
+      ...
+    # Subtest: a superseded version never changes; only the publish function can supersede
+    ok 6 - a superseded version never changes; only the publish function can supersede
+      ---
+      duration_ms: 18.7852
+      type: 'test'
+      ...
+    # Subtest: an abandoned correction clears the banner, cannot be changed or published, and allows a new correction
+    ok 7 - an abandoned correction clears the banner, cannot be changed or published, and allows a new correction
+      ---
+      duration_ms: 16.3039
+      type: 'test'
+      ...
+    1..7
+ok 19 - corrections and later versions (V6/V7, migration 0007)
+  ---
+  duration_ms: 150.8008
+  type: 'suite'
+  ...
+1..19
+# tests 67
+# suites 19
+# pass 67
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3953.9088
+tests exit=0

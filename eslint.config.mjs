@@ -13,6 +13,9 @@ export default tseslint.config(
       "**/ios/**",
       "checks/**",
       "docs/**",
+      // tools/pfi-core is an independent tool with its own verification regime,
+      // not an npm workspace; excluded from the app lint by founder decision (2 Dec 2026).
+      "tools/**",
       "graphify-out/**"
     ]
   },

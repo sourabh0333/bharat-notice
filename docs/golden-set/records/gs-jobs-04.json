@@ -1,0 +1,141 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-jobs-04",
+  "kind": "cancellation",
+  "category": "jobs_recruitment",
+  "title": "Notice cancelling the pending AYUSH recruitment (Memo No. 5863 of 03/12/2025), Bankura",
+  "issuing_body": {
+    "as_printed": "Office of the Chief Medical Officer of Health, Bankura",
+    "list_match": "Chief Medical Officer of Health, Bankura",
+    "jurisdiction": "west_bengal",
+    "note": "District office, added by migration 0008; district Bankura, parent Health and Family Welfare Department."
+  },
+  "source": {
+    "page_url": "https://bankura.gov.in/bn/notice_category/%e0%a6%a8%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a7%8b%e0%a6%97/",
+    "file_url": "https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/11/17949134975143.pdf",
+    "retrieved_at": "2026-12-02",
+    "sha256": "bbc5582102c6849604de1b345c2fd8f13addc9ad84a7a3ad703a0a6bae4a8a6d",
+    "size_bytes": 163872,
+    "page_count": 1,
+    "media_type": "application/pdf",
+    "text_layer": "scanned",
+    "languages": [
+      "en"
+    ],
+    "note": "The district site's Bengali listing gives a Bengali title; the document itself is in English"
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "Chief Medical Officer of Health, Bankura",
+      "as_printed": "The Chief Medical Officer of Health, Bankura",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/11/17949134975143.pdf"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "verified",
+      "value": "961",
+      "as_printed": "Memo No: 961 (handwritten)",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-11-06",
+      "as_printed": "Date: 06/11/26 (handwritten)",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "not_applicable",
+      "note": "A cancellation; no application"
+    },
+    "application_end_date": {
+      "status": "not_applicable",
+      "note": "A cancellation; no application"
+    },
+    "eligibility": {
+      "status": "not_applicable",
+      "note": "A cancellation"
+    },
+    "age_criteria": {
+      "status": "not_applicable",
+      "note": "A cancellation"
+    },
+    "qualification": {
+      "status": "not_applicable",
+      "note": "A cancellation"
+    },
+    "fees": {
+      "status": "not_applicable",
+      "note": "A cancellation"
+    },
+    "benefits": {
+      "status": "not_applicable",
+      "note": "A cancellation"
+    },
+    "how_to_apply": {
+      "status": "not_applicable",
+      "note": "A cancellation"
+    },
+    "later_key_dates": {
+      "status": "not_applicable",
+      "note": "A cancellation"
+    },
+    "where_applies": {
+      "status": "verified",
+      "value": [
+        "bankura"
+      ]
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "cancels Recruitment Notice Memo No. 5863 dated 03/12/2025",
+      "as_printed": "Recruitment Notice - Memo No. 5863, dated - 03/12/2025",
+      "page": 1,
+      "note": "The cancelled notice is confirmed on bankura.gov.in past notices (Memo 5863 dated 03.12.2025, open 09-21/12/2025). The listing title adds \"under National AYUSH Mission\"."
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Names no private individuals; the copy list names offices by designation only"
+    }
+  },
+  "expected": {
+    "publishable": false,
+    "blocking_fields": [],
+    "reason": "Not a new notice: on Bharat Notice it would mark the original notice (Memo 5863) \"withdrawn by the authority\". The original is not in the set"
+  },
+  "edge_cases": [
+    "cancellation of an earlier recruitment",
+    "handwritten memo number and date",
+    "Bengali listing, English document",
+    "district office as issuer"
+  ],
+  "related": [],
+  "language_notes": "The withdrawn state uses the fixed phrase state.withdrawn with the authority and date",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Memo number and date, and the cancelled memo, confirmed on the official English and Bengali listings.",
+    "sources": [
+      {
+        "url": "https://bankura.gov.in/notice_category/recruitment/",
+        "kind": "official"
+      },
+      {
+        "url": "https://bankura.gov.in/past-notices/recruitment/page/4/",
+        "kind": "official"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+added 59, removed 0, version-changed 0
++ @emnapi/core@2.0.0-beta.2 optional dev
++ @emnapi/runtime@2.0.0-beta.2 optional dev
++ @emnapi/wasi-threads@2.2.0 optional dev
++ @hono/node-server@2.1.11 
++ @napi-rs/wasm-runtime@1.2.6 optional dev
++ @oxc-project/types@0.156.0 dev
++ @remix-run/route-pattern@0.22.1 
++ @rolldown/binding-android-arm-eabi@1.2.19 optional dev
++ @rolldown/binding-android-arm64@1.2.19 optional dev
++ @rolldown/binding-darwin-arm64@1.2.19 optional dev
++ @rolldown/binding-darwin-x64@1.2.19 optional dev
++ @rolldown/binding-freebsd-x64@1.2.19 optional dev
++ @rolldown/binding-linux-arm-gnueabihf@1.2.19 optional dev
++ @rolldown/binding-linux-arm64-gnu@1.2.19 optional dev
++ @rolldown/binding-linux-arm64-musl@1.2.19 optional dev
++ @rolldown/binding-linux-ppc64-gnu@1.2.19 optional dev
++ @rolldown/binding-linux-s390x-gnu@1.2.19 optional dev
++ @rolldown/binding-linux-x64-gnu@1.2.19 optional dev
++ @rolldown/binding-linux-x64-musl@1.2.19 optional dev
++ @rolldown/binding-openharmony-arm64@1.2.19 optional dev
++ @rolldown/binding-wasm32-wasi@1.2.19 optional dev
++ @rolldown/binding-win32-arm64-msvc@1.2.19 optional dev
++ @rolldown/binding-win32-x64-msvc@1.2.19 optional dev
++ @rolldown/pluginutils@1.1.1 dev
++ @tanstack/query-core@5.108.2 
++ @tanstack/react-query@5.108.2 
++ @tybys/wasm-util@0.10.5 optional dev
++ @types/react@19.3.0 
++ @types/react-dom@19.3.0 
++ @vitejs/plugin-react@6.3.0 dev
++ cookie-es@3.1.1 
++ csstype@3.2.4 
++ detect-libc@2.1.2 dev
++ fsevents@2.3.3 HAS INSTALL SCRIPT optional dev
++ hono@4.13.19 
++ lightningcss@1.33.0 dev
++ lightningcss-android-arm64@1.33.0 optional dev
++ lightningcss-darwin-arm64@1.33.0 optional dev
++ lightningcss-darwin-x64@1.33.0 optional dev
++ lightningcss-freebsd-x64@1.33.0 optional dev
++ lightningcss-linux-arm-gnueabihf@1.33.0 optional dev
++ lightningcss-linux-arm64-gnu@1.33.0 optional dev
++ lightningcss-linux-arm64-musl@1.33.0 optional dev
++ lightningcss-linux-x64-gnu@1.33.0 optional dev
++ lightningcss-linux-x64-musl@1.33.0 optional dev
++ lightningcss-win32-arm64-msvc@1.33.0 optional dev
++ lightningcss-win32-x64-msvc@1.33.0 optional dev
++ nanoid@3.3.20 dev
++ picocolors@1.1.1 dev
++ postcss@8.5.33 dev
++ react@19.3.1 
++ react-dom@19.3.1 
++ react-router@8.5.2 
++ rolldown@1.2.19 dev
++ scheduler@0.28.0 
++ source-map-js@1.2.4 dev
++ tslib@2.9.1 optional dev
++ vite@8.3.8 dev
++ zod@4.6.7 
+apps/api deps: {'@hono/node-server': '2.1.11', 'drizzle-orm': '0.45.4', 'hono': '4.13.19', 'pg': '8.23.1', 'zod': '4.6.7'} dev: {'@types/pg': '8.23.1'}
+apps/admin deps: {'@tanstack/react-query': '5.108.2', 'react': '19.3.1', 'react-dom': '19.3.1', 'react-router': '8.5.2'} dev: {'@types/react': '19.3.0', '@types/react-dom': '19.3.0', '@vitejs/plugin-react': '6.3.0', 'vite': '8.3.8'}
+packages/shared deps: {'zod': '4.6.7'} dev: None
+added entries not on disk (optional for other platforms): 32

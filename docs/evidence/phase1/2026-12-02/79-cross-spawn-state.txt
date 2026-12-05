@@ -1,0 +1,12 @@
+== installed files: node_modules/cross-spawn/package.json
+  "version": "7.0.6",
+== npm hidden lockfile node_modules/.package-lock.json
+    "node_modules/cross-spawn": {
+      "version": "7.1.2",
+== package-lock.json
+    "node_modules/cross-spawn": {
+      "version": "7.1.2",
+== timestamps
+-rw-r--r-- 1 soura 197614 58576 2026-12-02 12:41:43.643248500 +0530 node_modules/.package-lock.json
+-rw-r--r-- 1 soura 197614  1655 2026-11-24 17:48:43.121114600 +0530 node_modules/cross-spawn/package.json
+-rw-r--r-- 1 soura 197614 58974 2026-12-02 12:41:43.625148600 +0530 package-lock.json

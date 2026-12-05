@@ -1,0 +1,23 @@
+== A. roles (login, super, createdb, createrole, replication, bypassrls, conn limit, verifier prefix)
+api|t|f|f|f|f|f|-1|SCRAM-SHA-256$
+backup|t|f|f|f|f|f|2|SCRAM-SHA-256$
+migrator|t|f|f|f|f|f|-1|SCRAM-SHA-256$
+postgres|t|t|t|t|t|t|-1|SCRAM-SHA-256$
+== B. role memberships of the service roles (expect none)
+== C. per-role settings
+bharat_notice|api|{search_path=app}
+(all)|backup|{default_transaction_read_only=on}
+bharat_notice|backup|{search_path=app}
+bharat_notice|migrator|{search_path=app}
+== D. database owner and privileges
+bharat_notice|migrator|{migrator=CTc/migrator,api=c/migrator,backup=c/migrator}
+== E. schemas, owners and privileges in bharat_notice
+app|migrator|
+public|postgres|{postgres=UC/postgres}
+== F. sign-in as each role to bharat_notice
+migrator|app|off|f|t
+api|app|off|f|f
+backup|app|on|f|f
+== G. sign-in to the postgres maintenance database as api (expect refusal: no CONNECT)
+1
+verify exit=0

@@ -1,0 +1,16 @@
+== apps/api/db/migrations/0008_issuing_offices.sql
+exit=0
+== applied
+0001_core_schema
+0002_guards
+0003_functions
+0004_privileges
+0005_launch_categories
+0006_reference_lists
+0007_corrections
+0008_issuing_offices
+== bodies
+central|8
+west_bengal|27
+Project Officer-cum-District Welfare Officer, Backward Classes Welfare and Tribal Development, Bankura|bankura|Backward Classes Welfare Department
+Chief Medical Officer of Health, Bankura|bankura|Health and Family Welfare Department

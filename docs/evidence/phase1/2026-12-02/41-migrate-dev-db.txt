@@ -1,0 +1,15 @@
+== apps/api/db/migrations/0001_core_schema.sql
+exit=0
+== apps/api/db/migrations/0002_guards.sql
+exit=0
+== apps/api/db/migrations/0003_functions.sql
+exit=0
+== apps/api/db/migrations/0004_privileges.sql
+exit=0
+== applied
+0001_core_schema|2026-12-02 11:58:37.043588+05:30
+0002_guards|2026-12-02 11:58:37.582727+05:30
+0003_functions|2026-12-02 11:58:37.743986+05:30
+0004_privileges|2026-12-02 11:58:37.892316+05:30
+== tables
+19

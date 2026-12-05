@@ -1,0 +1,2259 @@
+{
+  "manifestVersion": 1,
+  "task": "D6-C1 real-SQLite fixtures (invented data only)",
+  "generatedAt": "2026-11-30T05:57:19.666Z",
+  "generator": {
+    "file": "controls/generate-d6c.ts",
+    "sha256": "5fd2340bd5e42b581ddecb17bf0d0ba35d6845c740888674652595425bb434c5"
+  },
+  "environment": {
+    "node": "v22.23.5",
+    "sqliteFromProcessVersions": "3.54.1",
+    "sqliteFromSql": "3.54.1",
+    "platform": "win32",
+    "arch": "x64",
+    "endianness": "LE"
+  },
+  "existingEvidence": {
+    "note": "SHA-256 of every file in controls/fixtures/ (D6-A) and controls/oracles/ (D6-B), read with fs only, before the run and after the fixtures were written",
+    "before": {
+      "controls/fixtures/manifest.json": "41af5440350511447b6f99c9089b02eff8aa34c9563e7df3843f9655cdbfffaf",
+      "controls/fixtures/no-wal-4096.main.bin": "d5043437f9ed602008c01d4b310847182951c582ea04d60b16380524e926baa4",
+      "controls/fixtures/no-wal-65536.main.bin": "2f2b4dc8b30514f7ea1b1ae92781665a284d5fd96d2866392e4e4784cbb88313",
+      "controls/fixtures/wal-65536-d1.main.bin": "a0ca41e39fedc07fc5330587ffcb207b0752a8f592fef8ec8c49e8f5870aaeb4",
+      "controls/fixtures/wal-65536-d1.wal.bin": "3d3303a3404240e72d65e1137613372499492b219129c6f3d25ac58b4ed9c43a",
+      "controls/fixtures/wal-after-passive-checkpoint.checkpointed.bin": "7b5e6f63d784d2245d91a26ee69875289e4101898bee17716cf6774e891237c2",
+      "controls/fixtures/wal-after-passive-checkpoint.main.bin": "7b5e6f63d784d2245d91a26ee69875289e4101898bee17716cf6774e891237c2",
+      "controls/fixtures/wal-after-passive-checkpoint.wal.bin": "b0c9a086c122a57ed3ba9c5edac0e649364148926ef736dc0c6b87c58e12bb46",
+      "controls/fixtures/wal-after-reset.checkpointed.bin": "aa6d7c135b461835b4a00b0f62f26b46436fba90dd93b08d06fd34037cd1a43e",
+      "controls/fixtures/wal-after-reset.main.bin": "6cde0ebd413553c7d2a987dc3073f4e6b8480654795c2020f12ba6dbb6627e7e",
+      "controls/fixtures/wal-after-reset.wal.bin": "584c279ff24af456d1077ffbce29f6450fba24d4edef29b7d5311648e51fede3",
+      "controls/fixtures/wal-committed-1024.checkpointed.bin": "7a542a69bce5cbdcab44a932fc2e81bd870608e1dc8e0c853c12d89382dbb97c",
+      "controls/fixtures/wal-committed-1024.main.bin": "bde89bb84138f920cf69e5422b017d45aacce8fa50699017c36738f5bed5a862",
+      "controls/fixtures/wal-committed-1024.wal.bin": "ebdd80cb378f9c4824ce485812f8b712fda8058dfb1712c7e081bbf6d0c58cfe",
+      "controls/fixtures/wal-committed-4096.checkpointed.bin": "6cde0ebd413553c7d2a987dc3073f4e6b8480654795c2020f12ba6dbb6627e7e",
+      "controls/fixtures/wal-committed-4096.main.bin": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362",
+      "controls/fixtures/wal-committed-4096.wal.bin": "59f1a90ed495724451fc7ee88d8c4eed6543e9fcb95e16cea9dcaf77dfa43b34",
+      "controls/fixtures/wal-empty-after-truncate.main.bin": "b2b2a22bc8778da8b392a06d9d544cb8b90783acf4a9c9ea49a770204c4be35a",
+      "controls/fixtures/wal-empty-after-truncate.wal.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "controls/fixtures/wal-repeated-versions.checkpointed.bin": "ebea0b07fb7defe3129d4765a855fdf069536435f522307aef2b95d1ce9714a4",
+      "controls/fixtures/wal-repeated-versions.main.bin": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362",
+      "controls/fixtures/wal-repeated-versions.wal.bin": "777d9cff07647a46023b80bc75b5c36497533453b0853de1638c7b5b2d6b0fd5",
+      "controls/fixtures/wal-uncommitted-tail.checkpointed.bin": "b2b2a22bc8778da8b392a06d9d544cb8b90783acf4a9c9ea49a770204c4be35a",
+      "controls/fixtures/wal-uncommitted-tail.main.bin": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362",
+      "controls/fixtures/wal-uncommitted-tail.wal.bin": "106fa95d3709695427022dd32efb69f6a96d8778dbee6b867d297586ac1a6e58",
+      "controls/oracles/oracle-btree.json": "dcf80354e2c57eaf3107982ff0a6e3b5bf4516c542b2eb98aeb2af8bb72acca3"
+    },
+    "after": {
+      "controls/fixtures/manifest.json": "41af5440350511447b6f99c9089b02eff8aa34c9563e7df3843f9655cdbfffaf",
+      "controls/fixtures/no-wal-4096.main.bin": "d5043437f9ed602008c01d4b310847182951c582ea04d60b16380524e926baa4",
+      "controls/fixtures/no-wal-65536.main.bin": "2f2b4dc8b30514f7ea1b1ae92781665a284d5fd96d2866392e4e4784cbb88313",
+      "controls/fixtures/wal-65536-d1.main.bin": "a0ca41e39fedc07fc5330587ffcb207b0752a8f592fef8ec8c49e8f5870aaeb4",
+      "controls/fixtures/wal-65536-d1.wal.bin": "3d3303a3404240e72d65e1137613372499492b219129c6f3d25ac58b4ed9c43a",
+      "controls/fixtures/wal-after-passive-checkpoint.checkpointed.bin": "7b5e6f63d784d2245d91a26ee69875289e4101898bee17716cf6774e891237c2",
+      "controls/fixtures/wal-after-passive-checkpoint.main.bin": "7b5e6f63d784d2245d91a26ee69875289e4101898bee17716cf6774e891237c2",
+      "controls/fixtures/wal-after-passive-checkpoint.wal.bin": "b0c9a086c122a57ed3ba9c5edac0e649364148926ef736dc0c6b87c58e12bb46",
+      "controls/fixtures/wal-after-reset.checkpointed.bin": "aa6d7c135b461835b4a00b0f62f26b46436fba90dd93b08d06fd34037cd1a43e",
+      "controls/fixtures/wal-after-reset.main.bin": "6cde0ebd413553c7d2a987dc3073f4e6b8480654795c2020f12ba6dbb6627e7e",
+      "controls/fixtures/wal-after-reset.wal.bin": "584c279ff24af456d1077ffbce29f6450fba24d4edef29b7d5311648e51fede3",
+      "controls/fixtures/wal-committed-1024.checkpointed.bin": "7a542a69bce5cbdcab44a932fc2e81bd870608e1dc8e0c853c12d89382dbb97c",
+      "controls/fixtures/wal-committed-1024.main.bin": "bde89bb84138f920cf69e5422b017d45aacce8fa50699017c36738f5bed5a862",
+      "controls/fixtures/wal-committed-1024.wal.bin": "ebdd80cb378f9c4824ce485812f8b712fda8058dfb1712c7e081bbf6d0c58cfe",
+      "controls/fixtures/wal-committed-4096.checkpointed.bin": "6cde0ebd413553c7d2a987dc3073f4e6b8480654795c2020f12ba6dbb6627e7e",
+      "controls/fixtures/wal-committed-4096.main.bin": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362",
+      "controls/fixtures/wal-committed-4096.wal.bin": "59f1a90ed495724451fc7ee88d8c4eed6543e9fcb95e16cea9dcaf77dfa43b34",
+      "controls/fixtures/wal-empty-after-truncate.main.bin": "b2b2a22bc8778da8b392a06d9d544cb8b90783acf4a9c9ea49a770204c4be35a",
+      "controls/fixtures/wal-empty-after-truncate.wal.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "controls/fixtures/wal-repeated-versions.checkpointed.bin": "ebea0b07fb7defe3129d4765a855fdf069536435f522307aef2b95d1ce9714a4",
+      "controls/fixtures/wal-repeated-versions.main.bin": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362",
+      "controls/fixtures/wal-repeated-versions.wal.bin": "777d9cff07647a46023b80bc75b5c36497533453b0853de1638c7b5b2d6b0fd5",
+      "controls/fixtures/wal-uncommitted-tail.checkpointed.bin": "b2b2a22bc8778da8b392a06d9d544cb8b90783acf4a9c9ea49a770204c4be35a",
+      "controls/fixtures/wal-uncommitted-tail.main.bin": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362",
+      "controls/fixtures/wal-uncommitted-tail.wal.bin": "106fa95d3709695427022dd32efb69f6a96d8778dbee6b867d297586ac1a6e58",
+      "controls/oracles/oracle-btree.json": "dcf80354e2c57eaf3107982ff0a6e3b5bf4516c542b2eb98aeb2af8bb72acca3"
+    },
+    "unchanged": true
+  },
+  "notes": [
+    "Every .bin file is unchanged SQLite output captured by controls/generate-d6c.ts while the connection was open, before any checkpoint (provenance: sqlite-generated).",
+    "sqliteEvidence and conditions are SQLite's answers on the same connection after capture (for d6c-overflow-wal-uncommitted, after ROLLBACK).",
+    "generatorFacts are inputs and values computed by the generator, not SQLite answers."
+  ],
+  "fixtures": [
+    {
+      "name": "d6c-overflow-1024-wal",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 1024-byte pages: rows at the section 1.8 local-size boundaries, a long chain, a blob entirely in overflow and a crossing blob; two committed transactions; captured with no checkpoint",
+      "scenarios": [
+        "overflow",
+        "local-size boundaries",
+        "overflow in WAL frames",
+        "blob location classes"
+      ],
+      "pageSize": 1024,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "d6c-overflow-1024-wal.main.bin",
+          "bytes": 1024,
+          "sha256": "bde89bb84138f920cf69e5422b017d45aacce8fa50699017c36738f5bed5a862"
+        },
+        "wal": {
+          "file": "d6c-overflow-1024-wal.wal.bin",
+          "bytes": 73392,
+          "sha256": "adf8237489b2237b1c47d3c885cbec73628cc0df10e7aaedab54ed3b34449924"
+        }
+      },
+      "sqliteEvidence": {
+        "pageSize": 1024,
+        "pageCount": 66,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "wal",
+        "integrityCheck": [
+          "ok"
+        ],
+        "tables": {
+          "control_rows": {
+            "rootPage": 2,
+            "rootPageType": "internal",
+            "depth": 2,
+            "btreePages": 5,
+            "interiorPages": 1,
+            "overflowPages": 60,
+            "rowCount": 10,
+            "minRowid": "1",
+            "maxRowid": "10"
+          }
+        },
+        "schema": {
+          "rootPageType": "leaf",
+          "rootName": "sqlite_schema",
+          "overflowPages": 0,
+          "rowCount": 1
+        },
+        "walBytesAtCapture": 73392
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 1024",
+          "passed": true,
+          "evidence": 1024
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is wal",
+          "passed": true,
+          "evidence": "wal"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "overflow-present",
+          "description": "dbstat lists overflow pages for control_rows",
+          "passed": true,
+          "evidence": 60
+        },
+        {
+          "id": "row-count",
+          "description": "SQLite's row count equals the rows inserted and not deleted",
+          "passed": true,
+          "evidence": 10
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "table": "control_rows (id INTEGER PRIMARY KEY, label TEXT NOT NULL, body BLOB NOT NULL); labels are ASCII, so text bytes = characters",
+        "transactions": [
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        ],
+        "deletedIds": [],
+        "revision6ExpectedOverflowPagesForRemainingRows": 60,
+        "rows": [
+          {
+            "id": "1",
+            "purpose": "P = X: entirely local",
+            "labelBytes": 20,
+            "bodyBytes": 964,
+            "insertedBodySha256": "30eafef25d4ea06a1ad10bb9fdcb86b31942959ab54d2b35c428833d0ef92386",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 989,
+              "local": 989,
+              "overflowPages": 0,
+              "blobOffset": 25,
+              "blobLength": 964,
+              "location": "entirely local"
+            }
+          },
+          {
+            "id": "2",
+            "purpose": "P = X + 1: first overflow",
+            "labelBytes": 20,
+            "bodyBytes": 965,
+            "insertedBodySha256": "93e2c47440561f1ef4bcd92ca973999e51b870e8dba0c0f2f8edb9ab0c6daba9",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 990,
+              "local": 103,
+              "overflowPages": 1,
+              "blobOffset": 25,
+              "blobLength": 965,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "3",
+            "purpose": "K = M: one full overflow page",
+            "labelBytes": 20,
+            "bodyBytes": 1098,
+            "insertedBodySha256": "493fd0656acbab58e12458643b542620fb7ba4e8d906090bf92d5f79c7172542",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 1123,
+              "local": 103,
+              "overflowPages": 1,
+              "blobOffset": 25,
+              "blobLength": 1098,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "4",
+            "purpose": "K = M + 1 <= X",
+            "labelBytes": 20,
+            "bodyBytes": 1099,
+            "insertedBodySha256": "81a5efd40452181841bb2d44698b75491a9024e57afdd4c7d8b81efca39c36dd",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 1124,
+              "local": 104,
+              "overflowPages": 1,
+              "blobOffset": 25,
+              "blobLength": 1099,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "5",
+            "purpose": "K = X",
+            "labelBytes": 20,
+            "bodyBytes": 1984,
+            "insertedBodySha256": "8ce580f8b6c9e3fae0b1a88dfc231982ee8f8bd51d3c2a97ec9365ec23e580f7",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 2009,
+              "local": 989,
+              "overflowPages": 1,
+              "blobOffset": 25,
+              "blobLength": 1984,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "6",
+            "purpose": "K = X + 1: local falls back to M",
+            "labelBytes": 20,
+            "bodyBytes": 1985,
+            "insertedBodySha256": "68970efb718469fec17e72d3586c693f4647f9ca63220393530fb4c489e223a6",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 2010,
+              "local": 103,
+              "overflowPages": 2,
+              "blobOffset": 25,
+              "blobLength": 1985,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "7",
+            "purpose": "long chain",
+            "labelBytes": 20,
+            "bodyBytes": 49974,
+            "insertedBodySha256": "eb8b80b8d4d7e86b7646b7d49c122e823066ebe74d788c44f740eb7f408979a5",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 50000,
+              "local": 103,
+              "overflowPages": 49,
+              "blobOffset": 26,
+              "blobLength": 49974,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "8",
+            "purpose": "blob entirely in overflow",
+            "labelBytes": 2500,
+            "bodyBytes": 64,
+            "insertedBodySha256": "bb7d30cc3725cb327f99f56256cf4fe8e7d69155cbad113369e58ffe5dcddc85",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 2570,
+              "local": 530,
+              "overflowPages": 2,
+              "blobOffset": 2506,
+              "blobLength": 64,
+              "location": "entirely in overflow"
+            }
+          },
+          {
+            "id": "9",
+            "purpose": "blob crosses the local/overflow boundary",
+            "labelBytes": 50,
+            "bodyBytes": 3000,
+            "insertedBodySha256": "de982c72645cd8ee09e87787b37ce344f2c95f07680e07ab3860d2e22da1b227",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 3055,
+              "local": 103,
+              "overflowPages": 3,
+              "blobOffset": 55,
+              "blobLength": 3000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "10",
+            "purpose": "small local row",
+            "labelBytes": 20,
+            "bodyBytes": 100,
+            "insertedBodySha256": "a55f5e6f5ec043d98c719a9bd8048f955866ddb1024a51a813a279ee5c64ae89",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 125,
+              "local": 125,
+              "overflowPages": 0,
+              "blobOffset": 25,
+              "blobLength": 100,
+              "location": "entirely local"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d6c-overflow-4096-nowal",
+      "provenance": "sqlite-generated",
+      "description": "Rollback-journal (DELETE) mode, 4096-byte pages: rows at the section 1.8 local-size boundaries, a long chain, a blob entirely in overflow and a crossing blob; no WAL",
+      "scenarios": [
+        "overflow",
+        "local-size boundaries",
+        "overflow in the main file",
+        "blob location classes"
+      ],
+      "pageSize": 4096,
+      "journalMode": "delete",
+      "files": {
+        "main": {
+          "file": "d6c-overflow-4096-nowal.main.bin",
+          "bytes": 159744,
+          "sha256": "5c4858a51ba4998e53603a86a4d0e5e67f25457b66a07d57a4ec634d3905dba2"
+        },
+        "wal": null
+      },
+      "sqliteEvidence": {
+        "pageSize": 4096,
+        "pageCount": 39,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "delete",
+        "integrityCheck": [
+          "ok"
+        ],
+        "tables": {
+          "control_rows": {
+            "rootPage": 2,
+            "rootPageType": "internal",
+            "depth": 2,
+            "btreePages": 6,
+            "interiorPages": 1,
+            "overflowPages": 32,
+            "rowCount": 9,
+            "minRowid": "1",
+            "maxRowid": "9"
+          }
+        },
+        "schema": {
+          "rootPageType": "leaf",
+          "rootName": "sqlite_schema",
+          "overflowPages": 0,
+          "rowCount": 1
+        },
+        "walBytesAtCapture": null
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 4096",
+          "passed": true,
+          "evidence": 4096
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is delete",
+          "passed": true,
+          "evidence": "delete"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "overflow-present",
+          "description": "dbstat lists overflow pages for control_rows",
+          "passed": true,
+          "evidence": 32
+        },
+        {
+          "id": "row-count",
+          "description": "SQLite's row count equals the rows inserted and not deleted",
+          "passed": true,
+          "evidence": 9
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "table": "control_rows (id INTEGER PRIMARY KEY, label TEXT NOT NULL, body BLOB NOT NULL); labels are ASCII, so text bytes = characters",
+        "transactions": [
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        ],
+        "deletedIds": [],
+        "revision6ExpectedOverflowPagesForRemainingRows": 32,
+        "rows": [
+          {
+            "id": "1",
+            "purpose": "P = X: entirely local",
+            "labelBytes": 20,
+            "bodyBytes": 4036,
+            "insertedBodySha256": "80421c6ee7c53eef55b3768a4b7e58f693eec2c8dd626614d86ade213f5a9966",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 4096,
+              "x": 4061,
+              "m": 489,
+              "payloadSize": 4061,
+              "local": 4061,
+              "overflowPages": 0,
+              "blobOffset": 25,
+              "blobLength": 4036,
+              "location": "entirely local"
+            }
+          },
+          {
+            "id": "2",
+            "purpose": "P = X + 1: first overflow",
+            "labelBytes": 20,
+            "bodyBytes": 4037,
+            "insertedBodySha256": "2997ef74cd6a4bf3322e23e3fb6fb31a972252a763a32367a421ee50a06f88cd",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 4096,
+              "x": 4061,
+              "m": 489,
+              "payloadSize": 4062,
+              "local": 489,
+              "overflowPages": 1,
+              "blobOffset": 25,
+              "blobLength": 4037,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "3",
+            "purpose": "K = M: one full overflow page",
+            "labelBytes": 20,
+            "bodyBytes": 4556,
+            "insertedBodySha256": "45618a99d087095a7ab8dec8f41a12e4c53915fee02f649e07f15e245cb28ad6",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 4096,
+              "x": 4061,
+              "m": 489,
+              "payloadSize": 4581,
+              "local": 489,
+              "overflowPages": 1,
+              "blobOffset": 25,
+              "blobLength": 4556,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "4",
+            "purpose": "K = X",
+            "labelBytes": 20,
+            "bodyBytes": 8128,
+            "insertedBodySha256": "28b1a0bcd3aac96619c0a16d41e4260042e978b16374702c4783c955832c1dd1",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 4096,
+              "x": 4061,
+              "m": 489,
+              "payloadSize": 8153,
+              "local": 4061,
+              "overflowPages": 1,
+              "blobOffset": 25,
+              "blobLength": 8128,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "5",
+            "purpose": "K = X + 1: local falls back to M",
+            "labelBytes": 20,
+            "bodyBytes": 8129,
+            "insertedBodySha256": "7a1d090680d48e70948098a5809512b86a444bccea6d35cb835c715ee557e0e8",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 4096,
+              "x": 4061,
+              "m": 489,
+              "payloadSize": 8154,
+              "local": 489,
+              "overflowPages": 2,
+              "blobOffset": 25,
+              "blobLength": 8129,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "6",
+            "purpose": "long chain",
+            "labelBytes": 20,
+            "bodyBytes": 99974,
+            "insertedBodySha256": "1766520e68ec5a452ff6fea95587646e1d654bda963600aa511b6ace5b436fa5",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 4096,
+              "x": 4061,
+              "m": 489,
+              "payloadSize": 100000,
+              "local": 1792,
+              "overflowPages": 24,
+              "blobOffset": 26,
+              "blobLength": 99974,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "7",
+            "purpose": "blob entirely in overflow",
+            "labelBytes": 6000,
+            "bodyBytes": 64,
+            "insertedBodySha256": "00c9a8932e33226d3f977fef61fc050acd98aac23ec4b80b194c9cb70cf958b1",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 4096,
+              "x": 4061,
+              "m": 489,
+              "payloadSize": 6070,
+              "local": 1978,
+              "overflowPages": 1,
+              "blobOffset": 6006,
+              "blobLength": 64,
+              "location": "entirely in overflow"
+            }
+          },
+          {
+            "id": "8",
+            "purpose": "blob crosses the local/overflow boundary",
+            "labelBytes": 50,
+            "bodyBytes": 9000,
+            "insertedBodySha256": "bd786cd51aa1da0ed65f477b594a01c5845ea03556b785c40af06eaaef4680f0",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 4096,
+              "x": 4061,
+              "m": 489,
+              "payloadSize": 9056,
+              "local": 872,
+              "overflowPages": 2,
+              "blobOffset": 56,
+              "blobLength": 9000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "9",
+            "purpose": "small local row",
+            "labelBytes": 20,
+            "bodyBytes": 100,
+            "insertedBodySha256": "f57b1f601eea9654bc792a91d19cd1d8e3bec1bf508c94f25f6b6c10976ce0e6",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 4096,
+              "x": 4061,
+              "m": 489,
+              "payloadSize": 125,
+              "local": 125,
+              "overflowPages": 0,
+              "blobOffset": 25,
+              "blobLength": 100,
+              "location": "entirely local"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d6c-overflow-512-freelist-nowal",
+      "provenance": "sqlite-generated",
+      "description": "Rollback-journal (DELETE) mode, 512-byte pages: six 20,000-byte blobs (long chains), then rows 2 and 5 deleted so that free pages remain (auto_vacuum NONE); no WAL",
+      "scenarios": [
+        "overflow",
+        "long chains",
+        "freelist pages"
+      ],
+      "pageSize": 512,
+      "journalMode": "delete",
+      "files": {
+        "main": {
+          "file": "d6c-overflow-512-freelist-nowal.main.bin",
+          "bytes": 122880,
+          "sha256": "67d0b8bd3682c52cde317911a6576207253d677b4d8c42ba33d616f673dd6140"
+        },
+        "wal": null
+      },
+      "sqliteEvidence": {
+        "pageSize": 512,
+        "pageCount": 240,
+        "freelistCount": 78,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "delete",
+        "integrityCheck": [
+          "ok"
+        ],
+        "tables": {
+          "control_rows": {
+            "rootPage": 2,
+            "rootPageType": "internal",
+            "depth": 2,
+            "btreePages": 5,
+            "interiorPages": 1,
+            "overflowPages": 156,
+            "rowCount": 6,
+            "minRowid": "1",
+            "maxRowid": "8"
+          }
+        },
+        "schema": {
+          "rootPageType": "leaf",
+          "rootName": "sqlite_schema",
+          "overflowPages": 0,
+          "rowCount": 1
+        },
+        "walBytesAtCapture": null
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 512",
+          "passed": true,
+          "evidence": 512
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is delete",
+          "passed": true,
+          "evidence": "delete"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "overflow-present",
+          "description": "dbstat lists overflow pages for control_rows",
+          "passed": true,
+          "evidence": 156
+        },
+        {
+          "id": "row-count",
+          "description": "SQLite's row count equals the rows inserted and not deleted",
+          "passed": true,
+          "evidence": 6
+        },
+        {
+          "id": "freelist-present",
+          "description": "PRAGMA freelist_count is above 0 after the deletes",
+          "passed": true,
+          "evidence": 78
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "table": "control_rows (id INTEGER PRIMARY KEY, label TEXT NOT NULL, body BLOB NOT NULL); labels are ASCII, so text bytes = characters",
+        "transactions": [
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        ],
+        "deletedIds": [
+          "2",
+          "5"
+        ],
+        "revision6ExpectedOverflowPagesForRemainingRows": 156,
+        "rows": [
+          {
+            "id": "1",
+            "purpose": "long chain",
+            "labelBytes": 20,
+            "bodyBytes": 20000,
+            "insertedBodySha256": "29208b0f03c83f6aa9b28a5fc6ebcee81312d87418dc67c2877db20a07260db1",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 512,
+              "x": 477,
+              "m": 39,
+              "payloadSize": 20026,
+              "local": 214,
+              "overflowPages": 39,
+              "blobOffset": 26,
+              "blobLength": 20000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "2",
+            "purpose": "long chain, deleted",
+            "labelBytes": 20,
+            "bodyBytes": 20000,
+            "insertedBodySha256": "ebfe260313fae47996f60db6635c678c4dc59a9a8529fe8990b01bcde2d73ff3",
+            "deleted": true,
+            "revision6Expectation": {
+              "usableSize": 512,
+              "x": 477,
+              "m": 39,
+              "payloadSize": 20026,
+              "local": 214,
+              "overflowPages": 39,
+              "blobOffset": 26,
+              "blobLength": 20000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "3",
+            "purpose": "long chain",
+            "labelBytes": 20,
+            "bodyBytes": 20000,
+            "insertedBodySha256": "ac25593ef87950dfb5f5444d361659682d1bca223c402e3b7df78cd82dbe09c9",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 512,
+              "x": 477,
+              "m": 39,
+              "payloadSize": 20026,
+              "local": 214,
+              "overflowPages": 39,
+              "blobOffset": 26,
+              "blobLength": 20000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "4",
+            "purpose": "long chain",
+            "labelBytes": 20,
+            "bodyBytes": 20000,
+            "insertedBodySha256": "d1f01488db8b7d4a49b454e051fbcce91b9110c45cec150d61aae99b2dd6b3f4",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 512,
+              "x": 477,
+              "m": 39,
+              "payloadSize": 20026,
+              "local": 214,
+              "overflowPages": 39,
+              "blobOffset": 26,
+              "blobLength": 20000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "5",
+            "purpose": "long chain, deleted",
+            "labelBytes": 20,
+            "bodyBytes": 20000,
+            "insertedBodySha256": "0368f05c27dd68d501055caaf4f60b6a5832b71d84b22ae183a33a2d49a27cea",
+            "deleted": true,
+            "revision6Expectation": {
+              "usableSize": 512,
+              "x": 477,
+              "m": 39,
+              "payloadSize": 20026,
+              "local": 214,
+              "overflowPages": 39,
+              "blobOffset": 26,
+              "blobLength": 20000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "6",
+            "purpose": "long chain",
+            "labelBytes": 20,
+            "bodyBytes": 20000,
+            "insertedBodySha256": "8c155d4499123e202602def292b084fb482209f8c9e6c988fd09ec68240ddd6c",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 512,
+              "x": 477,
+              "m": 39,
+              "payloadSize": 20026,
+              "local": 214,
+              "overflowPages": 39,
+              "blobOffset": 26,
+              "blobLength": 20000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "7",
+            "purpose": "small local row",
+            "labelBytes": 20,
+            "bodyBytes": 40,
+            "insertedBodySha256": "4afde181cd592d1fe9250bb684d57dd39b171fbfafe856513d9c5fae79523762",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 512,
+              "x": 477,
+              "m": 39,
+              "payloadSize": 64,
+              "local": 64,
+              "overflowPages": 0,
+              "blobOffset": 24,
+              "blobLength": 40,
+              "location": "entirely local"
+            }
+          },
+          {
+            "id": "8",
+            "purpose": "small local row",
+            "labelBytes": 20,
+            "bodyBytes": 40,
+            "insertedBodySha256": "60b5bf52ba07aec89be4c951407d1e8fb6222cd6034a58e2e67f162933cf4d5d",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 512,
+              "x": 477,
+              "m": 39,
+              "payloadSize": 64,
+              "local": 64,
+              "overflowPages": 0,
+              "blobOffset": 24,
+              "blobLength": 40,
+              "location": "entirely local"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d6c-overflow-65536-nowal",
+      "provenance": "sqlite-generated",
+      "description": "Rollback-journal (DELETE) mode, 65,536-byte pages (no WAL, allowed by D1): rows at the local-size boundary and a multi-page chain",
+      "scenarios": [
+        "overflow",
+        "65,536-byte pages",
+        "local-size boundaries"
+      ],
+      "pageSize": 65536,
+      "journalMode": "delete",
+      "files": {
+        "main": {
+          "file": "d6c-overflow-65536-nowal.main.bin",
+          "bytes": 524288,
+          "sha256": "b64112749654a42a0c9a7eeb4e3237861b388412f4d1cc2d470d12aa906b4eba"
+        },
+        "wal": null
+      },
+      "sqliteEvidence": {
+        "pageSize": 65536,
+        "pageCount": 8,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "delete",
+        "integrityCheck": [
+          "ok"
+        ],
+        "tables": {
+          "control_rows": {
+            "rootPage": 2,
+            "rootPageType": "internal",
+            "depth": 2,
+            "btreePages": 3,
+            "interiorPages": 1,
+            "overflowPages": 4,
+            "rowCount": 4,
+            "minRowid": "1",
+            "maxRowid": "4"
+          }
+        },
+        "schema": {
+          "rootPageType": "leaf",
+          "rootName": "sqlite_schema",
+          "overflowPages": 0,
+          "rowCount": 1
+        },
+        "walBytesAtCapture": null
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 65536",
+          "passed": true,
+          "evidence": 65536
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is delete",
+          "passed": true,
+          "evidence": "delete"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "overflow-present",
+          "description": "dbstat lists overflow pages for control_rows",
+          "passed": true,
+          "evidence": 4
+        },
+        {
+          "id": "row-count",
+          "description": "SQLite's row count equals the rows inserted and not deleted",
+          "passed": true,
+          "evidence": 4
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "table": "control_rows (id INTEGER PRIMARY KEY, label TEXT NOT NULL, body BLOB NOT NULL); labels are ASCII, so text bytes = characters",
+        "transactions": [
+          [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        ],
+        "deletedIds": [],
+        "revision6ExpectedOverflowPagesForRemainingRows": 4,
+        "rows": [
+          {
+            "id": "1",
+            "purpose": "P = X: entirely local",
+            "labelBytes": 20,
+            "bodyBytes": 65475,
+            "insertedBodySha256": "162e4f76751665860e8e70595ceb0fcdfb3a27d2b8882630841b9a909689e0f8",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 65536,
+              "x": 65501,
+              "m": 8199,
+              "payloadSize": 65501,
+              "local": 65501,
+              "overflowPages": 0,
+              "blobOffset": 26,
+              "blobLength": 65475,
+              "location": "entirely local"
+            }
+          },
+          {
+            "id": "2",
+            "purpose": "P = X + 1: first overflow",
+            "labelBytes": 20,
+            "bodyBytes": 65476,
+            "insertedBodySha256": "97a88523c1e5ada99cd47eab22212ec74c62292d1f581e6d760e59921bd56bbb",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 65536,
+              "x": 65501,
+              "m": 8199,
+              "payloadSize": 65502,
+              "local": 8199,
+              "overflowPages": 1,
+              "blobOffset": 26,
+              "blobLength": 65476,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "3",
+            "purpose": "chain at 65,536-byte pages",
+            "labelBytes": 20,
+            "bodyBytes": 199974,
+            "insertedBodySha256": "9d2c809f462810a163c92881cf572d8122e8076a523dde1c331f6847580c3c39",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 65536,
+              "x": 65501,
+              "m": 8199,
+              "payloadSize": 200000,
+              "local": 8199,
+              "overflowPages": 3,
+              "blobOffset": 26,
+              "blobLength": 199974,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "4",
+            "purpose": "small local row",
+            "labelBytes": 20,
+            "bodyBytes": 100,
+            "insertedBodySha256": "4bd717c4189bab91064220bb3d10a61f862398cf4c5261890bbe21e50adafae5",
+            "deleted": false,
+            "revision6Expectation": {
+              "usableSize": 65536,
+              "x": 65501,
+              "m": 8199,
+              "payloadSize": 125,
+              "local": 125,
+              "overflowPages": 0,
+              "blobOffset": 25,
+              "blobLength": 100,
+              "location": "entirely local"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d6c-overflow-wal-uncommitted",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 1024-byte pages: 5 committed rows with 3,000-byte blobs (overflow), then an open transaction inserting 60 rows with 5,000-byte blobs under cache_size = 16 (spill); captured before ROLLBACK",
+      "scenarios": [
+        "overflow",
+        "uncommitted overflow frames",
+        "overflow in WAL frames"
+      ],
+      "pageSize": 1024,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "d6c-overflow-wal-uncommitted.main.bin",
+          "bytes": 1024,
+          "sha256": "bde89bb84138f920cf69e5422b017d45aacce8fa50699017c36738f5bed5a862"
+        },
+        "wal": {
+          "file": "d6c-overflow-wal-uncommitted.wal.bin",
+          "bytes": 321768,
+          "sha256": "308de4c317e9f7a0bd80ddd0cc6ebfc084eb96448e4e03ea04f95be6f967292c"
+        }
+      },
+      "sqliteEvidence": {
+        "pageSize": 1024,
+        "pageCount": 17,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "wal",
+        "integrityCheck": [
+          "ok"
+        ],
+        "tables": {
+          "control_rows": {
+            "rootPage": 2,
+            "rootPageType": "internal",
+            "depth": 2,
+            "btreePages": 6,
+            "interiorPages": 1,
+            "overflowPages": 10,
+            "rowCount": 5,
+            "minRowid": "1",
+            "maxRowid": "5"
+          }
+        },
+        "schema": {
+          "rootPageType": "leaf",
+          "rootName": "sqlite_schema",
+          "overflowPages": 0,
+          "rowCount": 1
+        },
+        "walBytesAtCapture": 321768,
+        "walBytesAfterLastCommit": 19944
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 1024",
+          "passed": true,
+          "evidence": 1024
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is wal",
+          "passed": true,
+          "evidence": "wal"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "spill",
+          "description": "the captured WAL is longer than the WAL after the last commit (uncommitted frames spilled)",
+          "passed": true,
+          "evidence": {
+            "committedWalBytes": 19944,
+            "capturedWalBytes": 321768
+          }
+        },
+        {
+          "id": "overflow-present",
+          "description": "dbstat lists overflow pages for control_rows (committed state)",
+          "passed": true,
+          "evidence": 10
+        },
+        {
+          "id": "committed-rows-only",
+          "description": "after ROLLBACK, SQLite holds only the 5 committed rows (ids 1 to 5)",
+          "passed": true,
+          "evidence": {
+            "rowCount": 5,
+            "minRowid": "1",
+            "maxRowid": "5"
+          }
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "committedRows": [
+          {
+            "id": "1",
+            "labelBytes": 20,
+            "bodyBytes": 3000,
+            "insertedBodySha256": "1bf7c8b6f8a515966a2c26e8527edfc66357c51e150effa07fd39f5b1cf8d1e3",
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 3025,
+              "local": 985,
+              "overflowPages": 2,
+              "blobOffset": 25,
+              "blobLength": 3000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "2",
+            "labelBytes": 20,
+            "bodyBytes": 3000,
+            "insertedBodySha256": "a09f25a57d96176b0a2122b91b45adc0b7a6c48742fc5812fb742000e9e204ed",
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 3025,
+              "local": 985,
+              "overflowPages": 2,
+              "blobOffset": 25,
+              "blobLength": 3000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "3",
+            "labelBytes": 20,
+            "bodyBytes": 3000,
+            "insertedBodySha256": "a6f69b3d78335342da4a4926c9ae00fa16467c3c9410b56591b4db2971f0647c",
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 3025,
+              "local": 985,
+              "overflowPages": 2,
+              "blobOffset": 25,
+              "blobLength": 3000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "4",
+            "labelBytes": 20,
+            "bodyBytes": 3000,
+            "insertedBodySha256": "2022cc8ad2a15f4e66fb4bb091365260ef784ce0be6f32a55020f4bad5c02d7c",
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 3025,
+              "local": 985,
+              "overflowPages": 2,
+              "blobOffset": 25,
+              "blobLength": 3000,
+              "location": "crosses the local/overflow boundary"
+            }
+          },
+          {
+            "id": "5",
+            "labelBytes": 20,
+            "bodyBytes": 3000,
+            "insertedBodySha256": "06628491f19df0f5fe70b31ad5836d94e7e8b9daa9f106c502151c06cdb2bb75",
+            "revision6Expectation": {
+              "usableSize": 1024,
+              "x": 989,
+              "m": 103,
+              "payloadSize": 3025,
+              "local": 985,
+              "overflowPages": 2,
+              "blobOffset": 25,
+              "blobLength": 3000,
+              "location": "crosses the local/overflow boundary"
+            }
+          }
+        ],
+        "uncommittedRows": {
+          "ids": "1001 to 1060",
+          "labelBytes": 20,
+          "bodyBytes": 5000,
+          "state": "inserted in the open transaction, captured before ROLLBACK, then rolled back"
+        }
+      }
+    },
+    {
+      "name": "d6c-rowid-extremes-wal",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 4096-byte pages: 28 rows whose rowids cover every varint length (1 to 9 bytes) and both signs, including -2^63, -2, -1 and 2^63-1; inserted in a fixed shuffled order",
+      "scenarios": [
+        "negative rowids",
+        "9-byte rowids",
+        "every varint length"
+      ],
+      "pageSize": 4096,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "d6c-rowid-extremes-wal.main.bin",
+          "bytes": 4096,
+          "sha256": "89a2318c76452be80e1d743f163f3dd96623b2b05604aa06985c6b5501238362"
+        },
+        "wal": {
+          "file": "d6c-rowid-extremes-wal.wal.bin",
+          "bytes": 12392,
+          "sha256": "308fc6b52de54cc3a5708caf1438814dd356244cf35795f9c6e6f334faa4c386"
+        }
+      },
+      "sqliteEvidence": {
+        "pageSize": 4096,
+        "pageCount": 2,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "wal",
+        "integrityCheck": [
+          "ok"
+        ],
+        "tables": {
+          "control_rows": {
+            "rootPage": 2,
+            "rootPageType": "leaf",
+            "depth": 1,
+            "btreePages": 1,
+            "interiorPages": 0,
+            "overflowPages": 0,
+            "rowCount": 28,
+            "minRowid": "-9223372036854775808",
+            "maxRowid": "9223372036854775807"
+          }
+        },
+        "schema": {
+          "rootPageType": "leaf",
+          "rootName": "sqlite_schema",
+          "overflowPages": 0,
+          "rowCount": 1
+        },
+        "rowids": [
+          "-9223372036854775808",
+          "-9223372036854775807",
+          "-72057594037927936",
+          "-2147483648",
+          "-129",
+          "-128",
+          "-2",
+          "-1",
+          "0",
+          "1",
+          "127",
+          "128",
+          "16383",
+          "16384",
+          "2097151",
+          "2097152",
+          "268435455",
+          "268435456",
+          "34359738367",
+          "34359738368",
+          "4398046511103",
+          "4398046511104",
+          "562949953421311",
+          "562949953421312",
+          "9007199254740993",
+          "72057594037927935",
+          "72057594037927936",
+          "9223372036854775807"
+        ],
+        "walBytesAtCapture": 12392
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 4096",
+          "passed": true,
+          "evidence": 4096
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is wal",
+          "passed": true,
+          "evidence": "wal"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "rowids",
+          "description": "SQLite's rowids (CAST AS TEXT, in rowid order) are exactly the 28 extreme values",
+          "passed": true,
+          "evidence": [
+            "-9223372036854775808",
+            "-9223372036854775807",
+            "-72057594037927936",
+            "-2147483648",
+            "-129",
+            "-128",
+            "-2",
+            "-1",
+            "0",
+            "1",
+            "127",
+            "128",
+            "16383",
+            "16384",
+            "2097151",
+            "2097152",
+            "268435455",
+            "268435456",
+            "34359738367",
+            "34359738368",
+            "4398046511103",
+            "4398046511104",
+            "562949953421311",
+            "562949953421312",
+            "9007199254740993",
+            "72057594037927935",
+            "72057594037927936",
+            "9223372036854775807"
+          ]
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "insertOrder": [
+          "9223372036854775807",
+          "16383",
+          "-72057594037927936",
+          "34359738367",
+          "1",
+          "0",
+          "562949953421312",
+          "128",
+          "562949953421311",
+          "-129",
+          "9007199254740993",
+          "-1",
+          "127",
+          "72057594037927935",
+          "2097152",
+          "4398046511104",
+          "-2",
+          "268435455",
+          "-2147483648",
+          "4398046511103",
+          "34359738368",
+          "72057594037927936",
+          "-9223372036854775807",
+          "16384",
+          "-128",
+          "268435456",
+          "-9223372036854775808",
+          "2097151"
+        ],
+        "labelBytes": 10,
+        "bodyBytes": 16
+      }
+    },
+    {
+      "name": "d6c-deep-tree-512-nowal",
+      "provenance": "sqlite-generated",
+      "description": "Rollback-journal (DELETE) mode, 512-byte pages: 6000 small rows in three rowid bands (from -2^63 upwards in steps of 1,000,003; 3k+1 with gaps; from 2^63-1 downwards in steps of 7), inserted in a fixed shuffled order in 1 transaction(s)",
+      "scenarios": [
+        "deep table B-tree",
+        "negative and 9-byte interior keys",
+        "rowid gaps"
+      ],
+      "pageSize": 512,
+      "journalMode": "delete",
+      "files": {
+        "main": {
+          "file": "d6c-deep-tree-512-nowal.main.bin",
+          "bytes": 133120,
+          "sha256": "35779a57b1db759063ce833dd1b526e39d3e3702d2c1b5db2dee4ee580d24b10"
+        },
+        "wal": null
+      },
+      "sqliteEvidence": {
+        "pageSize": 512,
+        "pageCount": 260,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "delete",
+        "integrityCheck": [
+          "ok"
+        ],
+        "tables": {
+          "control_rows": {
+            "rootPage": 2,
+            "rootPageType": "internal",
+            "depth": 3,
+            "btreePages": 259,
+            "interiorPages": 8,
+            "overflowPages": 0,
+            "rowCount": 6000,
+            "minRowid": "-9223372036854775808",
+            "maxRowid": "9223372036854775807"
+          }
+        },
+        "schema": {
+          "rootPageType": "leaf",
+          "rootName": "sqlite_schema",
+          "overflowPages": 0,
+          "rowCount": 1
+        },
+        "walBytesAtCapture": null
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 512",
+          "passed": true,
+          "evidence": 512
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is delete",
+          "passed": true,
+          "evidence": "delete"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "depth",
+          "description": "the control_rows B-tree has depth 3 or more (dbstat paths)",
+          "passed": true,
+          "evidence": 3
+        },
+        {
+          "id": "row-count",
+          "description": "SQLite holds 6000 rows",
+          "passed": true,
+          "evidence": 6000
+        },
+        {
+          "id": "rowid-range",
+          "description": "SQLite's smallest and largest rowids are -2^63 and 2^63-1",
+          "passed": true,
+          "evidence": {
+            "minRowid": "-9223372036854775808",
+            "maxRowid": "9223372036854775807"
+          }
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "rowidBands": [
+          "-2^63 + 1,000,003k for k = 0 to 1999",
+          "3k + 1 for k = 0 to 1999",
+          "2^63 - 1 - 7k for k = 0 to 1999"
+        ],
+        "rowCount": 6000,
+        "shuffleSeed": 2512,
+        "transactions": 1,
+        "labelBytes": 1,
+        "bodyBytes": 4
+      }
+    },
+    {
+      "name": "d6c-deep-tree-1024-wal",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 1024-byte pages: 9000 small rows in three rowid bands (from -2^63 upwards in steps of 1,000,003; 3k+1 with gaps; from 2^63-1 downwards in steps of 7), inserted in a fixed shuffled order in 2 transaction(s)",
+      "scenarios": [
+        "deep table B-tree",
+        "negative and 9-byte interior keys",
+        "rowid gaps"
+      ],
+      "pageSize": 1024,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "d6c-deep-tree-1024-wal.main.bin",
+          "bytes": 1024,
+          "sha256": "bde89bb84138f920cf69e5422b017d45aacce8fa50699017c36738f5bed5a862"
+        },
+        "wal": {
+          "file": "d6c-deep-tree-1024-wal.wal.bin",
+          "bytes": 302904,
+          "sha256": "36806e9f564b44378819269dfd9a1d269a45ab5dc9a4c96f521f81b596f0fbec"
+        }
+      },
+      "sqliteEvidence": {
+        "pageSize": 1024,
+        "pageCount": 190,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "wal",
+        "integrityCheck": [
+          "ok"
+        ],
+        "tables": {
+          "control_rows": {
+            "rootPage": 2,
+            "rootPageType": "internal",
+            "depth": 3,
+            "btreePages": 189,
+            "interiorPages": 4,
+            "overflowPages": 0,
+            "rowCount": 9000,
+            "minRowid": "-9223372036854775808",
+            "maxRowid": "9223372036854775807"
+          }
+        },
+        "schema": {
+          "rootPageType": "leaf",
+          "rootName": "sqlite_schema",
+          "overflowPages": 0,
+          "rowCount": 1
+        },
+        "walBytesAtCapture": 302904
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 1024",
+          "passed": true,
+          "evidence": 1024
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is wal",
+          "passed": true,
+          "evidence": "wal"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "depth",
+          "description": "the control_rows B-tree has depth 3 or more (dbstat paths)",
+          "passed": true,
+          "evidence": 3
+        },
+        {
+          "id": "row-count",
+          "description": "SQLite holds 9000 rows",
+          "passed": true,
+          "evidence": 9000
+        },
+        {
+          "id": "rowid-range",
+          "description": "SQLite's smallest and largest rowids are -2^63 and 2^63-1",
+          "passed": true,
+          "evidence": {
+            "minRowid": "-9223372036854775808",
+            "maxRowid": "9223372036854775807"
+          }
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "rowidBands": [
+          "-2^63 + 1,000,003k for k = 0 to 2999",
+          "3k + 1 for k = 0 to 2999",
+          "2^63 - 1 - 7k for k = 0 to 2999"
+        ],
+        "rowCount": 9000,
+        "shuffleSeed": 4024,
+        "transactions": 2,
+        "labelBytes": 1,
+        "bodyBytes": 4
+      }
+    },
+    {
+      "name": "d6c-without-rowid-nowal",
+      "provenance": "sqlite-generated",
+      "description": "Rollback-journal (DELETE) mode, 4096-byte pages: control_rows (20 rows) with an index on label; WITHOUT ROWID tables wr_small (5 rows) and wr_large (2,000 rows); no WAL",
+      "scenarios": [
+        "WITHOUT ROWID tables",
+        "index B-tree",
+        "schema with several roots"
+      ],
+      "pageSize": 4096,
+      "journalMode": "delete",
+      "files": {
+        "main": {
+          "file": "d6c-without-rowid-nowal.main.bin",
+          "bytes": 147456,
+          "sha256": "b699eb13f2e121fdbe5bd041634c4ada1a410dedb0a7b757fa1e9b97f093b658"
+        },
+        "wal": null
+      },
+      "sqliteEvidence": {
+        "pageSize": 4096,
+        "pageCount": 36,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "delete",
+        "integrityCheck": [
+          "ok"
+        ],
+        "tableList": [
+          {
+            "name": "control_rows",
+            "type": "table",
+            "ncol": 3,
+            "wr": 0
+          },
+          {
+            "name": "sqlite_schema",
+            "type": "table",
+            "ncol": 5,
+            "wr": 0
+          },
+          {
+            "name": "wr_large",
+            "type": "table",
+            "ncol": 2,
+            "wr": 1
+          },
+          {
+            "name": "wr_small",
+            "type": "table",
+            "ncol": 2,
+            "wr": 1
+          }
+        ],
+        "tables": {
+          "control_rows": {
+            "rootPage": 2,
+            "rootPageType": "leaf",
+            "depth": 1,
+            "btreePages": 1,
+            "interiorPages": 0,
+            "overflowPages": 0,
+            "rowCount": 20,
+            "minRowid": "1",
+            "maxRowid": "20"
+          },
+          "wr_small": {
+            "rootPage": 4,
+            "rootPageType": "leaf",
+            "depth": 1,
+            "btreePages": 1,
+            "interiorPages": 0,
+            "overflowPages": 0,
+            "rowCount": 5
+          },
+          "wr_large": {
+            "rootPage": 5,
+            "rootPageType": "internal",
+            "depth": 2,
+            "btreePages": 32,
+            "interiorPages": 1,
+            "overflowPages": 0,
+            "rowCount": 2000
+          }
+        },
+        "indexRootPage": 3,
+        "indexRootPageType": "leaf",
+        "schema": {
+          "rootPageType": "leaf",
+          "rootName": "sqlite_schema",
+          "overflowPages": 0,
+          "rowCount": 4
+        }
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 4096",
+          "passed": true,
+          "evidence": 4096
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is delete",
+          "passed": true,
+          "evidence": "delete"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "wr-flags",
+          "description": "pragma_table_list: wr = 1 for wr_small and wr_large, wr = 0 for control_rows",
+          "passed": true,
+          "evidence": {
+            "wr_small": 1,
+            "wr_large": 1,
+            "control_rows": 0
+          }
+        },
+        {
+          "id": "wr-small-root-leaf",
+          "description": "dbstat: wr_small's root page (sqlite_schema.rootpage) is a leaf",
+          "passed": true,
+          "evidence": "leaf"
+        },
+        {
+          "id": "wr-large-root-internal",
+          "description": "dbstat: wr_large's root page (sqlite_schema.rootpage) is an interior page",
+          "passed": true,
+          "evidence": "internal"
+        },
+        {
+          "id": "index-present",
+          "description": "sqlite_schema has the index control_rows_label with a root page",
+          "passed": true,
+          "evidence": 3
+        },
+        {
+          "id": "row-counts",
+          "description": "SQLite holds 20, 5 and 2,000 rows",
+          "passed": true,
+          "evidence": {
+            "control_rows": 20,
+            "wr_small": 5,
+            "wr_large": 2000
+          }
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "statements": [
+          "CREATE TABLE control_rows (id INTEGER PRIMARY KEY, label TEXT NOT NULL, body BLOB NOT NULL)",
+          "CREATE INDEX control_rows_label ON control_rows(label)",
+          "CREATE TABLE wr_small (k TEXT PRIMARY KEY, v BLOB NOT NULL) WITHOUT ROWID",
+          "CREATE TABLE wr_large (k TEXT PRIMARY KEY, v BLOB NOT NULL) WITHOUT ROWID"
+        ],
+        "rows": {
+          "control_rows": "ids 1 to 20, 20-byte labels, 100-byte bodies",
+          "wr_small": "keys small-0001 to small-0005, 40-byte values",
+          "wr_large": "keys key-000001 to key-002000, 40-byte values"
+        }
+      }
+    },
+    {
+      "name": "d6c-schema-interior-wal",
+      "provenance": "sqlite-generated",
+      "description": "WAL mode, 1024-byte pages: 80 tables, 20 indexes, a view, a trigger and t_long_sql (300 columns, so its schema row overflows), then control_rows with 10 rows, ALTER TABLE ADD COLUMN extra, and 10 more rows",
+      "scenarios": [
+        "multi-page schema (page 1 interior)",
+        "schema row overflow",
+        "records with fewer columns after ADD COLUMN"
+      ],
+      "pageSize": 1024,
+      "journalMode": "wal",
+      "files": {
+        "main": {
+          "file": "d6c-schema-interior-wal.main.bin",
+          "bytes": 1024,
+          "sha256": "bde89bb84138f920cf69e5422b017d45aacce8fa50699017c36738f5bed5a862"
+        },
+        "wal": {
+          "file": "d6c-schema-interior-wal.wal.bin",
+          "bytes": 140464,
+          "sha256": "dd5ae749b80bd9c867328b7d2fef43a1977275d4d17998a9883813e8b6d23005"
+        }
+      },
+      "sqliteEvidence": {
+        "pageSize": 1024,
+        "pageCount": 125,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "wal",
+        "integrityCheck": [
+          "ok"
+        ],
+        "schema": {
+          "rootPageType": "internal",
+          "rootName": "sqlite_schema",
+          "overflowPages": 8,
+          "rowCount": 104
+        },
+        "tables": {
+          "control_rows": {
+            "rootPage": 122,
+            "rootPageType": "internal",
+            "depth": 2,
+            "btreePages": 4,
+            "interiorPages": 1,
+            "overflowPages": 0,
+            "rowCount": 20,
+            "minRowid": "1",
+            "maxRowid": "20"
+          }
+        },
+        "longSqlBytes": 8724,
+        "controlRowsColumns": 4,
+        "walBytesAtCapture": 140464
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 1024",
+          "passed": true,
+          "evidence": 1024
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is wal",
+          "passed": true,
+          "evidence": "wal"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "schema-root-internal",
+          "description": "dbstat: page 1 (sqlite_schema root) is an interior page",
+          "passed": true,
+          "evidence": {
+            "rootPageType": "internal",
+            "rootName": "sqlite_schema"
+          }
+        },
+        {
+          "id": "schema-overflow",
+          "description": "dbstat lists overflow pages for sqlite_schema",
+          "passed": true,
+          "evidence": 8
+        },
+        {
+          "id": "long-sql",
+          "description": "t_long_sql's sql is longer than X = 989 bytes (length of the UTF-8 text)",
+          "passed": true,
+          "evidence": 8724
+        },
+        {
+          "id": "schema-rows",
+          "description": "sqlite_schema holds 104 rows (82 tables: t000-t079, t_long_sql and control_rows; 20 indexes; 1 view; 1 trigger)",
+          "passed": true,
+          "evidence": 104
+        },
+        {
+          "id": "added-column",
+          "description": "pragma_table_info: control_rows has 4 columns after ADD COLUMN",
+          "passed": true,
+          "evidence": 4
+        },
+        {
+          "id": "row-count",
+          "description": "SQLite holds 20 control_rows rows (ids 1 to 20)",
+          "passed": true,
+          "evidence": {
+            "rowCount": 20,
+            "minRowid": "1",
+            "maxRowid": "20"
+          }
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "idsInsertedBeforeAddColumn": "1 to 10 (records written with 3 columns)",
+        "idsInsertedAfterAddColumn": "11 to 20 (records written with 4 columns, extra = a 12-byte invented label)",
+        "objects": "t000-t079 (id INTEGER PRIMARY KEY, a TEXT, b BLOB, c INTEGER); i000-i019 on t000-t019(a); view v_all; trigger trg_t001; t_long_sql (300 INTEGER columns); control_rows"
+      }
+    },
+    {
+      "name": "d6c-schema-interior-nowal",
+      "provenance": "sqlite-generated",
+      "description": "Rollback-journal (DELETE) mode, 1024-byte pages: 80 tables, 20 indexes, a view, a trigger and t_long_sql (300 columns, so its schema row overflows), then control_rows with 10 rows, ALTER TABLE ADD COLUMN extra, and 10 more rows",
+      "scenarios": [
+        "multi-page schema (page 1 interior)",
+        "schema row overflow",
+        "records with fewer columns after ADD COLUMN"
+      ],
+      "pageSize": 1024,
+      "journalMode": "delete",
+      "files": {
+        "main": {
+          "file": "d6c-schema-interior-nowal.main.bin",
+          "bytes": 128000,
+          "sha256": "d96d7edfc11b9356a3e9ef448ef5288ef6fd369aaab4dd633f724e0034137b38"
+        },
+        "wal": null
+      },
+      "sqliteEvidence": {
+        "pageSize": 1024,
+        "pageCount": 125,
+        "freelistCount": 0,
+        "autoVacuum": 0,
+        "encoding": "UTF-8",
+        "journalMode": "delete",
+        "integrityCheck": [
+          "ok"
+        ],
+        "schema": {
+          "rootPageType": "internal",
+          "rootName": "sqlite_schema",
+          "overflowPages": 8,
+          "rowCount": 104
+        },
+        "tables": {
+          "control_rows": {
+            "rootPage": 122,
+            "rootPageType": "internal",
+            "depth": 2,
+            "btreePages": 4,
+            "interiorPages": 1,
+            "overflowPages": 0,
+            "rowCount": 20,
+            "minRowid": "1",
+            "maxRowid": "20"
+          }
+        },
+        "longSqlBytes": 8724,
+        "controlRowsColumns": 4,
+        "walBytesAtCapture": null
+      },
+      "conditions": [
+        {
+          "id": "page-size",
+          "description": "PRAGMA page_size is 1024",
+          "passed": true,
+          "evidence": 1024
+        },
+        {
+          "id": "journal-mode",
+          "description": "PRAGMA journal_mode is delete",
+          "passed": true,
+          "evidence": "delete"
+        },
+        {
+          "id": "integrity",
+          "description": "PRAGMA integrity_check is ok",
+          "passed": true,
+          "evidence": [
+            "ok"
+          ]
+        },
+        {
+          "id": "auto-vacuum-none",
+          "description": "PRAGMA auto_vacuum is 0 (NONE)",
+          "passed": true,
+          "evidence": 0
+        },
+        {
+          "id": "encoding-utf8",
+          "description": "PRAGMA encoding is UTF-8",
+          "passed": true,
+          "evidence": "UTF-8"
+        },
+        {
+          "id": "schema-root-internal",
+          "description": "dbstat: page 1 (sqlite_schema root) is an interior page",
+          "passed": true,
+          "evidence": {
+            "rootPageType": "internal",
+            "rootName": "sqlite_schema"
+          }
+        },
+        {
+          "id": "schema-overflow",
+          "description": "dbstat lists overflow pages for sqlite_schema",
+          "passed": true,
+          "evidence": 8
+        },
+        {
+          "id": "long-sql",
+          "description": "t_long_sql's sql is longer than X = 989 bytes (length of the UTF-8 text)",
+          "passed": true,
+          "evidence": 8724
+        },
+        {
+          "id": "schema-rows",
+          "description": "sqlite_schema holds 104 rows (82 tables: t000-t079, t_long_sql and control_rows; 20 indexes; 1 view; 1 trigger)",
+          "passed": true,
+          "evidence": 104
+        },
+        {
+          "id": "added-column",
+          "description": "pragma_table_info: control_rows has 4 columns after ADD COLUMN",
+          "passed": true,
+          "evidence": 4
+        },
+        {
+          "id": "row-count",
+          "description": "SQLite holds 20 control_rows rows (ids 1 to 20)",
+          "passed": true,
+          "evidence": {
+            "rowCount": 20,
+            "minRowid": "1",
+            "maxRowid": "20"
+          }
+        }
+      ],
+      "generatorFacts": {
+        "note": "Generator facts: inputs chosen and values computed by controls/generate-d6c.ts (including Revision 6 section 1.8 expectations). They are NOT SQLite answers; D6-C2 is to check them against SQLite's answers.",
+        "idsInsertedBeforeAddColumn": "1 to 10 (records written with 3 columns)",
+        "idsInsertedAfterAddColumn": "11 to 20 (records written with 4 columns, extra = a 12-byte invented label)",
+        "objects": "t000-t079 (id INTEGER PRIMARY KEY, a TEXT, b BLOB, c INTEGER); i000-i019 on t000-t019(a); view v_all; trigger trg_t001; t_long_sql (300 INTEGER columns); control_rows"
+      }
+    }
+  ]
+}

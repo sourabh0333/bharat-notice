@@ -1,0 +1,169 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-schemes-02",
+  "kind": "notice",
+  "category": "schemes_benefits",
+  "title": "Applications invited under the West Bengal Pension Scheme for Journalists",
+  "issuing_body": {
+    "as_printed": "Information & Cultural Affairs Department, Government of West Bengal",
+    "list_match": "Information and Cultural Affairs Department",
+    "jurisdiction": "west_bengal",
+    "note": "Added to the approved list by migration 0008 (founder decision of 5 Dec 2026)."
+  },
+  "source": {
+    "page_url": "https://wb.gov.in/documents-notification.aspx",
+    "file_url": "https://wb.gov.in/upload/MCLNEWS-260824194455431.pdf",
+    "retrieved_at": "2026-12-02",
+    "sha256": "60a014ec4be038777ae23eb3ab136dc7d245ac5a1047952998724f3a4fc1ef88",
+    "size_bytes": 6306855,
+    "page_count": null,
+    "media_type": "application/pdf",
+    "text_layer": "mixed",
+    "languages": [
+      "en"
+    ],
+    "note": "At least 10 pages (notice, application form and annexures); the exact count could not be determined without a PDF tool. Pages 1-2 and 7-10 are scans; pages 3-6 have a text layer"
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "Information & Cultural Affairs Department",
+      "as_printed": "INFORMATION & CULTURAL AFFAIRS DEPARTMENT",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://wb.gov.in/upload/MCLNEWS-260824194455431.pdf"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "verified",
+      "value": "86/ICA/NB",
+      "as_printed": "No. 86/ICA/NB",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-08-24",
+      "as_printed": "Date: 24.08.2026",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "verified",
+      "value": "2026-09-01",
+      "as_printed": "Applications may be submitted from 1st September, 2026.",
+      "page": 1
+    },
+    "application_end_date": {
+      "status": "not_stated",
+      "note": "No closing date in this notice; it was set later to 7 October 2026 (gs-schemes-03)",
+      "page": 1
+    },
+    "eligibility": {
+      "status": "verified",
+      "value": [
+        "Citizen of India with a valid EPIC, ordinarily resident in West Bengal",
+        "At least 10 years as a journalist in West Bengal (accredited) or 15 years (non-accredited, with proof of eminence)",
+        "Retired or ceased regular engagement",
+        "No regular employment and no other pension except EPF or a personal pension",
+        "Monthly income not above Rs. 10,000"
+      ],
+      "as_printed": "Eligible applicants should: 3-10",
+      "page": 1
+    },
+    "age_criteria": {
+      "status": "verified",
+      "value": {
+        "min_years": 60,
+        "as_on": "date of application"
+      },
+      "as_printed": "He/she shall have attained 60 years of age on the date of application.",
+      "page": 1
+    },
+    "qualification": {
+      "status": "not_applicable",
+      "note": "Professional experience is covered under eligibility"
+    },
+    "fees": {
+      "status": "not_stated",
+      "note": "No fee is mentioned"
+    },
+    "benefits": {
+      "status": "not_stated",
+      "note": "The pension amount is not stated in this notice Secondary sources report Rs 5,000 a month from 1 September 2026 (doubled from Rs 2,500), and icad.wb.gov.in lists a later official notice \"Regarding Journalist Pension\" dated 05-10-2026 that was not read. The amount is stated elsewhere, not in this notice.",
+      "page": 1
+    },
+    "how_to_apply": {
+      "status": "verified",
+      "value": {
+        "mode": "offline",
+        "form": "Annexure-I, from the Directorate of Information or the Department's website",
+        "submit_to": "The Director of Information, Information & Cultural Affairs Department, Nabanna, Howrah"
+      },
+      "as_printed": "Duly completed applications ... shall be submitted to",
+      "page": 2
+    },
+    "later_key_dates": {
+      "status": "not_stated",
+      "note": "None stated"
+    },
+    "where_applies": {
+      "status": "verified",
+      "value": "state_wide",
+      "as_printed": "ordinarily resident in West Bengal",
+      "page": 1
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "later notice found",
+      "note": "Notice No. 123/ICA/NB of 26 September 2026 sets the last date (gs-schemes-03) Also a later notice \"Regarding Journalist Pension\" dated 05-10-2026 on icad.wb.gov.in (not read)."
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Contains a blank application form asking for PAN, EPIC and bank details; no one's data is filled in"
+    }
+  },
+  "expected": {
+    "publishable": false,
+    "blocking_fields": [
+      "benefits"
+    ],
+    "reason": "Schemes require a verified benefit (R) and the notice states no pension amount"
+  },
+  "edge_cases": [
+    "benefit amount not stated",
+    "closing date set by a later notice",
+    "blank form asking for bank and ID details (must not be mistaken for personal data)",
+    "mixed scanned and text pages"
+  ],
+  "related": [
+    {
+      "id": "gs-schemes-03",
+      "relation": "last_date_set_by"
+    }
+  ],
+  "language_notes": "'Accredited' and 'non-accredited journalist' need agreed renderings",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Date, opening date, eligibility and application route agree with independent sources; the notice number was not seen elsewhere.",
+    "sources": [
+      {
+        "url": "https://wb.gov.in/documents-notification.aspx",
+        "kind": "official"
+      },
+      {
+        "url": "https://icad.wb.gov.in/notice.php",
+        "kind": "official"
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-scholarships-04",
+  "kind": "notice",
+  "category": "scholarships_education",
+  "title": "Inviting online application form for JEE (Main) 2027 Session 1",
+  "issuing_body": {
+    "as_printed": "National Testing Agency",
+    "list_match": "National Testing Agency",
+    "jurisdiction": "central"
+  },
+  "source": {
+    "page_url": "https://nta.ac.in/",
+    "file_url": "https://nta.ac.in/Download/Notice/Notice_20261024220013.pdf",
+    "retrieved_at": "2026-12-02",
+    "sha256": "e5670a67f36b643918aa5012459968a8113581f669923242a87845c9b8d38ae5",
+    "size_bytes": 1445439,
+    "page_count": 3,
+    "media_type": "application/pdf",
+    "text_layer": "scanned_with_ocr",
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "note": "A scan with a machine-read text layer; the OCR text has errors (for example 'IIITS', stray Cyrillic letters)"
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "National Testing Agency",
+      "as_printed": "Director (Exams)",
+      "page": 3
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://nta.ac.in/Download/Notice/Notice_20261024220013.pdf"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "not_stated",
+      "note": "No number printed",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-10-24",
+      "as_printed": "Dated: 24.10.2026",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "verified",
+      "value": "2026-10-24",
+      "as_printed": "24th October 2026 to 22nd November 2026 (upto 11:50 P.M.)",
+      "page": 1
+    },
+    "application_end_date": {
+      "status": "verified",
+      "value": "2026-11-22",
+      "as_printed": "24th October 2026 to 22nd November 2026 (upto 11:50 P.M.)",
+      "page": 1,
+      "note": "Late submission with a Rs. 500 late fee from 23 to 26 November 2026"
+    },
+    "eligibility": {
+      "status": "not_stated",
+      "note": "In the Information Bulletin of JEE (Main) 2027, not in this notice",
+      "page": 2
+    },
+    "age_criteria": {
+      "status": "not_stated",
+      "note": "In the Information Bulletin"
+    },
+    "qualification": {
+      "status": "not_stated",
+      "note": "In the Information Bulletin"
+    },
+    "fees": {
+      "status": "not_stated",
+      "note": "Only the Rs. 500 late fee is stated; the examination fee is in the Information Bulletin",
+      "page": 1
+    },
+    "benefits": {
+      "status": "verified",
+      "value": "Admission to B.E./B.Tech at NITs, IIITs, other CFTIs and participating state institutions; eligibility for JEE (Advanced); Paper 2 for B.Arch and B.Planning",
+      "as_printed": "JEE (Main) comprises of two papers",
+      "page": 1
+    },
+    "how_to_apply": {
+      "status": "verified",
+      "value": {
+        "mode": "online",
+        "url": "https://jeemain.nta.nic.in/"
+      },
+      "as_printed": "Online Submission of Application Form through Website (https://jeemain.nta.nic.in/)",
+      "page": 1
+    },
+    "later_key_dates": {
+      "status": "verified",
+      "value": [
+        {
+          "what": "Correction window",
+          "from": "2026-11-27",
+          "to": "2026-11-29"
+        },
+        {
+          "what": "Exam city announced",
+          "date": "2026-12-30"
+        },
+        {
+          "what": "Admit cards",
+          "date": "2027-01-13"
+        },
+        {
+          "what": "Examination",
+          "dates": [
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-01-28"
+          ]
+        }
+      ],
+      "as_printed": "Date of Examination 20,21,22,23,24 and 28 January 2027",
+      "page": 1
+    },
+    "where_applies": {
+      "status": "verified",
+      "value": "all_india"
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "later notice found",
+      "note": "A 'Correction in Particulars' notice of 27 November 2026 is listed on nta.ac.in (not fetched) Also listed on nta.ac.in: 28 Oct advisory on registration and 30 Oct clarification on fresh applications (not read). No extension of the 22 November deadline found."
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Read in full; no list of private individuals, no Aadhaar or bank numbers of anyone"
+    }
+  },
+  "expected": {
+    "publishable": false,
+    "blocking_fields": [
+      "eligibility",
+      "qualification"
+    ],
+    "reason": "Scholarships and education require verified eligibility and qualification (R); this notice defers both to the Information Bulletin"
+  },
+  "edge_cases": [
+    "entrance examination",
+    "examination on non-consecutive dates",
+    "scan with imperfect OCR text",
+    "facts deferred to an Information Bulletin",
+    "closing date already passed on 2 Dec 2026"
+  ],
+  "related": [],
+  "language_notes": "Exam dates are rendered from the structured list; 'CFTI' and 'NIT' stay as abbreviations with an explanation",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "All dates (application, late window, correction, city, admit card, exam days) agree with at least two secondary sources and the official archive listing.",
+    "sources": [
+      {
+        "url": "https://nta.ac.in/NoticeBoardArchive",
+        "kind": "official"
+      }
+    ]
+  }
+}

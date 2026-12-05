@@ -1,0 +1,150 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-scholarships-05",
+  "kind": "notice",
+  "category": "scholarships_education",
+  "title": "Notification regarding enrolment fees of H.S. Examinations, 2027",
+  "issuing_body": {
+    "as_printed": "West Bengal Council of Higher Secondary Education",
+    "list_match": "West Bengal Council of Higher Secondary Education",
+    "jurisdiction": "west_bengal"
+  },
+  "source": {
+    "page_url": "https://wbchse.wb.gov.in/notices/",
+    "file_url": "https://wbchse.wb.gov.in/?jet_download=41771",
+    "retrieved_at": "2026-12-02",
+    "sha256": "9fca1d9524984e63bb0f78c5cea131fbe6f028814f250ce45d9c36501bbf7669",
+    "size_bytes": 102079,
+    "page_count": 1,
+    "media_type": "application/pdf",
+    "text_layer": "scanned",
+    "languages": [
+      "en"
+    ],
+    "note": "The link is a download handler, not a .pdf address; it serves a PDF"
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "West Bengal Council of Higher Secondary Education",
+      "as_printed": "WEST BENGAL COUNCIL OF HIGHER SECONDARY EDUCATION",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://wbchse.wb.gov.in/?jet_download=41771"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "verified",
+      "value": "L/SECY/04/2026",
+      "as_printed": "No: L/SECY/04/2026",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-11-30",
+      "as_printed": "Date: 30/11/2026",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "not_applicable",
+      "note": "A fee circular for enrolment; no application window"
+    },
+    "application_end_date": {
+      "status": "not_applicable",
+      "note": "A fee circular; no closing date"
+    },
+    "eligibility": {
+      "status": "verified",
+      "value": "Heads of institutions and students under the Council",
+      "as_printed": "Attention: All Head of Institutions (HOIs) and students under the purview of the Council",
+      "page": 1
+    },
+    "age_criteria": {
+      "status": "not_applicable",
+      "note": "A fee circular"
+    },
+    "qualification": {
+      "status": "not_applicable",
+      "note": "A fee circular"
+    },
+    "fees": {
+      "status": "verified",
+      "value": {
+        "semester_iv_total_rupees": 215,
+        "semester_iii_supplementary": "Rs. 50 per paper, up to Rs. 155 (total up to Rs. 215)",
+        "old_system_lab_total_rupees": 225,
+        "old_system_non_lab_total_rupees": 215,
+        "special_candidate_total_rupees": 155,
+        "late_fine_rupees": 150,
+        "attendance_condonation_rupees": 150,
+        "centre_grant_rupees": 25
+      },
+      "as_printed": "Enrolment fees per student (amount in Rupees)",
+      "page": 1,
+      "note": "The table has columns (a) to (g); the verifier records the student-payable totals"
+    },
+    "benefits": {
+      "status": "not_applicable",
+      "note": "A fee circular"
+    },
+    "how_to_apply": {
+      "status": "not_applicable",
+      "note": "Fees are deposited by institutions with the enrolment forms"
+    },
+    "later_key_dates": {
+      "status": "not_stated",
+      "note": "None stated"
+    },
+    "where_applies": {
+      "status": "verified",
+      "value": "state_wide"
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "none found on the official source at verification"
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Names only the signing Secretary"
+    }
+  },
+  "expected": {
+    "publishable": false,
+    "blocking_fields": [
+      "application_end_date",
+      "qualification",
+      "benefits",
+      "how_to_apply"
+    ],
+    "reason": "Out of scope: administrative circulars are not published at launch (founder decision of 5 Dec 2026, \"Out of scope\"). Under the scholarships and education rules it is also refused: R fields cannot be \"not applicable\""
+  },
+  "edge_cases": [
+    "fully scanned (no text layer)",
+    "fee table with many rows",
+    "administrative circular that does not fit the category rules",
+    "download link that is not a .pdf address"
+  ],
+  "related": [],
+  "language_notes": "The fee table must be rendered row by row from structured values",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Date and every fee amount agree with two secondary sources; the official listing confirms the notice; the number L/SECY/04/2026 was not found elsewhere; no corrigendum found.",
+    "sources": [
+      {
+        "url": "https://wbchse.wb.gov.in/notices/",
+        "kind": "official"
+      }
+    ]
+  }
+}

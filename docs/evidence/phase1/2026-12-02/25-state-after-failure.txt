@@ -1,0 +1,7 @@
+api|f|NULL
+backup|f|NULL
+migrator|f|NULL
+check exit=0
+waiting for server to shut down..... done
+server stopped
+stop exit=0

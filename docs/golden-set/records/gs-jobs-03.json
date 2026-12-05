@@ -1,0 +1,187 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-jobs-03",
+  "kind": "notice",
+  "category": "jobs_recruitment",
+  "title": "Recruitment notice: Additional Inspector, BCW & TD (contractual), Bankura district",
+  "issuing_body": {
+    "as_printed": "Office of the Project Officer-cum-District Welfare Officer, Backward Classes Welfare & Tribal Development, Bankura",
+    "list_match": "Project Officer-cum-District Welfare Officer, Backward Classes Welfare and Tribal Development, Bankura",
+    "jurisdiction": "west_bengal",
+    "note": "District office, added by migration 0008 (founder decision of 5 Dec 2026, \"District offices as entries\"); district Bankura, parent Backward Classes Welfare Department."
+  },
+  "source": {
+    "page_url": "https://bankura.gov.in/notice_category/recruitment/",
+    "file_url": "https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/10/17932623785035.pdf",
+    "retrieved_at": "2026-12-02",
+    "sha256": "1689969413260fcdf7730dd05a3153c6535592cf488451d193d74869551485ea",
+    "size_bytes": 1308944,
+    "page_count": 3,
+    "media_type": "application/pdf",
+    "text_layer": "scanned",
+    "languages": [
+      "en"
+    ],
+    "note": "Served from cdn.s3waas.gov.in (the Government of India S3WaaS platform used by district sites), not from bankura.gov.in"
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "Project Officer-cum-District Welfare Officer, BCW & TD, Bankura",
+      "as_printed": "Project Officer-cum-District Welfare Officer BCW & TD, Bankura",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/10/17932623785035.pdf"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "verified",
+      "value": "2950/1(53)/BNK/BCW",
+      "as_printed": "Memo No.2950/1(53)/BNK/BCW.",
+      "page": 2
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-10-28",
+      "as_printed": "Dated: 28.10.2026",
+      "page": 2
+    },
+    "application_start_date": {
+      "status": "verified",
+      "value": "2026-11-02",
+      "as_printed": "submitted from 02/11/2026 to 26/11/2026 (up to 5 pm)",
+      "page": 1
+    },
+    "application_end_date": {
+      "status": "verified",
+      "value": "2026-11-26",
+      "as_printed": "up to 26/11/2026 at 5:00 P.M.",
+      "page": 1
+    },
+    "eligibility": {
+      "status": "verified",
+      "value": "Retired Inspector BCW & TD / Extension Officers / Head Clerks / UD Clerks of the Government of West Bengal; last pay scale Rs. 7,100-37,600 with Grade Pay Rs. 3,600 (ROPA 2009) or Level-9 (ROPA 2019)",
+      "as_printed": "Eligibility (i) and (ii)",
+      "page": 1
+    },
+    "age_criteria": {
+      "status": "verified",
+      "value": {
+        "max_years": 64,
+        "as_on": "2026-11-01 or the date of joining after selection, whichever is later"
+      },
+      "as_printed": "Upper Age Limit : 64 years as on 01/11/2026 or date of joining after selection, as Additional Inspector, BCW & TD whichever is later.",
+      "page": 1
+    },
+    "qualification": {
+      "status": "verified",
+      "value": "Retired Inspector BCW & TD, Extension Officer, Head Clerk or UD Clerk of the Government of West Bengal",
+      "as_printed": "Category of Employees",
+      "page": 1,
+      "note": "The notice states a service background instead of an academic qualification"
+    },
+    "fees": {
+      "status": "not_stated",
+      "note": "No fee is mentioned"
+    },
+    "benefits": {
+      "status": "verified",
+      "value": {
+        "posts": 7,
+        "remuneration_rupees_per_month": 12000,
+        "basis": "contractual, up to age 65 or until a regular Inspector joins"
+      },
+      "as_printed": "Consolidated Remuneration of Rs. 12,000/- per month.",
+      "page": 1
+    },
+    "how_to_apply": {
+      "status": "verified",
+      "value": {
+        "mode": "hard copy",
+        "where": "Drop box at the office of the P.O.-cum-DWO, BCW & TD, Natunchati, Bankura",
+        "form": "Annexure-I, from www.bankura.nic.in, SDO or BDO offices"
+      },
+      "as_printed": "Hard copy of application to be submitted in the drop box",
+      "page": 1
+    },
+    "later_key_dates": {
+      "status": "verified",
+      "value": [
+        {
+          "what": "Interview",
+          "date": "2026-11-30",
+          "time_conflict": "11 A.M. (paragraph 1) and 10 A.M. (N.B. 3)"
+        }
+      ],
+      "as_printed": "interview on 30/11/2026 at 11 A.M ... on 30/11/2026 at 10 A.M",
+      "page": 1,
+      "note": "The notice contradicts itself on the time; the verifier must record both, not pick one"
+    },
+    "where_applies": {
+      "status": "verified",
+      "value": [
+        "bankura"
+      ],
+      "as_printed": "at different Blocks & Municipalities under Bankura District",
+      "page": 1
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "none found on the official source at verification",
+      "note": "A separate earlier round of the same post exists: Memo 3593(53)/BNK/BCW dated 04.12.2025 (open 04-19/12/2025) on bankura.gov.in past notices; it is not a correction of this notice."
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Blank application form only; mentions EPIC/Aadhaar photocopies as documents to submit, but contains no one's data"
+    }
+  },
+  "expected": {
+    "publishable": true,
+    "blocking_fields": [],
+    "reason": "Every R field verified and every D field resolved; the issuing district office is in the approved list since migration 0008"
+  },
+  "edge_cases": [
+    "district-level contractual post",
+    "offline hard-copy application",
+    "no fee stated",
+    "internal contradiction (interview time)",
+    "scanned document",
+    "closing date already passed on 2 Dec 2026",
+    "district office as issuer"
+  ],
+  "related": [],
+  "language_notes": "'Drop box', 'UD Clerk' and 'ROPA' need agreed Bengali and Hindi renderings",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Window, posts, remuneration, application route and the 11 A.M./10 A.M. interview-time conflict confirmed by two independent sources. The age rule had been recorded incompletely and is now complete.",
+    "sources": [
+      {
+        "url": "https://bankura.gov.in/notice_category/recruitment/",
+        "kind": "official"
+      },
+      {
+        "url": "https://bankura.gov.in/past-notices/recruitment/page/4/",
+        "kind": "official"
+      },
+      {
+        "url": "https://indiajobalerts.com/?p=12918",
+        "kind": "secondary"
+      },
+      {
+        "url": "https://centralstatejobs.in/jobs/bcw-bankura-additional-inspector-recruitment-2026",
+        "kind": "secondary"
+      }
+    ]
+  }
+}

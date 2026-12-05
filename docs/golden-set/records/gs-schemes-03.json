@@ -1,0 +1,142 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-schemes-03",
+  "kind": "extension",
+  "category": "schemes_benefits",
+  "title": "Notice for West Bengal Pension Scheme for Journalists (last date)",
+  "issuing_body": {
+    "as_printed": "Information & Cultural Affairs Department, Government of West Bengal",
+    "list_match": "Information and Cultural Affairs Department",
+    "jurisdiction": "west_bengal",
+    "note": "Added to the approved list by migration 0008 (founder decision of 5 Dec 2026)."
+  },
+  "source": {
+    "page_url": "https://icad.wb.gov.in/notice.php",
+    "file_url": "https://icad.wb.gov.in/wb-admin/uploads/notice/2850561538101790419841.pdf",
+    "retrieved_at": "2026-12-02",
+    "sha256": "591fec62f2bcb66451e6b442e437cc4bdc811622a6a9710b071749e7fd6ce8c2",
+    "size_bytes": 53452,
+    "page_count": 1,
+    "media_type": "application/pdf",
+    "text_layer": "scanned",
+    "languages": [
+      "en"
+    ],
+    "note": "Also listed on wb.gov.in/documents-notification.aspx under a different file name (not fetched)"
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "Information & Cultural Affairs Department",
+      "as_printed": "Information & Cultural Affairs Department",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://icad.wb.gov.in/wb-admin/uploads/notice/2850561538101790419841.pdf"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "verified",
+      "value": "123/ICA/NB",
+      "as_printed": "No: 123/ICA/NB",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-09-26",
+      "as_printed": "Date: 26th September, 2026",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "not_stated",
+      "note": "Refers to notice No-86/ICA/NB"
+    },
+    "application_end_date": {
+      "status": "verified",
+      "value": "2026-10-07",
+      "as_printed": "the last date for submitting application under the above mentioned scheme is 7th October, 2026.",
+      "page": 1
+    },
+    "eligibility": {
+      "status": "not_stated",
+      "note": "Refers to notice No-86/ICA/NB"
+    },
+    "age_criteria": {
+      "status": "not_stated",
+      "note": "Refers to notice No-86/ICA/NB"
+    },
+    "qualification": {
+      "status": "not_stated",
+      "note": "Refers to notice No-86/ICA/NB"
+    },
+    "fees": {
+      "status": "not_stated",
+      "note": "Refers to notice No-86/ICA/NB"
+    },
+    "benefits": {
+      "status": "not_stated",
+      "note": "Refers to notice No-86/ICA/NB"
+    },
+    "how_to_apply": {
+      "status": "not_stated",
+      "note": "Refers to notice No-86/ICA/NB"
+    },
+    "later_key_dates": {
+      "status": "not_stated",
+      "note": "None"
+    },
+    "where_applies": {
+      "status": "not_stated",
+      "note": "Refers to notice No-86/ICA/NB"
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "this notice adds the last date to gs-schemes-02"
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Names only the signing officer"
+    }
+  },
+  "expected": {
+    "publishable": false,
+    "blocking_fields": [],
+    "reason": "A change to gs-schemes-02 (adds the closing date), so a new version of that notice: refused while V6/V7 are held"
+  },
+  "edge_cases": [
+    "closing date added by a later notice",
+    "same document listed on two official domains",
+    "scanned document"
+  ],
+  "related": [
+    {
+      "id": "gs-schemes-02",
+      "relation": "extends"
+    }
+  ],
+  "language_notes": "",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Date and file confirmed on two official listings; the 7 October date agrees, weakly, with one secondary source.",
+    "sources": [
+      {
+        "url": "https://icad.wb.gov.in/notice.php",
+        "kind": "official"
+      },
+      {
+        "url": "https://wb.gov.in/documents-notification.aspx",
+        "kind": "official"
+      }
+    ]
+  }
+}

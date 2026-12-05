@@ -1,0 +1,28 @@
+27 new packages on disk
+@hono/node-server@2.1.11
+@oxc-project/types@0.156.0
+@remix-run/route-pattern@0.22.1
+@rolldown/binding-win32-x64-msvc@1.2.19 native=['rolldown-binding.win32-x64-msvc.node']
+@rolldown/pluginutils@1.1.1
+@tanstack/query-core@5.108.2
+@tanstack/react-query@5.108.2
+@types/react@19.3.0
+@types/react-dom@19.3.0
+@vitejs/plugin-react@6.3.0
+cookie-es@3.1.1
+csstype@3.2.4
+detect-libc@2.1.2
+hono@4.13.19
+lightningcss@1.33.0 scripts={'prepare': 'patch-package'}
+lightningcss-win32-x64-msvc@1.33.0 native=['lightningcss.win32-x64-msvc.node']
+nanoid@3.3.20
+picocolors@1.1.1
+postcss@8.5.33
+react@19.3.1
+react-dom@19.3.1
+react-router@8.5.2
+rolldown@1.2.19
+scheduler@0.28.0
+source-map-js@1.2.4
+vite@8.3.8
+zod@4.6.7

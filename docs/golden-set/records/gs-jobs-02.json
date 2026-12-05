@@ -1,0 +1,150 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-jobs-02",
+  "kind": "extension",
+  "category": "jobs_recruitment",
+  "title": "Extension of closing date for online application: Principal, DIET (Advt. No. 05/2026)",
+  "issuing_body": {
+    "as_printed": "Public Service Commission, West Bengal",
+    "list_match": "West Bengal Public Service Commission",
+    "jurisdiction": "west_bengal"
+  },
+  "source": {
+    "page_url": "https://psc.wb.gov.in/whats_new.jsp",
+    "file_url": "https://psc.wb.gov.in/Download?param1=An_20260515195434_Notice_for_extension_of_Online_Application_date.pdf&param2=advertisement",
+    "retrieved_at": "2026-12-02",
+    "sha256": "ee29f64b6c4b81a6fd11d76fab08596af2057b5a57177966c6ac82e7d3c64a3b",
+    "size_bytes": 87560,
+    "page_count": 1,
+    "media_type": "application/pdf",
+    "text_layer": "text",
+    "languages": [
+      "en"
+    ]
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "West Bengal Public Service Commission",
+      "as_printed": "PUBLIC SERVICE COMMISSION, WEST BENGAL",
+      "page": 1
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://psc.wb.gov.in/Download?param1=An_20260515195434_Notice_for_extension_of_Online_Application_date.pdf&param2=advertisement"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "verified",
+      "value": "151-PSC (Selection)/1S-25/2025",
+      "as_printed": "No. 151-PSC (Selection)/1S-25/2025",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-05-14",
+      "as_printed": "Date: The 14th of May, 2026",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "not_stated",
+      "note": "Says the portal did not open on 30/04/2026; no new opening date is given",
+      "page": 1
+    },
+    "application_end_date": {
+      "status": "verified",
+      "value": "2026-06-03",
+      "as_printed": "extended upto 03/06/2026 (3:00 pm)",
+      "page": 1,
+      "note": "Two job-news sites report \"03 July 2026\"; the official PDF prints 03/06/2026, one independent site agrees, and the rescheduled edit window (07-12/06/2026) only fits a June close. Kept as 2026-06-03."
+    },
+    "eligibility": {
+      "status": "not_stated",
+      "note": "Refers to Advt. No. 05/2026"
+    },
+    "age_criteria": {
+      "status": "not_stated",
+      "note": "Refers to Advt. No. 05/2026"
+    },
+    "qualification": {
+      "status": "not_stated",
+      "note": "Refers to Advt. No. 05/2026"
+    },
+    "fees": {
+      "status": "not_stated",
+      "note": "Refers to Advt. No. 05/2026"
+    },
+    "benefits": {
+      "status": "not_stated",
+      "note": "Refers to Advt. No. 05/2026"
+    },
+    "how_to_apply": {
+      "status": "not_stated",
+      "note": "Refers to Advt. No. 05/2026"
+    },
+    "later_key_dates": {
+      "status": "verified",
+      "value": [
+        {
+          "what": "Edit window",
+          "from": "2026-06-07",
+          "to": "2026-06-12"
+        }
+      ],
+      "as_printed": "from 07/06/2026 to 12/06/2026 (3:00 pm)",
+      "page": 1
+    },
+    "where_applies": {
+      "status": "not_stated",
+      "note": "Refers to Advt. No. 05/2026"
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "this notice is itself the extension of gs-jobs-01"
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Read in full; no list of private individuals, no Aadhaar or bank numbers of anyone"
+    }
+  },
+  "expected": {
+    "publishable": false,
+    "blocking_fields": [],
+    "reason": "An extension is a new version of gs-jobs-01 (date and edit window change). Later versions are refused while V6/V7 are held (design choice 1); once built, the notice shows 'under correction' and the new version carries the changed dates"
+  },
+  "edge_cases": [
+    "date extension of an earlier advertisement",
+    "missing opening date",
+    "new version of a published notice (V6 held)"
+  ],
+  "related": [
+    {
+      "id": "gs-jobs-01",
+      "relation": "extends"
+    }
+  ],
+  "language_notes": "The change note is built from the fixed phrase correction.changed with the old and new dates",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Number, date, reason, new closing date and edit window agree with an independent source; two secondary sites give 03 July instead of 03 June, judged a misreading (see the closing-date note).",
+    "sources": [
+      {
+        "url": "https://psc.wb.gov.in/whats_new.jsp",
+        "kind": "official"
+      },
+      {
+        "url": "https://indiajobalerts.com/wbpsc-diet-recruitment-2026/",
+        "kind": "secondary"
+      }
+    ]
+  }
+}

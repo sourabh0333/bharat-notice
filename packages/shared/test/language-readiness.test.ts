@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 
 import {
   evaluateLanguageReadiness,
+  LANGUAGE_STATUSES,
   type LanguageVersionState,
 } from "../src/language-readiness.ts";
 import { REQUIRED_PUBLICATION_LANGUAGES } from "../src/languages.ts";
@@ -15,8 +16,12 @@ const ready = (hash: string): LanguageVersionState => ({
 });
 
 describe("evaluateLanguageReadiness (section 14.4, publish check 5)", () => {
-  test("all three languages are required until D36 is decided", () => {
+  test("all three languages are required (requirement R5)", () => {
     assert.deepEqual([...REQUIRED_PUBLICATION_LANGUAGES], ["bn", "hi", "en"]);
+  });
+
+  test("exactly three stored statuses: draft, verified, withheld (founder decision, 2 Dec 2026)", () => {
+    assert.deepEqual([...LANGUAGE_STATUSES], ["draft", "verified", "withheld"]);
   });
 
   test("ready when bn, hi and en are verified with matching hashes", () => {
@@ -29,10 +34,9 @@ describe("evaluateLanguageReadiness (section 14.4, publish check 5)", () => {
     assert.deepEqual(result.problems, []);
   });
 
-  test("a language that is absent or missing is not_present", () => {
+  test("a language with no text (absent) is not_present", () => {
     const result = evaluateLanguageReadiness({
       bn: ready("h1"),
-      hi: { status: "missing", currentTextHash: null, verificationRecordTextHash: null },
     });
     assert.equal(result.ready, false);
     assert.deepEqual(result.problems, [
@@ -41,8 +45,8 @@ describe("evaluateLanguageReadiness (section 14.4, publish check 5)", () => {
     ]);
   });
 
-  test("draft, awaiting_review and withheld are not_verified", () => {
-    for (const status of ["draft", "awaiting_review", "withheld"] as const) {
+  test("draft and withheld are not_verified", () => {
+    for (const status of ["draft", "withheld"] as const) {
       const result = evaluateLanguageReadiness({
         bn: { status, currentTextHash: "h1", verificationRecordTextHash: "h1" },
         hi: ready("h2"),

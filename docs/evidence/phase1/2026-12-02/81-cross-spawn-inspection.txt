@@ -1,0 +1,32 @@
+== installed version, deps, scripts
+7.1.2 {'path-key': '^3.1.0', 'shebang-command': '^2.0.0', 'which': '^2.0.1'} install-type scripts: {'prepare': 'husky'}
+== files
+node_modules/cross-spawn/LICENSE
+node_modules/cross-spawn/README.md
+node_modules/cross-spawn/index.js
+node_modules/cross-spawn/lib/enoent.js
+node_modules/cross-spawn/lib/parse.js
+node_modules/cross-spawn/lib/util/escape.js
+node_modules/cross-spawn/lib/util/readShebang.js
+node_modules/cross-spawn/lib/util/resolveCommand.js
+node_modules/cross-spawn/package.json
+  411 total
+== require() calls
+      1 require('./lib/enoent')
+      1 require('./lib/parse')
+      1 require('./util/escape')
+      1 require('./util/readShebang')
+      1 require('./util/resolveCommand')
+      1 require('child_process')
+      1 require('fs')
+      2 require('path')
+      1 require('path-key')
+      1 require('shebang-command')
+      1 require('which')
+== risky patterns (eval, Function, network, base64, env writes)
+node_modules/cross-spawn/index.js:15:    // does not exists, see: https://github.com/IndigoUnited/node-cross-spawn/issues/16
+node_modules/cross-spawn/index.js:28:    // Analyze if the command does not exist, see: https://github.com/IndigoUnited/node-cross-spawn/issues/16
+node_modules/cross-spawn/lib/enoent.js:25:        // See https://github.com/IndigoUnited/node-cross-spawn/issues/16
+node_modules/cross-spawn/lib/util/escape.js:3:// See http://www.robvanderwoude.com/escapechars.php
+node_modules/cross-spawn/lib/util/escape.js:27:// Algorithm below is based on https://qntm.org/cmd, but implemented with a loop instead of regular expressions,
+(end)

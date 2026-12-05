@@ -1,0 +1,11 @@
+CREATE DATABASE
+REVOKE
+GRANT
+You are now connected to database "bharat_notice" as user "postgres".
+ALTER SCHEMA
+REVOKE
+CREATE SCHEMA
+ALTER ROLE
+ALTER ROLE
+ALTER ROLE
+setup-database.sql exit=0

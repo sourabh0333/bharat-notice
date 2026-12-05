@@ -1,0 +1,5 @@
+bharat-notice@0.0.0 C:\Projects\bharat-notice
+`-- eslint@10.15.0
+  `-- cross-spawn@7.0.6
+
+cross-spawn in lockfile BEFORE install: 7.0.6

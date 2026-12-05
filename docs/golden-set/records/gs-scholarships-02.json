@@ -1,0 +1,192 @@
+{
+  "schema": "golden-notice-v1",
+  "review_status": "checked",
+  "id": "gs-scholarships-02",
+  "kind": "notice",
+  "category": "scholarships_education",
+  "title": "Opening of online registration for UGC-NET December 2026",
+  "issuing_body": {
+    "as_printed": "National Testing Agency",
+    "list_match": "National Testing Agency",
+    "jurisdiction": "central"
+  },
+  "source": {
+    "page_url": "https://nta.ac.in/",
+    "file_url": "https://nta.ac.in/Download/Notice/Notice_20261008212430.pdf",
+    "retrieved_at": "2026-12-02",
+    "sha256": "529c3aa37d4af6b420fb1297c2f83b01659ba76246f6671607b669277c77d5fd",
+    "size_bytes": 380301,
+    "page_count": 2,
+    "media_type": "application/pdf",
+    "text_layer": "text",
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "note": "English body with Hindi letterhead and footer"
+  },
+  "fields": {
+    "issuing_authority": {
+      "status": "verified",
+      "value": "National Testing Agency",
+      "as_printed": "Director (Exams), NTA",
+      "page": 2
+    },
+    "source_url": {
+      "status": "verified",
+      "value": "https://nta.ac.in/Download/Notice/Notice_20261008212430.pdf"
+    },
+    "evidence_record": {
+      "status": "verified",
+      "value": "this document",
+      "note": "The document itself; reference-only record (copy not kept, decision D43 open)"
+    },
+    "reference_number": {
+      "status": "not_stated",
+      "note": "No number printed",
+      "page": 1
+    },
+    "publication_date": {
+      "status": "verified",
+      "value": "2026-10-08",
+      "as_printed": "08 October 2026",
+      "page": 1
+    },
+    "application_start_date": {
+      "status": "verified",
+      "value": "2026-10-08",
+      "as_printed": "08 October 2026 to 28 October 2026 (up to 11:50 P.M.)",
+      "page": 1
+    },
+    "application_end_date": {
+      "status": "verified",
+      "value": "2026-10-28",
+      "as_printed": "08 October 2026 to 28 October 2026 (up to 11:50 P.M.)",
+      "page": 1,
+      "note": "Late submission with a Rs. 500 late fee to 31 October 2026; extended by gs-scholarships-03"
+    },
+    "eligibility": {
+      "status": "verified",
+      "value": "Indian nationals; detailed eligibility in the Information Bulletin",
+      "as_printed": "a test to determine the eligibility of Indian nationals",
+      "page": 1,
+      "note": "The notice refers to the Information Bulletin for the conditions"
+    },
+    "age_criteria": {
+      "status": "not_stated",
+      "note": "In the Information Bulletin, not in this notice"
+    },
+    "qualification": {
+      "status": "not_stated",
+      "note": "In the Information Bulletin, not in this notice"
+    },
+    "fees": {
+      "status": "verified",
+      "value": {
+        "general_rupees": 1150,
+        "ews_obc_ncl_rupees": 600,
+        "sc_st_pwd_third_gender_rupees": 325,
+        "late_fee_rupees": 500
+      },
+      "as_printed": "Application Fee",
+      "page": 1
+    },
+    "benefits": {
+      "status": "verified",
+      "value": "Eligibility for Junior Research Fellowship and/or appointment as Assistant Professor and/or Ph.D. admission in Indian universities and colleges",
+      "as_printed": "(i) ... (ii) ... (iii)",
+      "page": 1
+    },
+    "how_to_apply": {
+      "status": "verified",
+      "value": {
+        "mode": "online",
+        "url": "https://ugcnet.nta.nic.in/"
+      },
+      "as_printed": "through the website https://ugcnet.nta.nic.in/",
+      "page": 1
+    },
+    "later_key_dates": {
+      "status": "verified",
+      "value": [
+        {
+          "what": "Correction window",
+          "from": "2026-11-02",
+          "to": "2026-11-04"
+        },
+        {
+          "what": "Examination",
+          "from": "2026-12-14",
+          "to": "2026-12-19"
+        },
+        {
+          "what": "Exam city and admit card",
+          "date": null,
+          "as_printed": "To be Intimated later"
+        }
+      ],
+      "as_printed": "Date of Examination 14 December 2026 to 19 December 2026",
+      "page": 1,
+      "note": "Changed later: the NTA subject-wise schedule notice of 19 Nov 2026 gives the exam as 14, 15, 16, 17, 18 and 21 December 2026 (19 December dropped). Reported by secondary sources; the official notice is listed on nta.ac.in but was not read."
+    },
+    "where_applies": {
+      "status": "verified",
+      "value": "all_india",
+      "as_printed": "Indian universities and colleges",
+      "page": 1
+    },
+    "correction_info": {
+      "status": "verified",
+      "value": "later notices found",
+      "note": "Extension notice of 27.10.2026 (gs-scholarships-03) Further NTA notices listed on nta.ac.in: 16 Oct corrigendum to the Information Bulletin; 01 Nov fee-payment extension; 02 Nov correction window; 19 Nov subject-wise schedule (exam dates changed); 25 Nov advance city intimation; 26 Nov city re-choice; 01 Dec scribe portal."
+    },
+    "sensitive_data_check": {
+      "status": "verified",
+      "value": "no personal data of private individuals",
+      "note": "Advises Aadhaar verification as a process; contains no one's data"
+    }
+  },
+  "expected": {
+    "publishable": false,
+    "blocking_fields": [
+      "qualification"
+    ],
+    "reason": "Scholarships require a verified qualification (R); this notice defers it to the Information Bulletin, which would have to be linked and verified as a second evidence document"
+  },
+  "edge_cases": [
+    "central examination notice",
+    "facts deferred to an Information Bulletin",
+    "category-wise fees and a late fee",
+    "later key dates (exam window)",
+    "Hindi and English on one document",
+    "has a later extension"
+  ],
+  "related": [
+    {
+      "id": "gs-scholarships-03",
+      "relation": "extended_by"
+    }
+  ],
+  "language_notes": "'Junior Research Fellowship', 'EWS', 'OBC-NCL' and 'Third Gender' need agreed renderings",
+  "prepared_by": "Claude (AI assistant), 2 December 2026",
+  "checked_by": "Founder, 5 December 2026 (\"Yes, accept both\")",
+  "cross_check": {
+    "date": "2026-12-05",
+    "by": "Claude (independent web sources; no PDF re-opened)",
+    "summary": "Registration window, fees, late window and correction window agree with independent sources; the exam dates in this notice were later changed (see later key dates).",
+    "sources": [
+      {
+        "url": "https://nta.ac.in/NoticeBoardArchive",
+        "kind": "official"
+      },
+      {
+        "url": "https://news.careers360.com/ugc-net-december-2026-subject-wise-exam-dec-14-schedule-dates-nta-nic-in-jrf-phd-admissions",
+        "kind": "secondary"
+      },
+      {
+        "url": "https://news.careers360.com/ugc-net-december-2026-application-fee-payment-deadline-extended-today-ugcnet-nta-nic-in-jrf-phd-admissions",
+        "kind": "secondary"
+      }
+    ]
+  }
+}
